@@ -57,26 +57,59 @@ def decode(raw):
 # Keep this allowlist explicit: new upstream labels require mapping review.
 CURSOR_ID_CATALOG = "https://cursor.com/docs-static/_next/static/immutable/chunks/2gzgn5h9nqkyy.js"
 CURSOR_MODELS = {
+    "Claude 4 Sonnet": ("claude-sonnet-4", "standard"),
+    "Claude 4.5 Haiku": ("claude-haiku-4-5", "standard"),
+    "Claude 4.5 Opus": ("claude-opus-4-5", "standard"),
+    "Claude 4.5 Sonnet": ("claude-sonnet-4-5", "standard"),
+    "Claude 4.6 Opus": ("claude-opus-4-6", "standard"),
+    "Claude 4.6 Sonnet": ("claude-sonnet-4-6", "standard"),
+    "Claude 4.7 Opus": ("claude-opus-4-7", "standard"),
+    "Claude Opus 4.7 (fast mode)": ("claude-opus-4-7-fast", "fast"),
+    "Claude Opus 4.8": ("claude-opus-4-8", "standard"),
+    "Claude Opus 5": ("claude-opus-5", "standard"),
+    "Claude Sonnet 5": ("claude-sonnet-5", "standard"),
+    "Claude Fable 5": ("claude-fable-5", "standard"),
+    "Claude Fable 5.1": ("claude-fable-5-1", "standard"),
+    "Claude Fable 5.2": ("claude-fable-5-2", "standard"),
+    "Claude Haiku 5.5": ("claude-haiku-5-5", "standard"),
+    "Claude Opus 5.5": ("claude-opus-5-5", "standard"),
+    "Claude Sonnet 5.5": ("claude-sonnet-5-5", "standard"),
     "Composer 2.5": ("composer-2.5", "standard"),
     "Composer 2.5 (Fast)": ("composer-2.5-fast", "fast"),
+    "DeepSeek V4.1 Flash 1017": ("deepseek-v41-flash-1017", "standard"),
+    "GLM 5.2": ("glm-5.2", "standard"),
+    "GLM 5.3": ("glm-5p3", "standard"),
+    "GLM 5.3 Flash": ("glm-5p3-flash", "standard"),
+    "GPT-5.6 Luna": ("gpt-5.6-luna", "standard"),
+    "GPT-5.6 Sol": ("gpt-5.6-sol", "standard"),
+    "GPT-5.6 Terra": ("gpt-5.6-terra", "standard"),
+    "GPT-6 Astra": ("gpt-6-astra", "standard"),
+    "GPT-6 Luna": ("gpt-6-luna", "standard"),
+    "GPT-6 Sol": ("gpt-6-sol", "standard"),
+    "GPT-6.1 Sol": ("gpt-6.1-sol", "standard"),
+    "GPT-6.1 Terra": ("gpt-6.1-terra", "standard"),
+    "GPT-6.2 Astra": ("gpt-6.2-astra", "standard"),
+    "GPT-6.2 Sol": ("gpt-6.2-sol", "standard"),
+    "Gemini 2.5 Flash": ("gemini-2.5-flash", "standard"),
+    "Gemini 3 Flash": ("gemini-3-flash", "standard"),
+    "Gemini 3.1 Pro": ("gemini-3.1-pro", "standard"),
+    "Gemini 3.5 Flash": ("gemini-3.5-flash", "standard"),
+    "Gemini 3.8 Flash": ("gemini-3.8-flash", "standard"),
+    "Gemini 4 Argon": ("gemini-4-argon", "standard"),
+    "Gemini 4 Carbon": ("gemini-4-carbon", "standard"),
+    "Gemini 4 Hydrogen": ("gemini-4-hydrogen", "standard"),
+    "Gemini 4 Neon": ("gemini-4-neon", "standard"),
+    "Grok 4.5": ("grok-4.5", "standard"),
+    "Grok 4.5 (Fast)": ("grok-4.5-fast", "fast"),
+    "Grok 4.6": ("grok-4.6", "standard"),
+    "Grok 4.6 (Fast)": ("grok-4.6-fast", "fast"),
     "Grok 4.7": ("grok-4.7", "standard"),
     "Grok 4.7 (Fast)": ("grok-4.7-fast", "fast"),
     "Grok 4.7 500k": ("grok-4.7-long", "500k"),
     "Grok 4.7 500k (Fast)": ("grok-4.7-fast-long", "500k fast"),
-    "Grok 4.6": ("grok-4.6", "standard"),
-    "Grok 4.6 (Fast)": ("grok-4.6-fast", "fast"),
-    "Grok 4.5": ("grok-4.5", "standard"),
-    "Grok 4.5 (Fast)": ("grok-4.5-fast", "fast"),
-    "Claude Fable 5.1": ("claude-fable-5-1", "standard"),
-    "Claude Haiku 5.5": ("claude-haiku-5-5", "standard"),
-    "Claude Opus 5.5": ("claude-opus-5-5", "standard"),
-    "Claude Sonnet 5.5": ("claude-sonnet-5-5", "standard"),
-    "Gemini 3.1 Pro": ("gemini-3.1-pro", "standard"),
-    "Gemini 3.8 Flash": ("gemini-3.8-flash", "standard"),
-    "Gemini 4 Argon": ("gemini-4-argon", "standard"),
-    "GPT-5.6 Luna": ("gpt-5.6-luna", "standard"),
-    "GPT-5.6 Sol": ("gpt-5.6-sol", "standard"),
-    "GPT-5.6 Terra": ("gpt-5.6-terra", "standard"),
+    "Kimi K2.7 Code": ("kimi-k2.7-code", "standard"),
+    "Kimi K3": ("kimi-k3", "standard"),
+    "Muse Spark 1.3": ("muse-spark-1.3", "standard"),
     "Muse Wonder": ("muse-wonder-1.0", "standard"),
 }
 
@@ -173,39 +206,115 @@ def parse_cursor(raw):
             "unmapped_names": sorted(set(unmapped))}
 
 
-# Verified public model_uid values from the official HTML model catalog.
+# Verified public model_uid values and self-serve list prices from the official model catalog.
 DEVIN_MODEL_CATALOG = "https://docs.devin.ai/desktop/models"
 DEVIN_MODELS = {"swe-2-medium": "Medium", "swe-2-high": "High", "swe-2-max": "Max"}
 
 
-def parse_devin(raw):
+def parse_devin_promo_list_prices(md_raw):
     # Mintlify can escape tab labels and dollar signs more than once.
-    text = re.sub(r"\\+([\[\]$])", r"\1", raw.decode("utf-8"))
-    # Only the explicit self-serve SWE-2 list-price sentence is authoritative
-    # here. Never read account tables, promotion prices or enterprise discounts.
+    text = re.sub(r"\\+([\[\]$])", r"\1", md_raw.decode("utf-8"))
     section = re.search(
         r"(?:\*\*Self-serve\*\*|\[tab\][ \t]+Self-serve)(.*?)"
         r"(?:\*\*Enterprise \(ACUs\)\*\*|\[tab\][ \t]+Enterprise \(ACUs\))",
         text, re.S)
     if section is None:
         raise ValueError("devin: public self-serve section not found")
-    amount = r"\$([0-9]+(?:\.[0-9]+)?)/1M"
-    pattern = (
+    body = section.group(1)
+    dollar = r"\$([0-9]+(?:\.[0-9]+)?)"
+    promo = {}
+
+    swe2 = re.findall(
         r"\bSWE-2(?![\w.-]|[ \t]+Flash\b)[^\n]*?List pricing \("
-        + amount + r" input, " + amount + r" output, (?:and )?" + amount
-        + r" cache (?:input|reads)\) applies afterward\."
-    )
-    matches = re.findall(pattern, section.group(1))
-    if len(matches) != 1:
-        raise ValueError("devin: unique SWE-2 public list-price statement not found")
-    if not re.search(r"SWE-2[^\n]*Medium, High, and Max", text):
-        raise ValueError("devin: SWE-2 reasoning variants not documented")
-    costs = dict(zip(("input", "output", "cache_read"), map(float, matches[0])))
-    if not all(valid_rate(value) for value in costs.values()):
-        raise ValueError("devin: invalid public list price")
-    return {"models": {model_id: {"name": f"SWE-2 {effort}", "cost": dict(costs),
-                                   "variant": effort.lower()}
-                       for model_id, effort in DEVIN_MODELS.items()}}
+        + dollar + r"/1M input, " + dollar + r"/1M output, (?:and )?" + dollar
+        + r"/1M cache (?:input|reads)\) applies afterward\.", body)
+    if len(swe2) == 1:
+        promo["swe-2"] = dict(zip(("input", "output", "cache_read"), map(float, swe2[0])))
+
+    swe21 = re.findall(
+        r"\bSWE-2\.1[^\n]*?List pricing \("
+        + dollar + r" input, " + dollar + r" output, (?:and )?" + dollar
+        + r" cache (?:input|reads) per million tokens\) applies afterward\.", body)
+    if len(swe21) == 1:
+        promo["swe-2-1"] = dict(zip(("input", "output", "cache_read"), map(float, swe21[0])))
+
+    swe2f = re.findall(
+        r"\bSWE-2 Flash[^\n]*?Afterward, all three variants cost "
+        + dollar + r" per million input tokens, " + dollar + r" per million cache reads, "
+        + dollar + r" per million cache writes, and " + dollar + r" per million output tokens\.", body)
+    if len(swe2f) == 1:
+        promo["swe-2-flash"] = dict(
+            zip(("input", "cache_read", "cache_write", "output"), map(float, swe2f[0])))
+
+    for family, costs in promo.items():
+        if not all(valid_rate(value) and value > 0 for value in costs.values()):
+            raise ValueError(f"devin: invalid public list price for {family}")
+    return promo
+
+
+def devin_variant(model_uid):
+    low = model_uid.lower()
+    if low.endswith("-lightning"):
+        return "ultrafast"
+    if low.endswith(("-fast", "-priority")):
+        return "fast"
+    for suffix in ("minimal", "none", "low", "medium", "high", "xhigh", "max"):
+        if re.search(rf"(?:^|-){suffix}(?:-1m)?$", low):
+            return suffix
+    return "standard"
+
+
+def parse_devin(md_raw, catalog_raw):
+    promo = parse_devin_promo_list_prices(md_raw)
+    html = catalog_raw.decode("utf-8", "replace")
+    match = re.search(r"const modelCostData=(\[\{.*?\}\]);", html, re.S)
+    if match is None:
+        raise ValueError("devin: modelCostData not found in official catalog page")
+    encoded = match.group(1).replace('\\"', '"').replace("`", '"')
+    encoded = re.sub(r":\.(\d)", r":0.\1", encoded)
+    rows = decode(encoded)
+    pro_rows = [row for row in rows if isinstance(row, dict) and row.get("tier") == "TEAMS_TIER_PRO"]
+    if len(pro_rows) < 100:
+        raise ValueError("devin: incomplete TEAMS_TIER_PRO modelCostData table")
+
+    models = {}
+    for row in pro_rows:
+        model_uid = str(row.get("model_uid") or "").strip()
+        if not model_uid:
+            continue
+        label = str(row.get("label") or model_uid).strip() or model_uid
+        inp = row.get("input_cost_per_million_usd")
+        out = row.get("output_cost_per_million_usd")
+        cw = row.get("cache_write_cost_per_million_usd")
+        cr = row.get("cache_read_cost_per_million_usd")
+
+        promo_family = None
+        if model_uid.startswith("swe-2-flash-"):
+            promo_family = "swe-2-flash"
+        elif (model_uid == "swe-2-1" or model_uid.startswith("swe-2-1-")) and not model_uid.endswith("-lightning"):
+            promo_family = "swe-2-1"
+        elif model_uid in DEVIN_MODELS or model_uid.startswith("swe-2-"):
+            if not model_uid.startswith("swe-2-1") and not model_uid.startswith("swe-2-flash"):
+                promo_family = "swe-2"
+
+        if promo_family is not None and inp == 0 and out == 0:
+            if promo_family not in promo:
+                raise ValueError(f"devin: missing regular list price for promotional {promo_family}")
+            costs = dict(promo[promo_family])
+        else:
+            if not (valid_rate(inp) and inp > 0 and valid_rate(out) and out > 0):
+                continue
+            costs = {"input": float(inp), "output": float(out)}
+            if valid_rate(cr) and cr > 0:
+                costs["cache_read"] = float(cr)
+            if valid_rate(cw) and cw > 0:
+                costs["cache_write"] = float(cw)
+
+        models[model_uid] = {"name": label, "cost": costs, "variant": devin_variant(model_uid)}
+
+    if not all(model_uid in models for model_uid in DEVIN_MODELS):
+        raise ValueError("devin: missing required SWE-2 list-price models")
+    return {"models": models}
 
 
 def add_devin_records(result, devin):
@@ -307,8 +416,17 @@ def fetch(name, url):
             })
             with urlopen(request, timeout=60) as response:
                 raw = response.read()
-            data = (parse_cursor(raw) if name == "cursor" else parse_devin(raw)
-                    if name == "devin" else parse_grok(raw) if name == "grok" else decode(raw))
+            if name == "devin":
+                catalog_req = Request(DEVIN_MODEL_CATALOG, headers={
+                    "User-Agent": "model-prices-sync/1.0 (+https://github.com/jiayuqi7813/model-prices)",
+                    "Accept": "text/html",
+                })
+                with urlopen(catalog_req, timeout=60) as catalog_resp:
+                    catalog_raw = catalog_resp.read()
+                data = parse_devin(raw, catalog_raw)
+            else:
+                data = (parse_cursor(raw) if name == "cursor"
+                        else parse_grok(raw) if name == "grok" else decode(raw))
             validate_source(name, data)
             return data, {"url": url, "fetched_at": timestamp(),
                           "sha256": hashlib.sha256(raw).hexdigest(),
