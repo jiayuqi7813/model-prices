@@ -134,24 +134,26 @@ def parse_cursor(raw):
     parser = PricingTables()
     parser.feed(raw.decode("utf-8"))
     parser.close()
-    required = ("Name", "Input", "Cache Write", "Cache Read", "Output")
+    required = ("name", "input", "cache write", "cache read", "output")
     records = {}
     unmapped = []
     rows_seen = set()
     for table in parser.tables:
-        if not table or not all(header in table[0] for header in required):
+        if not table:
             continue
-        headers = table[0]
+        headers = [header.strip().lower() for header in table[0]]
+        if not all(header in headers for header in required):
+            continue
         positions = {header: headers.index(header) for header in required}
         for row in table[1:]:
             if not row:
                 continue
             if len(row) != len(headers):
                 raise ValueError("cursor: malformed pricing table row")
-            label = row[positions["Name"]]
+            label = row[positions["name"]]
             costs = {field: cursor_rate(row[positions[header]]) for field, header in
-                     (("input", "Input"), ("cache_write", "Cache Write"),
-                      ("cache_read", "Cache Read"), ("output", "Output"))}
+                     (("input", "input"), ("cache_write", "cache write"),
+                      ("cache_read", "cache read"), ("output", "output"))}
             if costs["input"] is None or costs["output"] is None:
                 raise ValueError(f"cursor: missing base token prices for {label}")
             rows_seen.add(label)
@@ -237,7 +239,7 @@ def parse_grok(raw):
     if len(sections) != 1:
         raise ValueError("grok: unique official Fast pricing section not found")
     section = sections[0]
-    if "not available on the public xAI API" not in section:
+    if not re.search(r"not available on the public (?:xAI|Grok) API", section):
         raise ValueError("grok: Fast product availability changed")
     rows = [[cell.strip() for cell in line.strip().strip("|").split("|")]
             for line in section.splitlines() if line.strip().startswith("|")]
