@@ -3119,7 +3119,7 @@
     ],
     "devin_added": 3,
     "devin_replaced_aggregate_keys": 0,
-    "generated_at": "2026-12-04T03:59:16Z",
+    "generated_at": "2026-12-04T03:59:53Z",
     "grok_added": 1,
     "grok_replaced_aggregate_keys": 0,
     "modelsdev_added": 9308,
@@ -3129,35 +3129,35 @@
     "sources": {
       "cursor": {
         "count": 18,
-        "fetched_at": "2026-12-04T03:59:14Z",
-        "sha256": "701efedcfe5e3b346f9de26178823c00b8bb47278f7c1a0474fcedd3c5c2370f",
+        "fetched_at": "2026-12-04T03:59:53Z",
+        "sha256": "73533cca51262f523522ccd298464aa590b2f336246df3320f7c2cde8d948c16",
         "status": "ok",
         "url": "https://cursor.com/docs/models-and-pricing"
       },
       "devin": {
         "count": 3,
-        "fetched_at": "2026-12-04T03:59:15Z",
+        "fetched_at": "2026-12-04T03:59:53Z",
         "sha256": "e230b197080ea9e7669b1a5f905fec63cf053b87062177e8a7e03a89c7ed716e",
         "status": "ok",
         "url": "https://docs.devin.ai/desktop/models.md"
       },
       "grok": {
         "count": 1,
-        "fetched_at": "2026-12-04T03:59:16Z",
+        "fetched_at": "2026-12-04T03:59:53Z",
         "sha256": "db1ad022f38b9e04b007ba7122aec4372c3cc1e54c5e920fd58197732844c0f8",
         "status": "ok",
         "url": "https://docs.x.ai/developers/pricing.md"
       },
       "litellm": {
         "count": 7321,
-        "fetched_at": "2026-12-04T03:59:11Z",
+        "fetched_at": "2026-12-04T03:59:52Z",
         "sha256": "25b5b77d3dcaf949441ed0321a8da009911b9a715cba4ccaaf0fa3ef9210ccf4",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "models.dev": {
         "count": 9833,
-        "fetched_at": "2026-12-04T03:59:13Z",
+        "fetched_at": "2026-12-04T03:59:52Z",
         "sha256": "afed7135fd2765320f82191d091130ba9524a561290b9db634b90035486d4de8",
         "status": "ok",
         "url": "https://models.dev/api.json"
