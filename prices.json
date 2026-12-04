@@ -3119,46 +3119,46 @@
     ],
     "devin_added": 3,
     "devin_replaced_aggregate_keys": 0,
-    "generated_at": "2026-12-04T03:59:53Z",
+    "generated_at": "2026-12-04T04:23:26Z",
     "grok_added": 1,
     "grok_replaced_aggregate_keys": 0,
-    "modelsdev_added": 9308,
+    "modelsdev_added": 9303,
     "modelsdev_existing_keys_skipped": 525,
-    "record_count": 16650,
+    "record_count": 16645,
     "schema_version": 1,
     "sources": {
       "cursor": {
         "count": 18,
-        "fetched_at": "2026-12-04T03:59:53Z",
-        "sha256": "73533cca51262f523522ccd298464aa590b2f336246df3320f7c2cde8d948c16",
+        "fetched_at": "2026-12-04T04:23:25Z",
+        "sha256": "a5132893669f8a90d85c0bf85836230ef102fd840034f7173e15a372c76b17aa",
         "status": "ok",
         "url": "https://cursor.com/docs/models-and-pricing"
       },
       "devin": {
         "count": 3,
-        "fetched_at": "2026-12-04T03:59:53Z",
+        "fetched_at": "2026-12-04T04:23:26Z",
         "sha256": "e230b197080ea9e7669b1a5f905fec63cf053b87062177e8a7e03a89c7ed716e",
         "status": "ok",
         "url": "https://docs.devin.ai/desktop/models.md"
       },
       "grok": {
         "count": 1,
-        "fetched_at": "2026-12-04T03:59:53Z",
+        "fetched_at": "2026-12-04T04:23:26Z",
         "sha256": "db1ad022f38b9e04b007ba7122aec4372c3cc1e54c5e920fd58197732844c0f8",
         "status": "ok",
         "url": "https://docs.x.ai/developers/pricing.md"
       },
       "litellm": {
         "count": 7321,
-        "fetched_at": "2026-12-04T03:59:52Z",
+        "fetched_at": "2026-12-04T04:23:25Z",
         "sha256": "25b5b77d3dcaf949441ed0321a8da009911b9a715cba4ccaaf0fa3ef9210ccf4",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "models.dev": {
-        "count": 9833,
-        "fetched_at": "2026-12-04T03:59:52Z",
-        "sha256": "afed7135fd2765320f82191d091130ba9524a561290b9db634b90035486d4de8",
+        "count": 9828,
+        "fetched_at": "2026-12-04T04:23:25Z",
+        "sha256": "575628e32821e392b294ff10dcae9b2de7dc0057f00a7296140da5d537122af5",
         "status": "ok",
         "url": "https://models.dev/api.json"
       }
@@ -92602,6 +92602,26 @@
     "max_output_tokens": 524288,
     "max_tokens": 1000000,
     "output_cost_per_token": 6e-07
+  },
+  "concentrate/minimax-m4": {
+    "_price_provenance": {
+      "provider_id": "concentrate",
+      "source": "models.dev",
+      "source_key": "minimax-m4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.05,
+      "input": 0.8,
+      "output": 3.1
+    },
+    "cache_read_input_token_cost": 5.0000000000000004e-08,
+    "input_cost_per_token": 8.000000000000001e-07,
+    "litellm_provider": "concentrate",
+    "max_output_tokens": 262144,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 3.1e-06
   },
   "concentrate/ministral-3-3b": {
     "_price_provenance": {
@@ -191351,6 +191371,26 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 5e-07
   },
+  "keln/zai-org/glm-5.4": {
+    "_price_provenance": {
+      "provider_id": "keln",
+      "source": "models.dev",
+      "source_key": "zai-org/glm-5.4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.3,
+      "input": 1.4,
+      "output": 4.4
+    },
+    "cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "keln",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 4.4e-06
+  },
   "kenari/claude-fable-5": {
     "_price_provenance": {
       "provider_id": "kenari",
@@ -191558,16 +191598,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0014,
-      "input": 0.0464,
-      "output": 0.0857
+      "cache_read": 0.0054,
+      "input": 0.1857,
+      "output": 0.3429
     },
-    "cache_read_input_token_cost": 1.4e-09,
-    "input_cost_per_token": 4.64e-08,
+    "cache_read_input_token_cost": 5.4e-09,
+    "input_cost_per_token": 1.857e-07,
     "litellm_provider": "kenari",
     "max_output_tokens": 384000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 8.569999999999999e-08
+    "output_cost_per_token": 3.429e-07
   },
   "kenari/deepseek-v4-flash": {
     "_price_provenance": {
@@ -192604,6 +192644,26 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 7.429e-07
   },
+  "kenari/minimax-m4": {
+    "_price_provenance": {
+      "provider_id": "kenari",
+      "source": "models.dev",
+      "source_key": "minimax-m4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0571,
+      "input": 0.9143,
+      "output": 3.43
+    },
+    "cache_read_input_token_cost": 5.7099999999999995e-08,
+    "input_cost_per_token": 9.143e-07,
+    "litellm_provider": "kenari",
+    "max_output_tokens": 262144,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 3.43e-06
+  },
   "kenari/muse-ember-1-0": {
     "_price_provenance": {
       "provider_id": "kenari",
@@ -192864,24 +192924,6 @@
     "max_output_tokens": 131072,
     "max_tokens": 1000000,
     "output_cost_per_token": 6.86e-06
-  },
-  "kenari/solar-mini4:free": {
-    "_price_provenance": {
-      "provider_id": "kenari",
-      "source": "models.dev",
-      "source_key": "solar-mini4:free",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0,
-      "output": 0
-    },
-    "input_cost_per_token": 0.0,
-    "litellm_provider": "kenari",
-    "max_output_tokens": 131072,
-    "max_tokens": 524288,
-    "output_cost_per_token": 0.0
   },
   "kenari/step-3-7-flash": {
     "_price_provenance": {
@@ -208878,60 +208920,6 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 1.5e-05
   },
-  "llmgateway-providers/aws-bedrock/llama-3.1-70b-instruct": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "aws-bedrock/llama-3.1-70b-instruct",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.72,
-      "output": 0.72
-    },
-    "input_cost_per_token": 7.2e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 2048,
-    "max_tokens": 128000,
-    "output_cost_per_token": 7.2e-07
-  },
-  "llmgateway-providers/aws-bedrock/llama-4-maverick-17b-instruct": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "aws-bedrock/llama-4-maverick-17b-instruct",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.24,
-      "output": 0.97
-    },
-    "input_cost_per_token": 2.4e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 2048,
-    "max_tokens": 8192,
-    "output_cost_per_token": 9.7e-07
-  },
-  "llmgateway-providers/aws-bedrock/llama-4-scout-17b-instruct": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "aws-bedrock/llama-4-scout-17b-instruct",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.17,
-      "output": 0.66
-    },
-    "input_cost_per_token": 1.7000000000000001e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 2048,
-    "max_tokens": 8192,
-    "output_cost_per_token": 6.6e-07
-  },
   "llmgateway-providers/aws-bedrock/pixtral-large-2502": {
     "_price_provenance": {
       "provider_id": "llmgateway-providers",
@@ -212898,6 +212886,26 @@
     "max_tokens": 262144,
     "output_cost_per_token": 1e-06
   },
+  "llmgateway-providers/inference.net/ergo-1.0": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "inference.net/ergo-1.0",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.027,
+      "input": 0.9,
+      "output": 2.7
+    },
+    "cache_read_input_token_cost": 2.7e-08,
+    "input_cost_per_token": 9.000000000000001e-07,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.7e-06
+  },
   "llmgateway-providers/inference.net/glm-5.3": {
     "_price_provenance": {
       "provider_id": "llmgateway-providers",
@@ -212957,24 +212965,6 @@
     "max_output_tokens": 1048576,
     "max_tokens": 1048576,
     "output_cost_per_token": 1e-05
-  },
-  "llmgateway-providers/inference.net/llama-3.2-11b-instruct": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "inference.net/llama-3.2-11b-instruct",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.07,
-      "output": 0.33
-    },
-    "input_cost_per_token": 7e-08,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 128000,
-    "max_tokens": 128000,
-    "output_cost_per_token": 3.3e-07
   },
   "llmgateway-providers/inference.net/minimax-m3.1-flash": {
     "_price_provenance": {
@@ -213331,24 +213321,6 @@
     "max_output_tokens": 524288,
     "max_tokens": 1048576,
     "output_cost_per_token": 6e-07
-  },
-  "llmgateway-providers/minimax/minimax-text-01": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "minimax/minimax-text-01",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.2,
-      "output": 1.1
-    },
-    "input_cost_per_token": 2.0000000000000002e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 131072,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.1e-06
   },
   "llmgateway-providers/mistral/codestral-2508": {
     "_price_provenance": {
@@ -213774,6 +213746,226 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 2e-05
   },
+  "llmgateway-providers/morph/deepseek-v4-flash-0731": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/deepseek-v4-flash-0731",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.035938,
+      "input": 0.141953,
+      "output": 0.399625
+    },
+    "cache_read_input_token_cost": 3.5938e-08,
+    "input_cost_per_token": 1.41953e-07,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 393216,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 3.99625e-07
+  },
+  "llmgateway-providers/morph/deepseek-v4.1-flash": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/deepseek-v4.1-flash",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.008,
+      "input": 0.12,
+      "output": 0.8
+    },
+    "cache_read_input_token_cost": 8e-09,
+    "input_cost_per_token": 1.2e-07,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 393216,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 8.000000000000001e-07
+  },
+  "llmgateway-providers/morph/deepseek-v4.1-flash-1017": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/deepseek-v4.1-flash-1017",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.008,
+      "input": 0.12,
+      "output": 0.8
+    },
+    "cache_read_input_token_cost": 8e-09,
+    "input_cost_per_token": 1.2e-07,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 393216,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 8.000000000000001e-07
+  },
+  "llmgateway-providers/morph/deepseek-v4.1-flash-latest": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/deepseek-v4.1-flash-latest",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.008,
+      "input": 0.12,
+      "output": 0.8
+    },
+    "cache_read_input_token_cost": 8e-09,
+    "input_cost_per_token": 1.2e-07,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 393216,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 8.000000000000001e-07
+  },
+  "llmgateway-providers/morph/ergo-1.0": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/ergo-1.0",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.03,
+      "input": 1,
+      "output": 3
+    },
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 3e-06
+  },
+  "llmgateway-providers/morph/glm-5.2": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/glm-5.2",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.312,
+      "input": 1.68,
+      "output": 5.28
+    },
+    "cache_read_input_token_cost": 3.12e-07,
+    "input_cost_per_token": 1.68e-06,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 131072,
+    "max_tokens": 945000,
+    "output_cost_per_token": 5.28e-06
+  },
+  "llmgateway-providers/morph/glm-5.3": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/glm-5.3",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.312,
+      "input": 1.68,
+      "output": 5.28
+    },
+    "cache_read_input_token_cost": 3.12e-07,
+    "input_cost_per_token": 1.68e-06,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 943717,
+    "max_tokens": 945000,
+    "output_cost_per_token": 5.28e-06
+  },
+  "llmgateway-providers/morph/glm-5.3-flash": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/glm-5.3-flash",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.036,
+      "input": 0.18,
+      "output": 0.6
+    },
+    "cache_read_input_token_cost": 3.6e-08,
+    "input_cost_per_token": 1.8e-07,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 943717,
+    "max_tokens": 945000,
+    "output_cost_per_token": 6e-07
+  },
+  "llmgateway-providers/morph/kimi-k3": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/kimi-k3",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.29,
+      "input": 2.5,
+      "output": 14
+    },
+    "cache_read_input_token_cost": 2.9e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 1048576,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 1.4e-05
+  },
+  "llmgateway-providers/morph/kimi-k3-fast": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/kimi-k3-fast",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.6,
+      "input": 6,
+      "output": 22.5
+    },
+    "cache_read_input_token_cost": 6e-07,
+    "input_cost_per_token": 6e-06,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 1040384,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.25e-05
+  },
+  "llmgateway-providers/morph/kimi-k3.1-pro": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "morph/kimi-k3.1-pro",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.29,
+      "input": 2.5,
+      "output": 14
+    },
+    "cache_read_input_token_cost": 2.9e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 1048576,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 1.4e-05
+  },
   "llmgateway-providers/novita/deepseek-v4-flash-0731": {
     "_price_provenance": {
       "provider_id": "llmgateway-providers",
@@ -213854,26 +214046,6 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 1.2e-06
   },
-  "llmgateway-providers/novita/glm-4.5v": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/glm-4.5v",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.11,
-      "input": 0.6,
-      "output": 1.8
-    },
-    "cache_read_input_token_cost": 1.1e-07,
-    "input_cost_per_token": 6e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 16000,
-    "max_tokens": 65536,
-    "output_cost_per_token": 1.8000000000000001e-06
-  },
   "llmgateway-providers/novita/glm-4.6": {
     "_price_provenance": {
       "provider_id": "llmgateway-providers",
@@ -213893,26 +214065,6 @@
     "max_output_tokens": 131072,
     "max_tokens": 204800,
     "output_cost_per_token": 2.2e-06
-  },
-  "llmgateway-providers/novita/glm-4.6v": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/glm-4.6v",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.055,
-      "input": 0.3,
-      "output": 0.9
-    },
-    "cache_read_input_token_cost": 5.5e-08,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 16000,
-    "max_tokens": 131072,
-    "output_cost_per_token": 9.000000000000001e-07
   },
   "llmgateway-providers/novita/glm-4.7": {
     "_price_provenance": {
@@ -214055,27 +214207,6 @@
     "max_tokens": 262144,
     "output_cost_per_token": 5.8e-07
   },
-  "llmgateway-providers/novita/hy4-preview": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/hy4-preview",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.042,
-      "input": 0.834,
-      "output": 2.501
-    },
-    "cache_read_input_token_cost": 4.2000000000000006e-08,
-    "input_cost_per_token": 8.34e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_input_tokens": 983040,
-    "max_output_tokens": 64000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.501e-06
-  },
   "llmgateway-providers/novita/kimi-k2": {
     "_price_provenance": {
       "provider_id": "llmgateway-providers",
@@ -214113,26 +214244,6 @@
     "max_output_tokens": 262144,
     "max_tokens": 262144,
     "output_cost_per_token": 3.4e-06
-  },
-  "llmgateway-providers/novita/kimi-k2.7-code": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/kimi-k2.7-code",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.19,
-      "input": 0.95,
-      "output": 4
-    },
-    "cache_read_input_token_cost": 1.9e-07,
-    "input_cost_per_token": 9.499999999999999e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 262144,
-    "max_tokens": 262144,
-    "output_cost_per_token": 4e-06
   },
   "llmgateway-providers/novita/kimi-k3": {
     "_price_provenance": {
@@ -214194,122 +214305,6 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 9.000000000000001e-07
   },
-  "llmgateway-providers/novita/llama-4-maverick-17b-instruct": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/llama-4-maverick-17b-instruct",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.27,
-      "output": 0.85
-    },
-    "input_cost_per_token": 2.7e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 8192,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 8.5e-07
-  },
-  "llmgateway-providers/novita/llama-4-scout-17b-instruct": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/llama-4-scout-17b-instruct",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.18,
-      "output": 0.59
-    },
-    "input_cost_per_token": 1.8e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 131072,
-    "max_tokens": 131072,
-    "output_cost_per_token": 5.9e-07
-  },
-  "llmgateway-providers/novita/minimax-m2.5": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/minimax-m2.5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.03,
-      "input": 0.3,
-      "output": 1.2
-    },
-    "cache_read_input_token_cost": 3e-08,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 131100,
-    "max_tokens": 204800,
-    "output_cost_per_token": 1.2e-06
-  },
-  "llmgateway-providers/novita/minimax-m2.7": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/minimax-m2.7",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.06,
-      "input": 0.3,
-      "output": 1.2
-    },
-    "cache_read_input_token_cost": 6e-08,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 131100,
-    "max_tokens": 204800,
-    "output_cost_per_token": 1.2e-06
-  },
-  "llmgateway-providers/novita/minimax-m3": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/minimax-m3",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.06,
-      "input": 0.3,
-      "output": 1.2
-    },
-    "cache_read_input_token_cost": 6e-08,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 131072,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.2e-06
-  },
-  "llmgateway-providers/novita/minimax-m3.1-flash": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/minimax-m3.1-flash",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.015,
-      "input": 0.15,
-      "output": 0.6
-    },
-    "cache_read_input_token_cost": 1.5e-08,
-    "input_cost_per_token": 1.5e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 524288,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 6e-07
-  },
   "llmgateway-providers/novita/qwen3-vl-30b-a3b-instruct": {
     "_price_provenance": {
       "provider_id": "llmgateway-providers",
@@ -214327,62 +214322,6 @@
     "max_output_tokens": 32768,
     "max_tokens": 131072,
     "output_cost_per_token": 7e-07
-  },
-  "llmgateway-providers/novita/qwen3.5-122b-a10b": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/qwen3.5-122b-a10b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.4,
-      "output": 3.2
-    },
-    "input_cost_per_token": 4.0000000000000003e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 65536,
-    "max_tokens": 262144,
-    "output_cost_per_token": 3.2000000000000003e-06
-  },
-  "llmgateway-providers/novita/qwen3.6-35b-a3b": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/qwen3.6-35b-a3b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.248,
-      "output": 1.485
-    },
-    "input_cost_per_token": 2.48e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 64000,
-    "max_tokens": 262144,
-    "output_cost_per_token": 1.4850000000000002e-06
-  },
-  "llmgateway-providers/novita/qwen3.7-max": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/qwen3.7-max",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.25,
-      "input": 1.25,
-      "output": 3.75
-    },
-    "cache_read_input_token_cost": 2.5e-07,
-    "input_cost_per_token": 1.25e-06,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 65536,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 3.75e-06
   },
   "llmgateway-providers/novita/qwen3.8-2.4t-a95b": {
     "_price_provenance": {
@@ -214463,24 +214402,6 @@
     "max_output_tokens": 131072,
     "max_tokens": 1000000,
     "output_cost_per_token": 6e-06
-  },
-  "llmgateway-providers/novita/qwen35-397b-a17b": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "novita/qwen35-397b-a17b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.6,
-      "output": 3.6
-    },
-    "input_cost_per_token": 6e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 64000,
-    "max_tokens": 262144,
-    "output_cost_per_token": 3.6000000000000003e-06
   },
   "llmgateway-providers/novita/step-3.7-flash": {
     "_price_provenance": {
@@ -215340,6 +215261,26 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 6e-07
   },
+  "llmgateway-providers/reka-ai/ergo-1.0": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "reka-ai/ergo-1.0",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1,
+      "input": 1,
+      "output": 3
+    },
+    "cache_read_input_token_cost": 1.0000000000000001e-07,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 3e-06
+  },
   "llmgateway-providers/reka-ai/glm-5.3": {
     "_price_provenance": {
       "provider_id": "llmgateway-providers",
@@ -216014,8 +215955,8 @@
     "cache_read_input_token_cost": 2.6e-07,
     "input_cost_per_token": 1.4e-06,
     "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
     "output_cost_per_token": 4.4e-06
   },
   "llmgateway-providers/scx-ai-gp/kimi-k2.7-code": {
@@ -217634,42 +217575,6 @@
     "max_output_tokens": 500000,
     "max_tokens": 500000,
     "output_cost_per_token": 6e-06
-  },
-  "llmgateway-providers/xai/grok-build-0-1": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "xai/grok-build-0-1",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.2,
-      "context_over_200k": {
-        "cache_read": 0.4,
-        "input": 2,
-        "output": 4
-      },
-      "input": 1,
-      "output": 2,
-      "tiers": [
-        {
-          "cache_read": 0.4,
-          "input": 2,
-          "output": 4,
-          "tier": {
-            "size": 200000,
-            "type": "context"
-          }
-        }
-      ]
-    },
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 1e-06,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 256000,
-    "max_tokens": 256000,
-    "output_cost_per_token": 2e-06
   },
   "llmgateway-providers/xiaomi/mimo-v2.6-flash": {
     "_price_provenance": {
