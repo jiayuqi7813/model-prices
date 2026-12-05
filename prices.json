@@ -3086,46 +3086,46 @@
     ],
     "devin_added": 284,
     "devin_replaced_aggregate_keys": 0,
-    "generated_at": "2026-12-04T18:29:03Z",
+    "generated_at": "2026-12-05T12:02:11Z",
     "grok_added": 1,
     "grok_replaced_aggregate_keys": 0,
-    "modelsdev_added": 9318,
+    "modelsdev_added": 9343,
     "modelsdev_existing_keys_skipped": 534,
-    "record_count": 16988,
+    "record_count": 17016,
     "schema_version": 1,
     "sources": {
       "cursor": {
         "count": 51,
-        "fetched_at": "2026-12-04T18:29:00Z",
-        "sha256": "0ffc8120e706cc0ad927bbd2b6274a6780fe7a1694367f44512c91a606b9adeb",
+        "fetched_at": "2026-12-05T12:02:10Z",
+        "sha256": "a73833a0d68e8d6b7baabc1b22a2d857216c9c6a4ab8f166fe1ce6c27e2a52c6",
         "status": "ok",
         "url": "https://cursor.com/docs/models-and-pricing"
       },
       "devin": {
         "count": 284,
-        "fetched_at": "2026-12-04T18:29:02Z",
+        "fetched_at": "2026-12-05T12:02:11Z",
         "sha256": "e230b197080ea9e7669b1a5f905fec63cf053b87062177e8a7e03a89c7ed716e",
         "status": "ok",
         "url": "https://docs.devin.ai/desktop/models.md"
       },
       "grok": {
         "count": 1,
-        "fetched_at": "2026-12-04T18:29:03Z",
+        "fetched_at": "2026-12-05T12:02:11Z",
         "sha256": "db1ad022f38b9e04b007ba7122aec4372c3cc1e54c5e920fd58197732844c0f8",
         "status": "ok",
         "url": "https://docs.x.ai/developers/pricing.md"
       },
       "litellm": {
-        "count": 7335,
-        "fetched_at": "2026-12-04T18:28:56Z",
-        "sha256": "4fe18b57a1824fbb31b6d28c307578a0103128c86acc9b988069c169c5638c86",
+        "count": 7338,
+        "fetched_at": "2026-12-05T12:02:10Z",
+        "sha256": "625780bdb267c0f1a3e5bc002d69f12a70372d9b2695e1f2d73de7df7d8ebf32",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "models.dev": {
-        "count": 9852,
-        "fetched_at": "2026-12-04T18:28:58Z",
-        "sha256": "a2bef79ee9c3f1e18c024d3a934837a6129a60a6ed3ad881f806a4e60159bdd7",
+        "count": 9877,
+        "fetched_at": "2026-12-05T12:02:10Z",
+        "sha256": "52303dd80d5da46bd9210ac646f5959f6669587a9a314ab02fdc8cac8d407932",
         "status": "ok",
         "url": "https://models.dev/api.json"
       }
@@ -5796,6 +5796,8 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 2e-07,
+    "deprecation_date": "2026-12-17",
+    "deprecation_source": "https://api.aiand.com/v1/models",
     "input_cost_per_token": 5e-07,
     "litellm_provider": "aiand",
     "max_input_tokens": 262144,
@@ -23479,9 +23481,11 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 7.5e-08,
+    "cache_read_input_token_cost_flex": 3.75e-08,
     "cache_read_input_token_cost_priority": 1.3125e-07,
     "input_cost_per_token": 3e-07,
     "input_cost_per_token_batches": 1.5e-07,
+    "input_cost_per_token_flex": 1.5e-07,
     "input_cost_per_token_priority": 5.25e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
@@ -23489,6 +23493,7 @@
     "mode": "chat",
     "output_cost_per_token": 2.5e-06,
     "output_cost_per_token_batches": 1.25e-06,
+    "output_cost_per_token_flex": 1.25e-06,
     "output_cost_per_token_priority": 4.375e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -23534,6 +23539,7 @@
     "input_cost_per_image_token": 1.25e-06,
     "input_cost_per_token": 1.25e-06,
     "input_cost_per_token_batches": 6.25e-07,
+    "input_cost_per_token_flex": 6.25e-07,
     "input_cost_per_token_priority": 2.1875e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
@@ -23541,6 +23547,7 @@
     "mode": "chat",
     "output_cost_per_token": 1e-05,
     "output_cost_per_token_batches": 5e-06,
+    "output_cost_per_token_flex": 5e-06,
     "output_cost_per_token_priority": 1.75e-05,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -23642,9 +23649,11 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 6.25e-07,
+    "cache_read_input_token_cost_flex": 3.125e-07,
     "cache_read_input_token_cost_priority": 1.09375e-06,
     "input_cost_per_token": 2.5e-06,
     "input_cost_per_token_batches": 1.25e-06,
+    "input_cost_per_token_flex": 1.25e-06,
     "input_cost_per_token_priority": 4.375e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
@@ -23652,6 +23661,7 @@
     "mode": "chat",
     "output_cost_per_token": 1.25e-05,
     "output_cost_per_token_batches": 6.25e-06,
+    "output_cost_per_token_flex": 6.25e-06,
     "output_cost_per_token_priority": 2.1875e-05,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -26553,12 +26563,18 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.9e-08,
+    "cache_read_input_token_cost_flex": 4.95e-08,
+    "cache_read_input_token_cost_priority": 1.7325e-07,
     "input_cost_per_token": 3.96e-07,
+    "input_cost_per_token_flex": 1.98e-07,
+    "input_cost_per_token_priority": 6.93e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.311e-06,
+    "output_cost_per_token_flex": 1.6555e-06,
+    "output_cost_per_token_priority": 5.79425e-06,
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
     "supports_pdf_input": true,
@@ -26647,14 +26663,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.1e-07,
     "cache_read_input_token_cost_flex": 1.05e-07,
+    "cache_read_input_token_cost_priority": 3.675e-07,
     "input_cost_per_token": 8.4e-07,
     "input_cost_per_token_flex": 4.2e-07,
+    "input_cost_per_token_priority": 1.47e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.36e-06,
     "output_cost_per_token_flex": 1.68e-06,
+    "output_cost_per_token_priority": 5.88e-06,
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
     "supports_pdf_input": true,
@@ -41180,10 +41199,13 @@
       "source_key": "azure/standard/1024-x-1024/dall-e-2"
     },
     "_price_status": "unknown",
+    "deprecation_date": "2025-01-27",
+    "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
     "input_cost_per_pixel": 0.0,
     "litellm_provider": "azure",
     "mode": "image_generation",
-    "output_cost_per_token": 0.0
+    "output_cost_per_token": 0.0,
+    "successor_model": "azure/gpt-image-1"
   },
   "azure/standard/1024-x-1024/dall-e-3": {
     "_price_provenance": {
@@ -50032,12 +50054,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.6e-07,
+    "input_cost_per_token_flex": 1.8e-07,
     "input_cost_per_token_priority": 6.3e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.01e-06,
+    "output_cost_per_token_flex": 1.505e-06,
     "output_cost_per_token_priority": 5.2675e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-east-2/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -50165,14 +50189,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.9e-08,
+    "cache_read_input_token_cost_flex": 4.95e-08,
     "cache_read_input_token_cost_priority": 1.7325e-07,
     "input_cost_per_token": 3.96e-07,
+    "input_cost_per_token_flex": 1.98e-07,
     "input_cost_per_token_priority": 6.93e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.311e-06,
+    "output_cost_per_token_flex": 1.6555e-06,
     "output_cost_per_token_priority": 5.79425e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -50353,14 +50380,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.4e-07,
     "cache_read_input_token_cost_flex": 1.2e-07,
+    "cache_read_input_token_cost_priority": 4.2e-07,
     "input_cost_per_token": 9.6e-07,
     "input_cost_per_token_flex": 4.8e-07,
+    "input_cost_per_token_priority": 1.68e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.84e-06,
     "output_cost_per_token_flex": 1.92e-06,
+    "output_cost_per_token_priority": 6.72e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -50379,11 +50409,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-1.html",
     "input_cost_per_token": 7.01666e-07,
+    "input_cost_per_token_flex": 3.50833e-07,
+    "input_cost_per_token_priority": 1.227916e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 2.032411e-06,
+    "output_cost_per_token_flex": 1.016206e-06,
+    "output_cost_per_token_priority": 3.556719e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json",
     "successor_model": "bedrock/ap-south-1/deepseek.v3.2",
     "supports_function_calling": true,
@@ -50426,12 +50460,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.6e-07,
+    "input_cost_per_token_flex": 1.8e-07,
     "input_cost_per_token_priority": 6.3e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.01e-06,
+    "output_cost_per_token_flex": 1.505e-06,
     "output_cost_per_token_priority": 5.2675e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -50815,12 +50851,14 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 7.3e-07,
+    "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.28e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 3.03e-06,
+    "output_cost_per_token_flex": 1.52e-06,
     "output_cost_per_token_priority": 5.3e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json",
     "successor_model": "moonshot/kimi-k3.1-pro",
@@ -50842,12 +50880,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "input_cost_per_token": 7.3e-07,
     "input_cost_per_token_flex": 3.6e-07,
+    "input_cost_per_token_priority": 1.28e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 3.03e-06,
     "output_cost_per_token_flex": 1.52e-06,
+    "output_cost_per_token_priority": 5.3e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "successor_model": "bedrock/ap-northeast-1/moonshotai.kimi-k2.5",
     "supports_function_calling": true,
@@ -51092,12 +51132,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 2.7e-07,
     "input_cost_per_token_flex": 1.35e-07,
+    "input_cost_per_token_priority": 4.725e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.06e-06,
     "output_cost_per_token_flex": 5.3e-07,
+    "output_cost_per_token_priority": 1.855e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json",
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -51135,11 +51177,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html",
     "input_cost_per_token": 5.4e-07,
+    "input_cost_per_token_flex": 2.7e-07,
+    "input_cost_per_token_priority": 9.45e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 2.18e-06,
+    "output_cost_per_token_flex": 1.09e-06,
+    "output_cost_per_token_priority": 3.815e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json",
     "successor_model": "bedrock/ap-south-1/qwen.qwen3-coder-next",
     "supports_function_calling": true,
@@ -51155,12 +51201,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -51200,12 +51248,14 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 6.4e-07,
+    "input_cost_per_token_flex": 3.2e-07,
     "input_cost_per_token_priority": 1.12e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 3.22e-06,
+    "output_cost_per_token_flex": 1.61e-06,
     "output_cost_per_token_priority": 5.64e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-1/index.json",
     "supports_audio_input": false,
@@ -51420,14 +51470,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.375e-07,
     "cache_read_input_token_cost_flex": 1.1875e-07,
+    "cache_read_input_token_cost_priority": 4.15625e-07,
     "input_cost_per_token": 9.5e-07,
     "input_cost_per_token_flex": 4.75e-07,
+    "input_cost_per_token_priority": 1.6625e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.8e-06,
     "output_cost_per_token_flex": 1.9e-06,
+    "output_cost_per_token_priority": 6.65e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-2/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -51445,12 +51498,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.6e-07,
+    "input_cost_per_token_flex": 1.8e-07,
     "input_cost_per_token_priority": 6.3e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.96e-06,
+    "output_cost_per_token_flex": 1.48e-06,
     "output_cost_per_token_priority": 5.18e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-northeast-2/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -51568,14 +51623,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.35e-07,
     "cache_read_input_token_cost_flex": 1.175e-07,
+    "cache_read_input_token_cost_priority": 4.1125e-07,
     "input_cost_per_token": 9.4e-07,
     "input_cost_per_token_flex": 4.7e-07,
+    "input_cost_per_token_priority": 1.645e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.76e-06,
     "output_cost_per_token_flex": 1.88e-06,
+    "output_cost_per_token_priority": 6.58e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -51594,11 +51652,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-1.html",
     "input_cost_per_token": 6.82424e-07,
+    "input_cost_per_token_flex": 3.41212e-07,
+    "input_cost_per_token_priority": 1.194242e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 1.976678e-06,
+    "output_cost_per_token_flex": 9.88339e-07,
+    "output_cost_per_token_priority": 3.459187e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
     "successor_model": "bedrock/ap-south-1/deepseek.v3.2",
     "supports_function_calling": true,
@@ -51641,12 +51703,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.5e-07,
+    "input_cost_per_token_flex": 1.75e-07,
     "input_cost_per_token_priority": 6.125e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.95e-06,
+    "output_cost_per_token_flex": 1.475e-06,
     "output_cost_per_token_priority": 5.1625e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -52111,12 +52175,14 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 7.1e-07,
+    "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.24e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 2.94e-06,
+    "output_cost_per_token_flex": 1.47e-06,
     "output_cost_per_token_priority": 5.15e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
     "successor_model": "moonshot/kimi-k3.1-pro",
@@ -52138,12 +52204,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "input_cost_per_token": 7.1e-07,
     "input_cost_per_token_flex": 3.6e-07,
+    "input_cost_per_token_priority": 1.24e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 2.94e-06,
     "output_cost_per_token_flex": 1.47e-06,
+    "output_cost_per_token_priority": 5.15e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "successor_model": "bedrock/ap-south-1/moonshotai.kimi-k2.5",
     "supports_function_calling": true,
@@ -52388,12 +52456,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 2.6e-07,
     "input_cost_per_token_flex": 1.3e-07,
+    "input_cost_per_token_priority": 4.55e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.04e-06,
     "output_cost_per_token_flex": 5.2e-07,
+    "output_cost_per_token_priority": 1.82e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -52431,11 +52501,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html",
     "input_cost_per_token": 5.3e-07,
+    "input_cost_per_token_flex": 2.65e-07,
+    "input_cost_per_token_priority": 9.275e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 2.12e-06,
+    "output_cost_per_token_flex": 1.06e-06,
+    "output_cost_per_token_priority": 3.71e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
     "successor_model": "bedrock/ap-south-1/qwen.qwen3-coder-next",
     "supports_function_calling": true,
@@ -52451,12 +52525,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -52498,12 +52574,14 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 6.2e-07,
+    "input_cost_per_token_flex": 3.1e-07,
     "input_cost_per_token_priority": 1.09e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 3.13e-06,
+    "output_cost_per_token_flex": 1.56e-06,
     "output_cost_per_token_priority": 5.48e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
     "supports_audio_input": false,
@@ -52718,14 +52796,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.7e-07,
     "cache_read_input_token_cost_flex": 1.35e-07,
+    "cache_read_input_token_cost_priority": 4.725e-07,
     "input_cost_per_token": 1.08e-06,
     "input_cost_per_token_flex": 5.4e-07,
+    "input_cost_per_token_priority": 1.89e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 4.32e-06,
     "output_cost_per_token_flex": 2.16e-06,
+    "output_cost_per_token_priority": 7.56e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -52743,12 +52824,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 4.1e-07,
+    "input_cost_per_token_flex": 2.05e-07,
     "input_cost_per_token_priority": 7.175e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.39e-06,
+    "output_cost_per_token_flex": 1.695e-06,
     "output_cost_per_token_priority": 5.9325e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -52867,12 +52950,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.2e-07,
+    "input_cost_per_token_flex": 1.6e-07,
     "input_cost_per_token_priority": 5.6e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.63e-06,
+    "output_cost_per_token_flex": 1.315e-06,
     "output_cost_per_token_priority": 4.6025e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-2/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -53272,11 +53357,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-1.html",
     "input_cost_per_token": 6e-07,
+    "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 1.74e-06,
+    "output_cost_per_token_flex": 8.7e-07,
+    "output_cost_per_token_priority": 3.045e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-3/index.json",
     "successor_model": "bedrock/ap-south-1/deepseek.v3.2",
     "supports_function_calling": true,
@@ -53292,12 +53381,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 7.4e-07,
     "input_cost_per_token_flex": 3.7e-07,
+    "input_cost_per_token_priority": 1.295e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 156000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 2.22e-06,
     "output_cost_per_token_flex": 1.11e-06,
+    "output_cost_per_token_priority": 3.885e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-2.md",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -53315,12 +53406,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.2e-07,
+    "input_cost_per_token_flex": 1.6e-07,
     "input_cost_per_token_priority": 5.6e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.64e-06,
+    "output_cost_per_token_flex": 1.32e-06,
     "output_cost_per_token_priority": 4.62e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-3/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -53343,12 +53436,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-minimax-minimax-m2-1.html",
     "input_cost_per_token": 3.6e-07,
     "input_cost_per_token_flex": 1.8e-07,
+    "input_cost_per_token_priority": 6.3e-07,
     "litellm_provider": "bedrock",
     "max_input_tokens": 196000,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-minimax-minimax-m2-1.html",
     "successor_model": "bedrock/ap-southeast-3/minimax.minimax-m2.5",
     "supports_audio_input": false,
@@ -53366,12 +53461,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 3.6e-07,
     "input_cost_per_token_flex": 1.8e-07,
+    "input_cost_per_token_priority": 6.3e-07,
     "litellm_provider": "bedrock",
     "max_input_tokens": 196000,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-minimax-minimax-m2-5.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -53416,12 +53513,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 7.2e-07,
     "input_cost_per_token_flex": 3.6e-07,
+    "input_cost_per_token_priority": 1.26e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 3.6e-06,
     "output_cost_per_token_flex": 1.8e-06,
+    "output_cost_per_token_priority": 6.3e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-5.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -53519,12 +53618,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 2.3e-07,
     "input_cost_per_token_flex": 1.15e-07,
+    "input_cost_per_token_priority": 4.025e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 9.1e-07,
     "output_cost_per_token_flex": 4.55e-07,
+    "output_cost_per_token_priority": 1.5925e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-3/index.json",
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -53562,11 +53663,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html",
     "input_cost_per_token": 4.7e-07,
+    "input_cost_per_token_flex": 2.35e-07,
+    "input_cost_per_token_priority": 8.225e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.87e-06,
+    "output_cost_per_token_flex": 9.35e-07,
+    "output_cost_per_token_priority": 3.2725e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-3/index.json",
     "successor_model": "bedrock/ap-south-1/qwen.qwen3-coder-next",
     "supports_function_calling": true,
@@ -53582,12 +53687,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -53757,14 +53864,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.175e-07,
     "cache_read_input_token_cost_flex": 1.0875e-07,
+    "cache_read_input_token_cost_priority": 3.80625e-07,
     "input_cost_per_token": 8.7e-07,
     "input_cost_per_token_flex": 4.35e-07,
+    "input_cost_per_token_priority": 1.5225e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.48e-06,
     "output_cost_per_token_flex": 1.74e-06,
+    "output_cost_per_token_priority": 6.09e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-4/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -53782,12 +53892,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.3e-07,
+    "input_cost_per_token_flex": 1.65e-07,
     "input_cost_per_token_priority": 5.775e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.71e-06,
+    "output_cost_per_token_flex": 1.355e-06,
     "output_cost_per_token_priority": 4.7425e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-4/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -53831,12 +53943,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 4.1e-07,
+    "input_cost_per_token_flex": 2.05e-07,
     "input_cost_per_token_priority": 7.175e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.39e-06,
+    "output_cost_per_token_flex": 1.695e-06,
     "output_cost_per_token_priority": 5.9325e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-5/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -53857,12 +53971,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.2e-07,
+    "input_cost_per_token_flex": 1.6e-07,
     "input_cost_per_token_priority": 5.6e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.63e-06,
+    "output_cost_per_token_flex": 1.315e-06,
     "output_cost_per_token_priority": 4.6025e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-6/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -53906,12 +54022,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 4.1e-07,
+    "input_cost_per_token_flex": 2.05e-07,
     "input_cost_per_token_priority": 7.175e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.39e-06,
+    "output_cost_per_token_flex": 1.695e-06,
     "output_cost_per_token_priority": 5.9325e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-7/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -53932,14 +54050,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 8.8e-08,
+    "cache_read_input_token_cost_flex": 4.4e-08,
     "cache_read_input_token_cost_priority": 1.54e-07,
     "input_cost_per_token": 3.52e-07,
+    "input_cost_per_token_flex": 1.76e-07,
     "input_cost_per_token_priority": 6.16e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.97e-06,
+    "output_cost_per_token_flex": 1.485e-06,
     "output_cost_per_token_priority": 5.1975e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ca-central-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -53983,12 +54104,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.2e-07,
+    "input_cost_per_token_flex": 1.6e-07,
     "input_cost_per_token_priority": 5.6e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.67e-06,
+    "output_cost_per_token_flex": 1.335e-06,
     "output_cost_per_token_priority": 4.6725e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ca-central-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -54094,14 +54217,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.35e-08,
+    "cache_read_input_token_cost_flex": 4.675e-08,
     "cache_read_input_token_cost_priority": 1.63625e-07,
     "input_cost_per_token": 3.74e-07,
+    "input_cost_per_token_flex": 1.87e-07,
     "input_cost_per_token_priority": 6.545e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.091e-06,
+    "output_cost_per_token_flex": 1.5455e-06,
     "output_cost_per_token_priority": 5.40925e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ca-west-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -54122,12 +54248,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.4e-07,
+    "input_cost_per_token_flex": 1.7e-07,
     "input_cost_per_token_priority": 5.95e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.81e-06,
+    "output_cost_per_token_flex": 1.405e-06,
     "output_cost_per_token_priority": 4.9175e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ca-west-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -55000,14 +55128,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 1.0725e-07,
+    "cache_read_input_token_cost_flex": 5.3625e-08,
     "cache_read_input_token_cost_priority": 1.87688e-07,
     "input_cost_per_token": 4.29e-07,
+    "input_cost_per_token_flex": 2.145e-07,
     "input_cost_per_token_priority": 7.5075e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.597e-06,
+    "output_cost_per_token_flex": 1.7985e-06,
     "output_cost_per_token_priority": 6.29475e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-central-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -55170,12 +55301,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.9e-07,
+    "input_cost_per_token_flex": 1.95e-07,
     "input_cost_per_token_priority": 6.825e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.27e-06,
+    "output_cost_per_token_flex": 1.635e-06,
     "output_cost_per_token_priority": 5.7225e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-central-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -55424,12 +55557,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 2.9e-07,
     "input_cost_per_token_flex": 1.45e-07,
+    "input_cost_per_token_priority": 5.075e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.16e-06,
     "output_cost_per_token_flex": 5.8e-07,
+    "output_cost_per_token_priority": 2.03e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-central-1/index.json",
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -55466,12 +55601,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -55607,14 +55744,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.075e-08,
+    "cache_read_input_token_cost_flex": 4.5375e-08,
     "cache_read_input_token_cost_priority": 1.58813e-07,
     "input_cost_per_token": 3.63e-07,
+    "input_cost_per_token_flex": 1.815e-07,
     "input_cost_per_token_priority": 6.3525e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.992e-06,
+    "output_cost_per_token_flex": 1.496e-06,
     "output_cost_per_token_priority": 5.236e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-north-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -55753,12 +55893,18 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.075e-08,
+    "cache_read_input_token_cost_flex": 4.5375e-08,
+    "cache_read_input_token_cost_priority": 1.58813e-07,
     "input_cost_per_token": 3.63e-07,
+    "input_cost_per_token_flex": 1.815e-07,
+    "input_cost_per_token_priority": 6.3525e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.992e-06,
+    "output_cost_per_token_flex": 1.496e-06,
+    "output_cost_per_token_priority": 5.236e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-north-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -55823,14 +55969,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.175e-07,
     "cache_read_input_token_cost_flex": 1.0875e-07,
+    "cache_read_input_token_cost_priority": 3.80625e-07,
     "input_cost_per_token": 8.7e-07,
     "input_cost_per_token_flex": 4.35e-07,
+    "input_cost_per_token_priority": 1.5225e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.48e-06,
     "output_cost_per_token_flex": 1.74e-06,
+    "output_cost_per_token_priority": 6.09e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-north-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -55848,12 +55997,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.3e-07,
+    "input_cost_per_token_flex": 1.65e-07,
     "input_cost_per_token_priority": 5.775e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.72e-06,
+    "output_cost_per_token_flex": 1.36e-06,
     "output_cost_per_token_priority": 4.76e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-north-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -56132,14 +56283,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 1.32e-07,
+    "cache_read_input_token_cost_flex": 6.6e-08,
     "cache_read_input_token_cost_priority": 2.31e-07,
     "input_cost_per_token": 5.28e-07,
+    "input_cost_per_token_flex": 2.64e-07,
     "input_cost_per_token_priority": 9.24e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 4.411e-06,
+    "output_cost_per_token_flex": 2.2055e-06,
     "output_cost_per_token_priority": 7.71925e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -56258,12 +56412,18 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 1.32e-07,
+    "cache_read_input_token_cost_flex": 6.6e-08,
+    "cache_read_input_token_cost_priority": 2.31e-07,
     "input_cost_per_token": 5.28e-07,
+    "input_cost_per_token_flex": 2.64e-07,
+    "input_cost_per_token_priority": 9.24e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 4.411e-06,
+    "output_cost_per_token_flex": 2.2055e-06,
+    "output_cost_per_token_priority": 7.71925e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -56328,14 +56488,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 3.2e-07,
     "cache_read_input_token_cost_flex": 1.6e-07,
+    "cache_read_input_token_cost_priority": 5.6e-07,
     "input_cost_per_token": 1.28e-06,
     "input_cost_per_token_flex": 6.4e-07,
+    "input_cost_per_token_priority": 2.24e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 5.21e-06,
     "output_cost_per_token_flex": 2.605e-06,
+    "output_cost_per_token_priority": 9.1175e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -56353,12 +56516,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 4.81e-07,
+    "input_cost_per_token_flex": 2.405e-07,
     "input_cost_per_token_priority": 8.4175e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 4.1e-06,
+    "output_cost_per_token_flex": 2.05e-06,
     "output_cost_per_token_priority": 7.175e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -56485,12 +56650,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-minimax-minimax-m2-1.html",
     "input_cost_per_token": 3.6e-07,
     "input_cost_per_token_flex": 1.8e-07,
+    "input_cost_per_token_priority": 6.3e-07,
     "litellm_provider": "bedrock",
     "max_input_tokens": 196000,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-minimax-minimax-m2-1.html",
     "successor_model": "bedrock/eu-south-1/minimax.minimax-m2.5",
     "supports_audio_input": false,
@@ -56508,12 +56675,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 3.6e-07,
     "input_cost_per_token_flex": 1.8e-07,
+    "input_cost_per_token_priority": 6.3e-07,
     "litellm_provider": "bedrock",
     "max_input_tokens": 196000,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-minimax-minimax-m2-5.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -56935,12 +57104,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 2.9e-07,
     "input_cost_per_token_flex": 1.45e-07,
+    "input_cost_per_token_priority": 5.075e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.16e-06,
     "output_cost_per_token_flex": 5.8e-07,
+    "output_cost_per_token_priority": 2.03e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-1/index.json",
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -56977,12 +57148,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -56998,12 +57171,14 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 6.2e-07,
+    "input_cost_per_token_flex": 3.1e-07,
     "input_cost_per_token_priority": 1.09e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 3.12e-06,
+    "output_cost_per_token_flex": 1.56e-06,
     "output_cost_per_token_priority": 5.46e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-1/index.json",
     "supports_audio_input": false,
@@ -57121,14 +57296,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.075e-08,
+    "cache_read_input_token_cost_flex": 4.5375e-08,
     "cache_read_input_token_cost_priority": 1.58813e-07,
     "input_cost_per_token": 3.63e-07,
+    "input_cost_per_token_flex": 1.815e-07,
     "input_cost_per_token_priority": 6.3525e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.205e-06,
+    "output_cost_per_token_flex": 1.6025e-06,
     "output_cost_per_token_priority": 5.60875e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-2/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -57222,12 +57400,18 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.075e-08,
+    "cache_read_input_token_cost_flex": 4.5375e-08,
+    "cache_read_input_token_cost_priority": 1.58813e-07,
     "input_cost_per_token": 3.63e-07,
+    "input_cost_per_token_flex": 1.815e-07,
+    "input_cost_per_token_priority": 6.3525e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.205e-06,
+    "output_cost_per_token_flex": 1.6025e-06,
+    "output_cost_per_token_priority": 5.60875e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-2/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -57292,14 +57476,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.2e-07,
     "cache_read_input_token_cost_flex": 1.1e-07,
+    "cache_read_input_token_cost_priority": 3.85e-07,
     "input_cost_per_token": 8.8e-07,
     "input_cost_per_token_flex": 4.4e-07,
+    "input_cost_per_token_priority": 1.54e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.52e-06,
     "output_cost_per_token_flex": 1.76e-06,
+    "output_cost_per_token_priority": 6.16e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-2/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -57317,12 +57504,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.3e-07,
+    "input_cost_per_token_flex": 1.65e-07,
     "input_cost_per_token_priority": 5.775e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.75e-06,
+    "output_cost_per_token_flex": 1.375e-06,
     "output_cost_per_token_priority": 4.8125e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-south-2/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -57343,14 +57532,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.35e-08,
+    "cache_read_input_token_cost_flex": 4.675e-08,
     "cache_read_input_token_cost_priority": 1.63625e-07,
     "input_cost_per_token": 3.74e-07,
+    "input_cost_per_token_flex": 1.87e-07,
     "input_cost_per_token_priority": 6.545e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.157e-06,
+    "output_cost_per_token_flex": 1.5785e-06,
     "output_cost_per_token_priority": 5.52475e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -57469,12 +57661,18 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 9.35e-08,
+    "cache_read_input_token_cost_flex": 4.675e-08,
+    "cache_read_input_token_cost_priority": 1.63625e-07,
     "input_cost_per_token": 3.74e-07,
+    "input_cost_per_token_flex": 1.87e-07,
+    "input_cost_per_token_priority": 6.545e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.157e-06,
+    "output_cost_per_token_flex": 1.5785e-06,
+    "output_cost_per_token_priority": 5.52475e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -57539,14 +57737,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.3e-07,
     "cache_read_input_token_cost_flex": 1.15e-07,
+    "cache_read_input_token_cost_priority": 4.025e-07,
     "input_cost_per_token": 9.2e-07,
     "input_cost_per_token_flex": 4.6e-07,
+    "input_cost_per_token_priority": 1.61e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.68e-06,
     "output_cost_per_token_flex": 1.84e-06,
+    "output_cost_per_token_priority": 6.44e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -57602,12 +57803,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.4e-07,
+    "input_cost_per_token_flex": 1.7e-07,
     "input_cost_per_token_priority": 5.95e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.87e-06,
+    "output_cost_per_token_flex": 1.435e-06,
     "output_cost_per_token_priority": 5.0225e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -58337,12 +58540,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -58382,12 +58587,14 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 6.2e-07,
+    "input_cost_per_token_flex": 3.1e-07,
     "input_cost_per_token_priority": 1.09e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 3.12e-06,
+    "output_cost_per_token_flex": 1.56e-06,
     "output_cost_per_token_priority": 5.46e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json",
     "supports_audio_input": false,
@@ -58574,11 +58781,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-1.html",
     "input_cost_per_token": 8.99985e-07,
+    "input_cost_per_token_flex": 4.49993e-07,
+    "input_cost_per_token_priority": 1.574974e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 2.606853e-06,
+    "output_cost_per_token_flex": 1.303427e-06,
+    "output_cost_per_token_priority": 4.561993e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json",
     "successor_model": "bedrock/eu-west-2/deepseek.v3.2",
     "supports_function_calling": true,
@@ -58619,12 +58830,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 4.2e-07,
+    "input_cost_per_token_flex": 2.1e-07,
     "input_cost_per_token_priority": 7.35e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.52e-06,
+    "output_cost_per_token_flex": 1.76e-06,
     "output_cost_per_token_priority": 6.16e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -59300,12 +59513,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 3.4e-07,
     "input_cost_per_token_flex": 1.7e-07,
+    "input_cost_per_token_priority": 5.95e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 1.37e-06,
     "output_cost_per_token_flex": 6.85e-07,
+    "output_cost_per_token_priority": 2.3975e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json",
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -59343,11 +59558,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html",
     "input_cost_per_token": 7e-07,
+    "input_cost_per_token_flex": 3.5e-07,
+    "input_cost_per_token_priority": 1.225e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 2.79e-06,
+    "output_cost_per_token_flex": 1.395e-06,
+    "output_cost_per_token_priority": 4.8825e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json",
     "successor_model": "bedrock/eu-west-1/qwen.qwen3-coder-next",
     "supports_function_calling": true,
@@ -59412,12 +59631,14 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 8.2e-07,
+    "input_cost_per_token_flex": 4.1e-07,
     "input_cost_per_token_priority": 1.44e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 4.12e-06,
+    "output_cost_per_token_flex": 2.06e-06,
     "output_cost_per_token_priority": 7.21e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json",
     "supports_audio_input": false,
@@ -59535,14 +59756,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 1.21e-07,
+    "cache_read_input_token_cost_flex": 6.05e-08,
     "cache_read_input_token_cost_priority": 2.1175e-07,
     "input_cost_per_token": 4.84e-07,
+    "input_cost_per_token_flex": 2.42e-07,
     "input_cost_per_token_priority": 8.47e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 4.059e-06,
+    "output_cost_per_token_flex": 2.0295e-06,
     "output_cost_per_token_priority": 7.10325e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-3/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -59636,12 +59860,18 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 1.21e-07,
+    "cache_read_input_token_cost_flex": 6.05e-08,
+    "cache_read_input_token_cost_priority": 2.1175e-07,
     "input_cost_per_token": 4.84e-07,
+    "input_cost_per_token_flex": 2.42e-07,
+    "input_cost_per_token_priority": 8.47e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 4.059e-06,
+    "output_cost_per_token_flex": 2.0295e-06,
+    "output_cost_per_token_priority": 7.10325e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-3/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -59706,14 +59936,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.95e-07,
     "cache_read_input_token_cost_flex": 1.475e-07,
+    "cache_read_input_token_cost_priority": 5.1625e-07,
     "input_cost_per_token": 1.18e-06,
     "input_cost_per_token_flex": 5.9e-07,
+    "input_cost_per_token_priority": 2.065e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 4.72e-06,
     "output_cost_per_token_flex": 2.36e-06,
+    "output_cost_per_token_priority": 8.26e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-3/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -59750,12 +59983,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 4.4e-07,
+    "input_cost_per_token_flex": 2.2e-07,
     "input_cost_per_token_priority": 7.7e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.69e-06,
+    "output_cost_per_token_flex": 1.845e-06,
     "output_cost_per_token_priority": 6.4575e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-3/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -60030,14 +60265,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.5e-07,
     "cache_read_input_token_cost_flex": 1.25e-07,
+    "cache_read_input_token_cost_priority": 4.375e-07,
     "input_cost_per_token": 1e-06,
     "input_cost_per_token_flex": 5e-07,
+    "input_cost_per_token_priority": 1.75e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 4e-06,
     "output_cost_per_token_flex": 2e-06,
+    "output_cost_per_token_priority": 7e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/il-central-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -60055,12 +60293,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.8e-07,
+    "input_cost_per_token_flex": 1.9e-07,
     "input_cost_per_token_priority": 6.65e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.13e-06,
+    "output_cost_per_token_flex": 1.565e-06,
     "output_cost_per_token_priority": 5.4775e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/il-central-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -60564,14 +60804,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2e-07,
     "cache_read_input_token_cost_flex": 1e-07,
+    "cache_read_input_token_cost_priority": 3.5e-07,
     "input_cost_per_token": 8e-07,
     "input_cost_per_token_flex": 4e-07,
+    "input_cost_per_token_priority": 1.4e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 3.2e-06,
     "output_cost_per_token_flex": 1.6e-06,
+    "output_cost_per_token_priority": 5.6e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/me-central-1/index.json",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -60591,12 +60834,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 2.5e-06,
     "output_cost_per_token_flex": 1.25e-06,
+    "output_cost_per_token_priority": 4.38e-06,
     "source": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/bedrock/USD/current/bedrock.json",
     "successor_model": "bedrock/moonshotai.kimi-k2.5",
     "supports_function_calling": true,
@@ -61107,12 +61352,14 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 7.3e-07,
+    "input_cost_per_token_flex": 3.6e-07,
     "input_cost_per_token_priority": 1.28e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 3.03e-06,
+    "output_cost_per_token_flex": 1.52e-06,
     "output_cost_per_token_priority": 5.3e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/sa-east-1/index.json",
     "successor_model": "moonshot/kimi-k3.1-pro",
@@ -61134,12 +61381,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "input_cost_per_token": 7.3e-07,
     "input_cost_per_token_flex": 3.6e-07,
+    "input_cost_per_token_priority": 1.28e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 3.03e-06,
     "output_cost_per_token_flex": 1.52e-06,
+    "output_cost_per_token_priority": 5.3e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "successor_model": "bedrock/sa-east-1/moonshotai.kimi-k2.5",
     "supports_function_calling": true,
@@ -61406,12 +61655,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.44e-06,
     "output_cost_per_token_flex": 7.2e-07,
+    "output_cost_per_token_priority": 2.52e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -61451,12 +61702,14 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 6.4e-07,
+    "input_cost_per_token_flex": 3.2e-07,
     "input_cost_per_token_priority": 1.12e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 3.22e-06,
+    "output_cost_per_token_flex": 1.61e-06,
     "output_cost_per_token_priority": 5.64e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/sa-east-1/index.json",
     "supports_audio_input": false,
@@ -61662,14 +61915,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 8.25e-08,
+    "cache_read_input_token_cost_flex": 4.125e-08,
     "cache_read_input_token_cost_priority": 1.44375e-07,
     "input_cost_per_token": 3.3e-07,
+    "input_cost_per_token_flex": 1.65e-07,
     "input_cost_per_token_priority": 5.775e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.75e-06,
+    "output_cost_per_token_flex": 1.375e-06,
     "output_cost_per_token_priority": 4.8125e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/us-east-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -61977,12 +62233,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 2.5e-06,
     "output_cost_per_token_flex": 1.25e-06,
+    "output_cost_per_token_priority": 4.38e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "successor_model": "bedrock/us-east-1/moonshotai.kimi-k2.5",
     "supports_function_calling": true,
@@ -62076,14 +62334,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 8.25e-08,
+    "cache_read_input_token_cost_flex": 4.125e-08,
     "cache_read_input_token_cost_priority": 1.44375e-07,
     "input_cost_per_token": 3.3e-07,
+    "input_cost_per_token_flex": 1.65e-07,
     "input_cost_per_token_priority": 5.775e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.75e-06,
+    "output_cost_per_token_flex": 1.375e-06,
     "output_cost_per_token_priority": 4.8125e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/us-east-2/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -62262,12 +62523,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 2.5e-06,
     "output_cost_per_token_flex": 1.25e-06,
+    "output_cost_per_token_priority": 4.38e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "successor_model": "bedrock/us-east-2/moonshotai.kimi-k2.5",
     "supports_function_calling": true,
@@ -62307,12 +62570,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 5e-07,
     "input_cost_per_token_flex": 2.5e-07,
+    "input_cost_per_token_priority": 8.75e-07,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
     "output_cost_per_token_flex": 6e-07,
+    "output_cost_per_token_priority": 2.1e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -64131,14 +64396,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 1.0725e-07,
+    "cache_read_input_token_cost_flex": 5.3625e-08,
     "cache_read_input_token_cost_priority": 1.87688e-07,
     "input_cost_per_token": 4.29e-07,
+    "input_cost_per_token_flex": 2.145e-07,
     "input_cost_per_token_priority": 7.5075e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.351e-06,
+    "output_cost_per_token_flex": 1.6755e-06,
     "output_cost_per_token_priority": 5.86425e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/us-west-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -64207,12 +64475,14 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "input_cost_per_token": 3.9e-07,
+    "input_cost_per_token_flex": 1.95e-07,
     "input_cost_per_token_priority": 6.825e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.21e-06,
+    "output_cost_per_token_flex": 1.605e-06,
     "output_cost_per_token_priority": 5.6175e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/us-west-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -64453,14 +64723,17 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 8.25e-08,
+    "cache_read_input_token_cost_flex": 4.125e-08,
     "cache_read_input_token_cost_priority": 1.44375e-07,
     "input_cost_per_token": 3.3e-07,
+    "input_cost_per_token_flex": 1.65e-07,
     "input_cost_per_token_priority": 5.775e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 2.75e-06,
+    "output_cost_per_token_flex": 1.375e-06,
     "output_cost_per_token_priority": 4.8125e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/us-west-2/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -64752,12 +65025,14 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_flex": 3e-07,
+    "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16000,
     "mode": "chat",
     "output_cost_per_token": 2.5e-06,
     "output_cost_per_token_flex": 1.25e-06,
+    "output_cost_per_token_priority": 4.38e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k2-thinking.html",
     "successor_model": "bedrock/us-west-2/moonshotai.kimi-k2.5",
     "supports_function_calling": true,
@@ -64797,12 +65072,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 5e-07,
     "input_cost_per_token_flex": 2.5e-07,
+    "input_cost_per_token_priority": 8.75e-07,
     "litellm_provider": "bedrock",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
     "output_cost_per_token_flex": 6e-07,
+    "output_cost_per_token_priority": 2.1e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-next.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -82119,11 +82396,11 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 3.95e-06
   },
-  "chutes/zai-org/GLM-5.2-TEE-H200": {
+  "chutes/zai-org/GLM-5.2-W4AFP8-TEE": {
     "_price_provenance": {
       "provider_id": "chutes",
       "source": "models.dev",
-      "source_key": "zai-org/GLM-5.2-TEE-H200",
+      "source_key": "zai-org/GLM-5.2-W4AFP8-TEE",
       "source_unit": "USD per million tokens"
     },
     "_price_status": "computable",
@@ -82135,8 +82412,8 @@
     "cache_read_input_token_cost": 1.05e-07,
     "input_cost_per_token": 1.0500000000000001e-06,
     "litellm_provider": "chutes",
-    "max_output_tokens": 0,
-    "max_tokens": 262144,
+    "max_output_tokens": 65535,
+    "max_tokens": 1048576,
     "output_cost_per_token": 3.35e-06
   },
   "chutes/zai-org/GLM-5.3": {
@@ -85313,6 +85590,28 @@
     "max_output_tokens": 524288,
     "max_tokens": 1000000,
     "output_cost_per_token": 6e-07
+  },
+  "cloudflare-ai-gateway/minimax/m4": {
+    "_price_provenance": {
+      "provider_id": "cloudflare-ai-gateway",
+      "source": "models.dev",
+      "source_key": "minimax/m4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.05,
+      "cache_write": 0.8,
+      "input": 0.8,
+      "output": 3.1
+    },
+    "cache_creation_input_token_cost": 8.000000000000001e-07,
+    "cache_read_input_token_cost": 5.0000000000000004e-08,
+    "input_cost_per_token": 8.000000000000001e-07,
+    "litellm_provider": "cloudflare-ai-gateway",
+    "max_output_tokens": 262144,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 3.1e-06
   },
   "cloudflare-ai-gateway/moonshotai/kimi-k3": {
     "_price_provenance": {
@@ -96114,6 +96413,46 @@
     "max_tokens": 256000,
     "output_cost_per_token": 2.4e-07
   },
+  "cortecs/orion-plus": {
+    "_price_provenance": {
+      "provider_id": "cortecs",
+      "source": "models.dev",
+      "source_key": "orion-plus",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.026,
+      "input": 0.104,
+      "output": 0.613
+    },
+    "cache_read_input_token_cost": 2.5999999999999998e-08,
+    "input_cost_per_token": 1.0399999999999999e-07,
+    "litellm_provider": "cortecs",
+    "max_output_tokens": 32768,
+    "max_tokens": 262144,
+    "output_cost_per_token": 6.13e-07
+  },
+  "cortecs/orion-pro": {
+    "_price_provenance": {
+      "provider_id": "cortecs",
+      "source": "models.dev",
+      "source_key": "orion-pro",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.037,
+      "input": 0.147,
+      "output": 1.532
+    },
+    "cache_read_input_token_cost": 3.7e-08,
+    "input_cost_per_token": 1.4699999999999998e-07,
+    "litellm_provider": "cortecs",
+    "max_output_tokens": 32768,
+    "max_tokens": 262144,
+    "output_cost_per_token": 1.5320000000000001e-06
+  },
   "cortecs/pixtral-large-2502": {
     "_price_provenance": {
       "provider_id": "cortecs",
@@ -96327,14 +96666,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.189,
-      "output": 1.281
+      "cache_read": 0.026,
+      "input": 0.104,
+      "output": 0.613
     },
-    "input_cost_per_token": 1.89e-07,
+    "cache_read_input_token_cost": 2.5999999999999998e-08,
+    "input_cost_per_token": 1.0399999999999999e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 64000,
-    "max_tokens": 262000,
-    "output_cost_per_token": 1.2809999999999999e-06
+    "max_tokens": 262144,
+    "output_cost_per_token": 6.13e-07
   },
   "cortecs/qwen3.8-2.4t-a95b": {
     "_price_provenance": {
@@ -105124,6 +105465,15 @@
     "mode": "chat",
     "output_cost_per_token": 6.00001e-06,
     "output_dbu_cost_per_token": 0.000107143,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 2.49998e-06,
+        "cache_read_input_token_cost": 6.2503e-07,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 2.49998e-06,
+        "output_cost_per_token": 7.50001e-06
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text"
@@ -105144,6 +105494,7 @@
     },
     "_price_status": "computable",
     "cache_creation_input_token_cost": 1.99998e-06,
+    "cache_creation_input_token_cost_above_200k_tokens": 4.00002e-06,
     "cache_read_input_token_cost": 5.0002e-07,
     "cache_read_input_token_cost_above_200k_tokens": 9.9999e-07,
     "input_cost_per_token": 1.99998e-06,
@@ -105158,7 +105509,20 @@
     "mode": "chat",
     "output_cost_per_token": 6.00001e-06,
     "output_cost_per_token_above_200k_tokens": 1.200002e-05,
-    "output_dbu_cost_per_token": 0.00010714,
+    "output_dbu_cost_per_token": 0.000107143,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 2.49998e-06,
+        "cache_creation_input_token_cost_above_200k_tokens": 5.00003e-06,
+        "cache_read_input_token_cost": 6.2503e-07,
+        "cache_read_input_token_cost_above_200k_tokens": 1.24999e-06,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 2.49998e-06,
+        "input_cost_per_token_above_200k_tokens": 5.00003e-06,
+        "output_cost_per_token": 7.50001e-06,
+        "output_cost_per_token_above_200k_tokens": 1.500002e-05
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -110122,11 +110486,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-1.html",
     "input_cost_per_token": 5.8e-07,
+    "input_cost_per_token_flex": 2.9e-07,
+    "input_cost_per_token_priority": 1.015e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 1.68e-06,
+    "output_cost_per_token_flex": 8.4e-07,
+    "output_cost_per_token_priority": 2.94e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-v3-1.html",
     "successor_model": "deepseek.v3.2",
     "supports_function_calling": true,
@@ -126465,6 +126833,7 @@
       "cache_write": 1.99998,
       "context_over_200k": {
         "cache_read": 0.99999,
+        "cache_write": 4.00002,
         "input": 4.00002,
         "output": 12.00002
       },
@@ -126473,6 +126842,7 @@
       "tiers": [
         {
           "cache_read": 0.99999,
+          "cache_write": 4.00002,
           "input": 4.00002,
           "output": 12.00002,
           "tier": {
@@ -126733,14 +127103,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.64962,
-      "output": 3.2481
+      "input": 0.64806,
+      "output": 3.240301
     },
-    "input_cost_per_token": 6.4962e-07,
+    "input_cost_per_token": 6.480599999999999e-07,
     "litellm_provider": "edenai",
     "max_output_tokens": 262144,
     "max_tokens": 262144,
-    "output_cost_per_token": 3.2481e-06
+    "output_cost_per_token": 3.240301e-06
   },
   "edenai/kimi-k2.7-code": {
     "_price_provenance": {
@@ -127255,14 +127625,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.32481,
-      "output": 0.43308
+      "input": 0.32403,
+      "output": 0.43204
     },
-    "input_cost_per_token": 3.2481e-07,
+    "input_cost_per_token": 3.2402999999999997e-07,
     "litellm_provider": "edenai",
     "max_output_tokens": 100000,
     "max_tokens": 100000,
-    "output_cost_per_token": 4.3308e-07
+    "output_cost_per_token": 4.3204e-07
   },
   "edenai/ministral-3b-2512": {
     "_price_provenance": {
@@ -128123,14 +128493,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.162405,
-      "output": 0.86616
+      "input": 0.162015,
+      "output": 0.86408
     },
-    "input_cost_per_token": 1.62405e-07,
+    "input_cost_per_token": 1.6201499999999999e-07,
     "litellm_provider": "edenai",
     "max_output_tokens": 65536,
     "max_tokens": 262144,
-    "output_cost_per_token": 8.6616e-07
+    "output_cost_per_token": 8.6408e-07
   },
   "edenai/qwen3-max": {
     "_price_provenance": {
@@ -128328,6 +128698,28 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 4.6999999999999995e-07
   },
+  "edenai/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "edenai",
+      "source": "models.dev",
+      "source_key": "qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.003,
+      "cache_write": 0.075,
+      "input": 0.06,
+      "output": 0.36
+    },
+    "cache_creation_input_token_cost": 7.5e-08,
+    "cache_read_input_token_cost": 3e-09,
+    "input_cost_per_token": 6e-08,
+    "litellm_provider": "edenai",
+    "max_output_tokens": 262144,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 3.6e-07
+  },
   "edenai/qwen4-max": {
     "_price_provenance": {
       "provider_id": "edenai",
@@ -128377,14 +128769,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 1,
-      "output": 1
+      "cache_read": 0.0625,
+      "input": 0.25,
+      "output": 2.5
     },
-    "input_cost_per_token": 1e-06,
+    "cache_read_input_token_cost": 6.25e-08,
+    "input_cost_per_token": 2.5e-07,
     "litellm_provider": "edenai",
     "max_output_tokens": 4096,
     "max_tokens": 127072,
-    "output_cost_per_token": 1e-06
+    "output_cost_per_token": 2.5e-06
   },
   "edenai/sonar-deep-research": {
     "_price_provenance": {
@@ -128395,16 +128789,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 2,
-      "output": 8,
-      "reasoning": 3
+      "cache_read": 0.0625,
+      "input": 0.25,
+      "output": 2.5
     },
-    "input_cost_per_token": 2e-06,
+    "cache_read_input_token_cost": 6.25e-08,
+    "input_cost_per_token": 2.5e-07,
     "litellm_provider": "edenai",
     "max_output_tokens": 32768,
     "max_tokens": 128000,
-    "output_cost_per_reasoning_token": 3e-06,
-    "output_cost_per_token": 8e-06
+    "output_cost_per_token": 2.5e-06
   },
   "edenai/sonar-pro": {
     "_price_provenance": {
@@ -128415,14 +128809,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 3,
-      "output": 15
+      "cache_read": 0.0625,
+      "input": 0.25,
+      "output": 2.5
     },
-    "input_cost_per_token": 3e-06,
+    "cache_read_input_token_cost": 6.25e-08,
+    "input_cost_per_token": 2.5e-07,
     "litellm_provider": "edenai",
     "max_output_tokens": 8192,
     "max_tokens": 200000,
-    "output_cost_per_token": 1.5e-05
+    "output_cost_per_token": 2.5e-06
   },
   "edenai/sonar-reasoning-pro": {
     "_price_provenance": {
@@ -128433,14 +128829,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 2,
-      "output": 8
+      "cache_read": 0.0625,
+      "input": 0.25,
+      "output": 2.5
     },
-    "input_cost_per_token": 2e-06,
+    "cache_read_input_token_cost": 6.25e-08,
+    "input_cost_per_token": 2.5e-07,
     "litellm_provider": "edenai",
     "max_output_tokens": 4096,
     "max_tokens": 128000,
-    "output_cost_per_token": 8e-06
+    "output_cost_per_token": 2.5e-06
   },
   "edenai/step-3.5-flash": {
     "_price_provenance": {
@@ -129048,6 +129446,7 @@
       "cache_write": 1.99998,
       "context_over_200k": {
         "cache_read": 0.99999,
+        "cache_write": 4.00002,
         "input": 4.00002,
         "output": 12.00002
       },
@@ -129056,6 +129455,7 @@
       "tiers": [
         {
           "cache_read": 0.99999,
+          "cache_write": 4.00002,
           "input": 4.00002,
           "output": 12.00002,
           "tier": {
@@ -131475,6 +131875,26 @@
     "supports_vision": true,
     "supports_web_search": true
   },
+  "empiriolabs/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "empiriolabs",
+      "source": "models.dev",
+      "source_key": "qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0028,
+      "input": 0.057,
+      "output": 0.339
+    },
+    "cache_read_input_token_cost": 2.8e-09,
+    "input_cost_per_token": 5.7e-08,
+    "litellm_provider": "empiriolabs",
+    "max_output_tokens": 33792,
+    "max_tokens": 131072,
+    "output_cost_per_token": 3.39e-07
+  },
   "empiriolabs/qwen4-max": {
     "_price_provenance": {
       "provider_id": "empiriolabs",
@@ -132041,6 +132461,26 @@
     "max_tokens": 1001536,
     "output_cost_per_token": 3.2e-07
   },
+  "engy/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "engy",
+      "source": "models.dev",
+      "source_key": "qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.002,
+      "input": 0.042,
+      "output": 0.252
+    },
+    "cache_read_input_token_cost": 2e-09,
+    "input_cost_per_token": 4.2000000000000006e-08,
+    "litellm_provider": "engy",
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.52e-07
+  },
   "entrim/Qwen/Qwen3.8-27B": {
     "_price_provenance": {
       "provider_id": "entrim",
@@ -132129,12 +132569,18 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 1.0725e-07,
+    "cache_read_input_token_cost_flex": 5.3625e-08,
+    "cache_read_input_token_cost_priority": 1.87688e-07,
     "input_cost_per_token": 4.29e-07,
+    "input_cost_per_token_flex": 2.145e-07,
+    "input_cost_per_token_priority": 7.5075e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
     "max_output_tokens": 64000,
     "mode": "chat",
     "output_cost_per_token": 3.597e-06,
+    "output_cost_per_token_flex": 1.7985e-06,
+    "output_cost_per_token_priority": 6.29475e-06,
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
     "supports_pdf_input": true,
@@ -132223,14 +132669,17 @@
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 2.625e-07,
     "cache_read_input_token_cost_flex": 1.3125e-07,
+    "cache_read_input_token_cost_priority": 4.59375e-07,
     "input_cost_per_token": 1.05e-06,
     "input_cost_per_token_flex": 5.25e-07,
+    "input_cost_per_token_priority": 1.8375e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 300000,
     "max_output_tokens": 10000,
     "mode": "chat",
     "output_cost_per_token": 4.2e-06,
     "output_cost_per_token_flex": 2.1e-06,
+    "output_cost_per_token_priority": 7.35e-06,
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_bedrock_tool_cache_point": false,
     "supports_function_calling": true,
@@ -133248,12 +133697,14 @@
     "_price_status": "computable",
     "input_cost_per_token": 7.4e-07,
     "input_cost_per_token_flex": 3.7e-07,
+    "input_cost_per_token_priority": 1.295e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 163840,
     "max_output_tokens": 8000,
     "mode": "chat",
     "output_cost_per_token": 2.22e-06,
     "output_cost_per_token_flex": 1.11e-06,
+    "output_cost_per_token_priority": 3.885e-06,
     "supports_audio_input": false,
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -154752,6 +155203,61 @@
         },
         "name": "gemini-chat-baseline",
         "pattern": "gemini-(?!.*(?:-tts|-image|-live|-audio|-embedding|-computer-use|-robotics|-transcribe|-translate))(?:2[.-][5-9]|[3-9](?:[.-]\\d{1,2})?)-(?:pro|flash)(?:-lite)?(?![a-z])"
+      },
+      {
+        "description": "Any Z.ai GLM id at version 5 or later in the z-ai/ namespace, under any provider prefix: OpenRouter's model list declares `reasoning` in supported_parameters for glm-5.3, glm-5.3-flash and glm-5.4. GLM-5 is hybrid-thinking, so an id the map has not described yet is treated as reasoning-capable and keeps the caller's reasoning_effort instead of dropping it or raising UnsupportedParamsError. Rules lose to exact entries. Carries no mode, limits or pricing, so cost stays on the standard unpriced behavior and the deployment does not read as catalog-mapped to the router's reasoning-effort resolver.",
+        "fill_missing_for_providers": [
+          "openrouter"
+        ],
+        "model_info": {
+          "supports_reasoning": true
+        },
+        "name": "openrouter-zai-glm-reasoning",
+        "pattern": "(?:^|/)z-ai/glm-[5-9]"
+      },
+      {
+        "description": "Any DeepSeek V4 or later id in the deepseek/ namespace, under any provider prefix: OpenRouter lists `reasoning` in supported_parameters for deepseek-v4.1-flash, its dated snapshot and the v4-pro line. Anchored at major 4+ on the v-prefixed line so deepseek/deepseek-chat and older non-reasoning ids are unaffected. Rules lose to exact entries. Carries no mode, limits or pricing, so cost stays on the standard unpriced behavior.",
+        "fill_missing_for_providers": [
+          "openrouter"
+        ],
+        "model_info": {
+          "supports_reasoning": true
+        },
+        "name": "openrouter-deepseek-v4-reasoning",
+        "pattern": "(?:^|/)deepseek/deepseek-v[4-9]"
+      },
+      {
+        "description": "Any Moonshot Kimi K-series id in the moonshotai/ namespace, under any provider prefix: OpenRouter lists `reasoning` in supported_parameters for kimi-k3 and kimi-k3.1-pro. Anchored to the kimi-k line so other Moonshot ids are unaffected. Rules lose to exact entries. Carries no mode, limits or pricing, so cost stays on the standard unpriced behavior.",
+        "fill_missing_for_providers": [
+          "openrouter"
+        ],
+        "model_info": {
+          "supports_reasoning": true
+        },
+        "name": "openrouter-moonshot-kimi-k-reasoning",
+        "pattern": "(?:^|/)moonshotai/kimi-k[3-9]"
+      },
+      {
+        "description": "Any Xiaomi MiMo V-series id in the xiaomi/ namespace, under any provider prefix: OpenRouter lists `reasoning` in supported_parameters for mimo-v2.6-pro, but not `reasoning_effort`, so the capability is declared without an effort ladder. Rules lose to exact entries. Carries no mode, limits or pricing, so cost stays on the standard unpriced behavior.",
+        "fill_missing_for_providers": [
+          "openrouter"
+        ],
+        "model_info": {
+          "supports_reasoning": true
+        },
+        "name": "openrouter-xiaomi-mimo-reasoning",
+        "pattern": "(?:^|/)xiaomi/mimo-v[2-9]"
+      },
+      {
+        "description": "Any Meta Muse Spark id in the meta/ namespace, under any provider prefix: OpenRouter lists `reasoning` in supported_parameters for meta/muse-spark-open. Rules lose to exact entries. Carries no mode, limits or pricing, so cost stays on the standard unpriced behavior.",
+        "fill_missing_for_providers": [
+          "openrouter"
+        ],
+        "model_info": {
+          "supports_reasoning": true
+        },
+        "name": "openrouter-meta-muse-spark-reasoning",
+        "pattern": "(?:^|/)meta/muse-spark"
       }
     ]
   },
@@ -168399,6 +168905,12 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
     "rpm": 10,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
@@ -169178,6 +169690,11 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
     "rpm": 10,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
@@ -169434,6 +169951,12 @@
     "mode": "realtime",
     "output_cost_per_audio_token": 1.2e-05,
     "output_cost_per_token": 4.5e-06,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -170035,7 +170558,7 @@
     "mode": "chat",
     "output_cost_per_reasoning_token": 9e-06,
     "output_cost_per_token": 9e-06,
-    "output_cost_per_video_token": 1.75e-05,
+    "output_cost_per_video_token": 1.2e-05,
     "rpm": 2000,
     "source": "https://ai.google.dev/gemini-api/docs/models/gemini-omni-flash",
     "successor_model": "gemini/gemini-omni-1.2-flash",
@@ -170112,7 +170635,7 @@
     "mode": "chat",
     "output_cost_per_reasoning_token": 9e-06,
     "output_cost_per_token": 9e-06,
-    "output_cost_per_video_token": 1.75e-05,
+    "output_cost_per_video_token": 1.2e-05,
     "rpm": 2000,
     "source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "successor_model": "gemini/gemini-omni-1.2-flash",
@@ -174198,9 +174721,11 @@
     "_price_status": "computable",
     "cache_creation_input_token_cost": 0.0,
     "cache_read_input_token_cost": 7.5e-08,
+    "cache_read_input_token_cost_flex": 3.75e-08,
     "cache_read_input_token_cost_priority": 1.3125e-07,
     "input_cost_per_token": 3e-07,
     "input_cost_per_token_batches": 1.5e-07,
+    "input_cost_per_token_flex": 1.5e-07,
     "input_cost_per_token_priority": 5.25e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
@@ -174208,6 +174733,7 @@
     "mode": "chat",
     "output_cost_per_token": 2.5e-06,
     "output_cost_per_token_batches": 1.25e-06,
+    "output_cost_per_token_flex": 1.25e-06,
     "output_cost_per_token_priority": 4.375e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -188347,18 +188873,19 @@
       "source_key": "groq/openai/gpt-oss-20b"
     },
     "_price_status": "computable",
-    "cache_read_input_token_cost": 3.75e-08,
-    "input_cost_per_token": 7.5e-08,
+    "cache_read_input_token_cost": 9e-08,
+    "input_cost_per_token": 1.7e-07,
     "litellm_provider": "groq",
     "max_input_tokens": 131072,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 3e-07,
+    "output_cost_per_token": 3.6e-07,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.005,
       "search_context_size_low": 0.005,
       "search_context_size_medium": 0.005
     },
+    "source": "https://console.groq.com/docs/model/openai/gpt-oss-20b",
     "supports_function_calling": true,
     "supports_parallel_function_calling": true,
     "supports_prompt_caching": true,
@@ -188373,18 +188900,19 @@
       "source_key": "groq/openai/gpt-oss-safeguard-20b"
     },
     "_price_status": "computable",
-    "cache_read_input_token_cost": 3.75e-08,
-    "input_cost_per_token": 7.5e-08,
+    "cache_read_input_token_cost": 9e-08,
+    "input_cost_per_token": 1.7e-07,
     "litellm_provider": "groq",
     "max_input_tokens": 131072,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 3e-07,
+    "output_cost_per_token": 3.6e-07,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.005,
       "search_context_size_low": 0.005,
       "search_context_size_medium": 0.005
     },
+    "source": "https://console.groq.com/docs/model/openai/gpt-oss-safeguard-20b",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -191519,16 +192047,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.027,
-      "input": 0.9,
-      "output": 2.7
+      "cache_read": 0.03,
+      "input": 0.8,
+      "output": 2.5
     },
-    "cache_read_input_token_cost": 2.7e-08,
-    "input_cost_per_token": 9.000000000000001e-07,
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 8.000000000000001e-07,
     "litellm_provider": "huggingface",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 2.7e-06
+    "output_cost_per_token": 2.5e-06
   },
   "huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
     "_price_provenance": {
@@ -191585,7 +192113,7 @@
     "input_cost_per_token": 8e-08,
     "litellm_provider": "huggingface",
     "max_output_tokens": 3200,
-    "max_tokens": 8192,
+    "max_tokens": 4096,
     "output_cost_per_token": 1.1e-07
   },
   "huggingface/LiquidAI/LFM2.5-24B-A2B": {
@@ -191771,14 +192299,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.12,
-      "output": 0.24
+      "input": 0.17,
+      "output": 0.34
     },
-    "input_cost_per_token": 1.2e-07,
+    "input_cost_per_token": 1.7000000000000001e-07,
     "litellm_provider": "huggingface",
     "max_output_tokens": 32768,
     "max_tokens": 40960,
-    "output_cost_per_token": 2.4e-07
+    "output_cost_per_token": 3.4000000000000003e-07
   },
   "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507": {
     "_price_provenance": {
@@ -192091,16 +192619,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0765,
-      "input": 0.085,
-      "output": 0.125
+      "cache_read": 0.071,
+      "input": 0.079,
+      "output": 0.116
     },
-    "cache_read_input_token_cost": 7.65e-08,
-    "input_cost_per_token": 8.500000000000001e-08,
+    "cache_read_input_token_cost": 7.099999999999999e-08,
+    "input_cost_per_token": 7.9e-08,
     "litellm_provider": "huggingface",
     "max_output_tokens": 65536,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.25e-07
+    "output_cost_per_token": 1.16e-07
   },
   "huggingface/Qwen/Qwen3.6-27B": {
     "_price_provenance": {
@@ -192129,16 +192657,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.035,
-      "input": 0.1,
-      "output": 0.89
+      "cache_read": 0.098,
+      "input": 0.109,
+      "output": 0.815
     },
-    "cache_read_input_token_cost": 3.5e-08,
-    "input_cost_per_token": 1.0000000000000001e-07,
+    "cache_read_input_token_cost": 9.8e-08,
+    "input_cost_per_token": 1.09e-07,
     "litellm_provider": "huggingface",
     "max_output_tokens": 65536,
     "max_tokens": 262144,
-    "output_cost_per_token": 8.900000000000001e-07
+    "output_cost_per_token": 8.149999999999999e-07
   },
   "huggingface/Qwen/Qwen3.8-2.4T-A95B": {
     "_price_provenance": {
@@ -192521,16 +193049,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.2,
-      "input": 0.89,
-      "output": 1.5069
+      "cache_read": 0.23,
+      "input": 0.44292,
+      "output": 1.5356
     },
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 8.900000000000001e-07,
+    "cache_read_input_token_cost": 2.3000000000000002e-07,
+    "input_cost_per_token": 4.4292e-07,
     "litellm_provider": "huggingface",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.5069e-06
+    "output_cost_per_token": 1.5356000000000002e-06
   },
   "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
     "_price_provenance": {
@@ -192562,11 +193090,11 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.018,
-      "input": 0.0505,
+      "input": 0.0503,
       "output": 0.48
     },
     "cache_read_input_token_cost": 1.8e-08,
-    "input_cost_per_token": 5.05e-08,
+    "input_cost_per_token": 5.03e-08,
     "litellm_provider": "huggingface",
     "max_output_tokens": 384000,
     "max_tokens": 1048576,
@@ -192693,16 +193221,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.033,
-      "input": 0.066,
-      "output": 0.238
+      "cache_read": 0.0375,
+      "input": 0.0675,
+      "output": 0.225
     },
-    "cache_read_input_token_cost": 3.3000000000000004e-08,
-    "input_cost_per_token": 6.600000000000001e-08,
+    "cache_read_input_token_cost": 3.75e-08,
+    "input_cost_per_token": 6.75e-08,
     "litellm_provider": "huggingface",
     "max_output_tokens": 32768,
     "max_tokens": 262144,
-    "output_cost_per_token": 2.38e-07
+    "output_cost_per_token": 2.2500000000000002e-07
   },
   "huggingface/google/gemma-4-31B-it": {
     "_price_provenance": {
@@ -193511,14 +194039,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.0069,
-      "output": 2.61
+      "cache_read": 0.105,
+      "input": 0.5625,
+      "output": 1.8
     },
-    "input_cost_per_token": 6.9e-09,
+    "cache_read_input_token_cost": 1.05e-07,
+    "input_cost_per_token": 5.625e-07,
     "litellm_provider": "huggingface",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 2.61e-06
+    "output_cost_per_token": 1.8000000000000001e-06
   },
   "huggingface/zai-org/GLM-5.3": {
     "_price_provenance": {
@@ -193953,6 +194483,26 @@
     "max_output_tokens": 65536,
     "max_tokens": 1000000,
     "output_cost_per_token": 6e-06
+  },
+  "hyper/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "hyper",
+      "source": "models.dev",
+      "source_key": "qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.003,
+      "input": 0.1,
+      "output": 0.4
+    },
+    "cache_read_input_token_cost": 3e-09,
+    "input_cost_per_token": 1.0000000000000001e-07,
+    "litellm_provider": "hyper",
+    "max_output_tokens": 256000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4.0000000000000003e-07
   },
   "hyper/qwen4-max": {
     "_price_provenance": {
@@ -203723,16 +204273,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.085,
-      "input": 0.85,
-      "output": 2.65
+      "cache_read": 0.03,
+      "input": 0.8,
+      "output": 2.5
     },
-    "cache_read_input_token_cost": 8.500000000000001e-08,
-    "input_cost_per_token": 8.5e-07,
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 8.000000000000001e-07,
     "litellm_provider": "kilo",
     "max_output_tokens": 131072,
     "max_tokens": 1048568,
-    "output_cost_per_token": 2.65e-06
+    "output_cost_per_token": 2.5e-06
   },
   "kilo/amazon/nova-2-lite-v1": {
     "_price_provenance": {
@@ -203743,14 +204293,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.3,
-      "output": 2.5
+      "input": 0.33,
+      "output": 2.75
     },
-    "input_cost_per_token": 3e-07,
+    "input_cost_per_token": 3.3e-07,
     "litellm_provider": "kilo",
     "max_output_tokens": 65535,
     "max_tokens": 1000000,
-    "output_cost_per_token": 2.5e-06
+    "output_cost_per_token": 2.75e-06
   },
   "kilo/amazon/nova-lite": {
     "_price_provenance": {
@@ -203886,26 +204436,6 @@
     "max_tokens": 300000,
     "output_cost_per_token": 3.2000000000000003e-06
   },
-  "kilo/anthracite-org/magnum-v4-72b": {
-    "_price_provenance": {
-      "provider_id": "kilo",
-      "source": "models.dev",
-      "source_key": "anthracite-org/magnum-v4-72b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 2.5,
-      "input": 2.5,
-      "output": 5
-    },
-    "cache_read_input_token_cost": 2.5e-06,
-    "input_cost_per_token": 2.5e-06,
-    "litellm_provider": "kilo",
-    "max_output_tokens": 4096,
-    "max_tokens": 32768,
-    "output_cost_per_token": 5e-06
-  },
   "kilo/anthropic/claude-fable-5": {
     "_price_provenance": {
       "provider_id": "kilo",
@@ -204015,6 +204545,72 @@
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
     "output_cost_per_token": 5e-07
+  },
+  "kilo/anthropic/claude-mythos-5": {
+    "_price_provenance": {
+      "provider_id": "kilo",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-mythos-5",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 1,
+      "cache_write": 12.5,
+      "input": 10,
+      "output": 50
+    },
+    "cache_creation_input_token_cost": 1.25e-05,
+    "cache_read_input_token_cost": 1e-06,
+    "input_cost_per_token": 1e-05,
+    "litellm_provider": "kilo",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 5e-05
+  },
+  "kilo/anthropic/claude-mythos-5.1": {
+    "_price_provenance": {
+      "provider_id": "kilo",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-mythos-5.1",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.25,
+      "cache_write": 12.5,
+      "input": 10,
+      "output": 50
+    },
+    "cache_creation_input_token_cost": 1.25e-05,
+    "cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 1e-05,
+    "litellm_provider": "kilo",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 5e-05
+  },
+  "kilo/anthropic/claude-mythos-5.2": {
+    "_price_provenance": {
+      "provider_id": "kilo",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-mythos-5.2",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2,
+      "cache_write": 10,
+      "input": 8,
+      "output": 40
+    },
+    "cache_creation_input_token_cost": 1e-05,
+    "cache_read_input_token_cost": 2.0000000000000002e-07,
+    "input_cost_per_token": 8e-06,
+    "litellm_provider": "kilo",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4e-05
   },
   "kilo/anthropic/claude-opus-4.1": {
     "_price_provenance": {
@@ -204747,16 +205343,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.2,
-      "input": 0.89,
-      "output": 1.5069
+      "cache_read": 0.23,
+      "input": 0.43278,
+      "output": 1.5356
     },
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 8.900000000000001e-07,
+    "cache_read_input_token_cost": 2.3000000000000002e-07,
+    "input_cost_per_token": 4.3278e-07,
     "litellm_provider": "kilo",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.5069e-06
+    "output_cost_per_token": 1.5356000000000002e-06
   },
   "kilo/deepseek/deepseek-v4-pro-0813": {
     "_price_provenance": {
@@ -204767,12 +205363,12 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.28,
-      "input": 0.2837,
+      "cache_read": 0.13,
+      "input": 0.1307,
       "output": 4.4
     },
-    "cache_read_input_token_cost": 2.8e-07,
-    "input_cost_per_token": 2.8370000000000003e-07,
+    "cache_read_input_token_cost": 1.3e-07,
+    "input_cost_per_token": 1.307e-07,
     "litellm_provider": "kilo",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
@@ -204788,11 +205384,11 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.018,
-      "input": 0.0505,
+      "input": 0.0503,
       "output": 0.48
     },
     "cache_read_input_token_cost": 1.8e-08,
-    "input_cost_per_token": 5.05e-08,
+    "input_cost_per_token": 5.03e-08,
     "litellm_provider": "kilo",
     "max_output_tokens": 943718,
     "max_tokens": 1048576,
@@ -205784,8 +206380,8 @@
     },
     "input_cost_per_token": 8e-08,
     "litellm_provider": "kilo",
-    "max_output_tokens": 7372,
-    "max_tokens": 8192,
+    "max_output_tokens": 3686,
+    "max_tokens": 4096,
     "output_cost_per_token": 1.1e-07
   },
   "kilo/humansand/ampersand-v0.1": {
@@ -206251,26 +206847,6 @@
     "max_output_tokens": 8192,
     "max_tokens": 262144,
     "output_cost_per_token": 0.0
-  },
-  "kilo/mancer/weaver": {
-    "_price_provenance": {
-      "provider_id": "kilo",
-      "source": "models.dev",
-      "source_key": "mancer/weaver",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.3,
-      "input": 0.3,
-      "output": 0.5
-    },
-    "cache_read_input_token_cost": 3e-07,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "kilo",
-    "max_output_tokens": 6000,
-    "max_tokens": 8000,
-    "output_cost_per_token": 5e-07
   },
   "kilo/meituan/longcat-2.5": {
     "_price_provenance": {
@@ -207277,16 +207853,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.15,
-      "input": 0.65,
-      "output": 3.41
+      "cache_read": 0.16,
+      "input": 0.95,
+      "output": 4
     },
-    "cache_read_input_token_cost": 1.5e-07,
-    "input_cost_per_token": 6.5e-07,
+    "cache_read_input_token_cost": 1.6e-07,
+    "input_cost_per_token": 9.499999999999999e-07,
     "litellm_provider": "kilo",
     "max_output_tokens": 235929,
     "max_tokens": 262144,
-    "output_cost_per_token": 3.41e-06
+    "output_cost_per_token": 4e-06
   },
   "kilo/moonshotai/kimi-k2.7-code": {
     "_price_provenance": {
@@ -210410,16 +210986,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.03825,
-      "input": 0.0425,
-      "output": 0.0625
+      "cache_read": 0.036,
+      "input": 0.04,
+      "output": 0.059
     },
-    "cache_read_input_token_cost": 3.825e-08,
-    "input_cost_per_token": 4.2500000000000003e-08,
+    "cache_read_input_token_cost": 3.6e-08,
+    "input_cost_per_token": 4e-08,
     "litellm_provider": "kilo",
     "max_output_tokens": 40960,
     "max_tokens": 262144,
-    "output_cost_per_token": 6.25e-08
+    "output_cost_per_token": 5.9e-08
   },
   "kilo/qwen/qwen3.5-flash": {
     "_price_provenance": {
@@ -210833,20 +211409,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.003,
-      "cache_write": 0.075,
-      "input": 0.06,
-      "output": 0.36,
-      "reasoning": 0
+      "cache_read": 0.0015,
+      "input": 0.03,
+      "output": 0.18
     },
-    "cache_creation_input_token_cost": 7.5e-08,
-    "cache_read_input_token_cost": 3e-09,
-    "input_cost_per_token": 6e-08,
+    "cache_read_input_token_cost": 1.5e-09,
+    "input_cost_per_token": 3e-08,
     "litellm_provider": "kilo",
-    "max_output_tokens": 262144,
-    "max_tokens": 1000000,
-    "output_cost_per_reasoning_token": 0.0,
-    "output_cost_per_token": 3.6e-07
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 1.8e-07
   },
   "kilo/qwen/qwen4-max": {
     "_price_provenance": {
@@ -210944,7 +211516,7 @@
     "cache_read_input_token_cost": 5.0000000000000004e-08,
     "input_cost_per_token": 2.5e-07,
     "litellm_provider": "kilo",
-    "max_output_tokens": 131072,
+    "max_output_tokens": 943718,
     "max_tokens": 1048576,
     "output_cost_per_token": 1e-06
   },
@@ -211282,6 +211854,24 @@
     "max_tokens": 256000,
     "output_cost_per_token": 0.0
   },
+  "kilo/stealth/tinsel-alpha": {
+    "_price_provenance": {
+      "provider_id": "kilo",
+      "source": "models.dev",
+      "source_key": "stealth/tinsel-alpha",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0,
+      "output": 0
+    },
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "kilo",
+    "max_output_tokens": 943718,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 0.0
+  },
   "kilo/stepfun/step-3.7-flash": {
     "_price_provenance": {
       "provider_id": "kilo",
@@ -211514,7 +212104,7 @@
     "input_cost_per_token": 8.34e-07,
     "litellm_provider": "kilo",
     "max_input_tokens": 983040,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 943718,
     "max_tokens": 1048576,
     "output_cost_per_token": 2.501e-06
   },
@@ -211716,26 +212306,6 @@
     "max_output_tokens": 32768,
     "max_tokens": 131072,
     "output_cost_per_token": 2.625e-06
-  },
-  "kilo/undi95/remm-slerp-l2-13b": {
-    "_price_provenance": {
-      "provider_id": "kilo",
-      "source": "models.dev",
-      "source_key": "undi95/remm-slerp-l2-13b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.2,
-      "input": 0.3,
-      "output": 0.5
-    },
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "kilo",
-    "max_output_tokens": 5529,
-    "max_tokens": 6144,
-    "output_cost_per_token": 5e-07
   },
   "kilo/upstage/solar-mini-4-5": {
     "_price_provenance": {
@@ -212704,12 +213274,12 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.28,
-      "input": 0.2837,
+      "cache_read": 0.13,
+      "input": 0.1307,
       "output": 4.4
     },
-    "cache_read_input_token_cost": 2.8e-07,
-    "input_cost_per_token": 2.8370000000000003e-07,
+    "cache_read_input_token_cost": 1.3e-07,
+    "input_cost_per_token": 1.307e-07,
     "litellm_provider": "kilo",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
@@ -212731,7 +213301,7 @@
     "cache_read_input_token_cost": 3.5e-08,
     "input_cost_per_token": 4.58e-08,
     "litellm_provider": "kilo",
-    "max_output_tokens": 384000,
+    "max_output_tokens": 943718,
     "max_tokens": 1048576,
     "output_cost_per_token": 2.7e-07
   },
@@ -218722,6 +219292,24 @@
     "max_tokens": 262144,
     "output_cost_per_token": 3.6000000000000003e-06
   },
+  "llmgateway-providers/alibaba/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "alibaba/qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0.06,
+      "output": 0.36
+    },
+    "input_cost_per_token": 6e-08,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 131072,
+    "max_tokens": 991808,
+    "output_cost_per_token": 3.6e-07
+  },
   "llmgateway-providers/alibaba/qwen4-max": {
     "_price_provenance": {
       "provider_id": "llmgateway-providers",
@@ -219073,6 +219661,26 @@
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
     "output_cost_per_token": 1e-05
+  },
+  "llmgateway-providers/atlascloud/grok-4-5": {
+    "_price_provenance": {
+      "provider_id": "llmgateway-providers",
+      "source": "models.dev",
+      "source_key": "atlascloud/grok-4-5",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.3,
+      "input": 2,
+      "output": 6
+    },
+    "cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "llmgateway-providers",
+    "max_output_tokens": 500000,
+    "max_tokens": 500000,
+    "output_cost_per_token": 6e-06
   },
   "llmgateway-providers/aws-bedrock/claude-fable-5": {
     "_price_provenance": {
@@ -225939,15 +226547,15 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.135,
-      "input": 0.45,
-      "output": 1.8
+      "input": 0.5,
+      "output": 2
     },
     "cache_read_input_token_cost": 1.35e-07,
-    "input_cost_per_token": 4.5000000000000003e-07,
+    "input_cost_per_token": 5e-07,
     "litellm_provider": "llmgateway-providers",
     "max_output_tokens": 262144,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.8000000000000001e-06
+    "output_cost_per_token": 2e-06
   },
   "llmgateway-providers/reka-ai/glm-5.3-flash": {
     "_price_provenance": {
@@ -232988,6 +233596,24 @@
     "max_output_tokens": 65536,
     "max_tokens": 262144,
     "output_cost_per_token": 3.6000000000000003e-06
+  },
+  "llmgateway/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "llmgateway",
+      "source": "models.dev",
+      "source_key": "qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0.06,
+      "output": 0.36
+    },
+    "input_cost_per_token": 6e-08,
+    "litellm_provider": "llmgateway",
+    "max_output_tokens": 262144,
+    "max_tokens": 991808,
+    "output_cost_per_token": 3.6e-07
   },
   "llmgateway/qwen4-max": {
     "_price_provenance": {
@@ -243781,6 +244407,8 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 3e-08,
+    "deprecation_date": "2026-12-31",
+    "deprecation_source": "https://docs.mistral.ai/getting-started/models/",
     "input_cost_per_token": 3e-07,
     "litellm_provider": "mistral",
     "max_input_tokens": 128000,
@@ -243800,6 +244428,8 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 3e-08,
+    "deprecation_date": "2026-12-31",
+    "deprecation_source": "https://docs.mistral.ai/getting-started/models/",
     "input_cost_per_token": 3e-07,
     "litellm_provider": "mistral",
     "max_input_tokens": 128000,
@@ -243968,6 +244598,8 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 1.5e-07,
+    "deprecation_date": "2027-04-30",
+    "deprecation_source": "https://docs.mistral.ai/getting-started/models/models_overview",
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "mistral",
     "max_input_tokens": 262144,
@@ -243979,6 +244611,7 @@
       "high"
     ],
     "source": "https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04",
+    "successor_model": "mistral/mistral-large-4",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -244021,6 +244654,8 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 1.5e-07,
+    "deprecation_date": "2027-04-30",
+    "deprecation_source": "https://docs.mistral.ai/getting-started/models/models_overview",
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "mistral",
     "max_input_tokens": 262144,
@@ -244032,6 +244667,7 @@
       "high"
     ],
     "source": "https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04",
+    "successor_model": "mistral/mistral-large-4",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -244393,6 +245029,8 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 1.5e-07,
+    "deprecation_date": "2027-04-30",
+    "deprecation_source": "https://docs.mistral.ai/getting-started/models/models_overview",
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "mistral",
     "max_input_tokens": 262144,
@@ -244404,6 +245042,7 @@
       "high"
     ],
     "source": "https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04",
+    "successor_model": "mistral/mistral-large-4",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -244418,6 +245057,8 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 1.5e-07,
+    "deprecation_date": "2027-04-30",
+    "deprecation_source": "https://docs.mistral.ai/getting-started/models/models_overview",
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "mistral",
     "max_input_tokens": 262144,
@@ -244429,6 +245070,7 @@
       "high"
     ],
     "source": "https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04",
+    "successor_model": "mistral/mistral-large-4",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -246322,6 +246964,7 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 6e-07,
     "input_cost_per_token_batches": 3e-07,
+    "input_cost_per_token_flex": 3e-07,
     "input_cost_per_token_priority": 1.05e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
@@ -246329,6 +246972,7 @@
     "mode": "chat",
     "output_cost_per_token": 2.5e-06,
     "output_cost_per_token_batches": 1.25e-06,
+    "output_cost_per_token_flex": 1.25e-06,
     "output_cost_per_token_priority": 4.38e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
     "successor_model": "moonshotai.kimi-k3.1",
@@ -248745,6 +249389,69 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 1.4499999999999999e-06
   },
+  "nano-gpt/TEE/deepseek-v4.1-flash-1017": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "TEE/deepseek-v4.1-flash-1017",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.025,
+      "input": 0.25,
+      "output": 1.07
+    },
+    "cache_read_input_token_cost": 2.5000000000000002e-08,
+    "input_cost_per_token": 2.5e-07,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 1.0700000000000001e-06
+  },
+  "nano-gpt/TEE/deepseek-v4.1-flash-1017-uncensored": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "TEE/deepseek-v4.1-flash-1017-uncensored",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.025,
+      "input": 0.25,
+      "output": 1.07
+    },
+    "cache_read_input_token_cost": 2.5000000000000002e-08,
+    "input_cost_per_token": 2.5e-07,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 1.0700000000000001e-06
+  },
+  "nano-gpt/TEE/ergo-1.0": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "TEE/ergo-1.0",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.085,
+      "input": 0.85,
+      "output": 2.65
+    },
+    "cache_read_input_token_cost": 8.500000000000001e-08,
+    "input_cost_per_token": 8.5e-07,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.65e-06
+  },
   "nano-gpt/TEE/gemma-4-26b-a4b-uncensored": {
     "_price_provenance": {
       "provider_id": "nano-gpt",
@@ -248796,17 +249503,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.012,
-      "input": 0.12,
-      "output": 0.37
+      "cache_read": 0.4,
+      "input": 0.4,
+      "output": 1
     },
-    "cache_read_input_token_cost": 1.2e-08,
-    "input_cost_per_token": 1.2e-07,
+    "cache_read_input_token_cost": 4.0000000000000003e-07,
+    "input_cost_per_token": 4.0000000000000003e-07,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 262144,
     "max_output_tokens": 131072,
     "max_tokens": 262144,
-    "output_cost_per_token": 3.7e-07
+    "output_cost_per_token": 1e-06
   },
   "nano-gpt/TEE/gemma4-31b-heretic": {
     "_price_provenance": {
@@ -248838,17 +249545,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.012,
-      "input": 0.12,
-      "output": 0.37
+      "cache_read": 0.4,
+      "input": 0.4,
+      "output": 1
     },
-    "cache_read_input_token_cost": 1.2e-08,
-    "input_cost_per_token": 1.2e-07,
+    "cache_read_input_token_cost": 4.0000000000000003e-07,
+    "input_cost_per_token": 4.0000000000000003e-07,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 262144,
     "max_output_tokens": 131072,
     "max_tokens": 262144,
-    "output_cost_per_token": 3.7e-07
+    "output_cost_per_token": 1e-06
   },
   "nano-gpt/TEE/glm-5.1": {
     "_price_provenance": {
@@ -248943,17 +249650,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.26,
-      "input": 1.4,
-      "output": 4.4
+      "cache_read": 0.45,
+      "input": 1.8,
+      "output": 5.75
     },
-    "cache_read_input_token_cost": 2.6e-07,
-    "input_cost_per_token": 1.4e-06,
+    "cache_read_input_token_cost": 4.5000000000000003e-07,
+    "input_cost_per_token": 1.8000000000000001e-06,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 1048576,
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 4.4e-06
+    "output_cost_per_token": 5.75e-06
   },
   "nano-gpt/TEE/glm-5.3-flash": {
     "_price_provenance": {
@@ -250428,6 +251135,69 @@
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
     "output_cost_per_token": 1e-05
+  },
+  "nano-gpt/arnict/sillying-beta": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "arnict/sillying-beta",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0,
+      "input": 0,
+      "output": 0
+    },
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 16384,
+    "max_tokens": 131072,
+    "output_cost_per_token": 0.0
+  },
+  "nano-gpt/arnict/sillying-beta:thinking": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "arnict/sillying-beta:thinking",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0,
+      "input": 0,
+      "output": 0
+    },
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 16384,
+    "max_tokens": 131072,
+    "output_cost_per_token": 0.0
+  },
+  "nano-gpt/astorias/kimi-k3.1-pro-uncensored": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "astorias/kimi-k3.1-pro-uncensored",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.6,
+      "input": 2.6,
+      "output": 12.5
+    },
+    "cache_read_input_token_cost": 6e-07,
+    "input_cost_per_token": 2.6e-06,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 1.25e-05
   },
   "nano-gpt/auto-model": {
     "_price_provenance": {
@@ -252675,17 +253445,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.033,
-      "input": 0.066,
-      "output": 0.238
+      "cache_read": 0.0375,
+      "input": 0.0675,
+      "output": 0.225
     },
-    "cache_read_input_token_cost": 3.3000000000000004e-08,
-    "input_cost_per_token": 6.600000000000001e-08,
+    "cache_read_input_token_cost": 3.75e-08,
+    "input_cost_per_token": 6.75e-08,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 262144,
     "max_output_tokens": 131072,
     "max_tokens": 262144,
-    "output_cost_per_token": 2.38e-07
+    "output_cost_per_token": 2.2500000000000002e-07
   },
   "nano-gpt/google/gemma-4-31b-it": {
     "_price_provenance": {
@@ -253252,6 +254022,27 @@
     "max_tokens": 262144,
     "output_cost_per_token": 2.5e-07
   },
+  "nano-gpt/inclusionai/ling-3.2-air": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "inclusionai/ling-3.2-air",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.05275,
+      "input": 0.5275,
+      "output": 1.055
+    },
+    "cache_read_input_token_cost": 5.275e-08,
+    "input_cost_per_token": 5.274999999999999e-07,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 32768,
+    "max_tokens": 262144,
+    "output_cost_per_token": 1.0549999999999999e-06
+  },
   "nano-gpt/inclusionai/lingsante-3.1-air-vl": {
     "_price_provenance": {
       "provider_id": "nano-gpt",
@@ -253543,6 +254334,27 @@
     "max_output_tokens": 262144,
     "max_tokens": 1048576,
     "output_cost_per_token": 1.5e-05
+  },
+  "nano-gpt/lyber/ling-3.1-flash-abliterated": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "lyber/ling-3.1-flash-abliterated",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.029,
+      "input": 0.29,
+      "output": 0.99
+    },
+    "cache_read_input_token_cost": 2.9e-08,
+    "input_cost_per_token": 2.9e-07,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 262144,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 9.9e-07
   },
   "nano-gpt/meganova-ai/manta-flash-1.0": {
     "_price_provenance": {
@@ -254174,6 +254986,27 @@
     "max_tokens": 512000,
     "output_cost_per_token": 1.2e-06
   },
+  "nano-gpt/minimax/minimax-m4": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "minimax/minimax-m4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.05,
+      "input": 0.8,
+      "output": 3.1
+    },
+    "cache_read_input_token_cost": 5.0000000000000004e-08,
+    "input_cost_per_token": 8.000000000000001e-07,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 524288,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 3.1e-06
+  },
   "nano-gpt/mistral-code-agent-latest": {
     "_price_provenance": {
       "provider_id": "nano-gpt",
@@ -254695,6 +255528,25 @@
     "max_input_tokens": 32000,
     "max_output_tokens": 4096,
     "max_tokens": 32000,
+    "output_cost_per_token": 2.5e-06
+  },
+  "nano-gpt/moonshotai/Kimi-K2-Instruct-0905": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "moonshotai/Kimi-K2-Instruct-0905",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0.6,
+      "output": 2.5
+    },
+    "input_cost_per_token": 6e-07,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 98304,
+    "max_tokens": 262144,
     "output_cost_per_token": 2.5e-06
   },
   "nano-gpt/moonshotai/kimi-k2.5": {
@@ -258578,17 +259430,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.02,
-      "input": 0.045,
-      "output": 0.3
+      "cache_read": 0.01,
+      "input": 0.0225,
+      "output": 0.15
     },
-    "cache_read_input_token_cost": 2e-08,
-    "input_cost_per_token": 4.5e-08,
+    "cache_read_input_token_cost": 1e-08,
+    "input_cost_per_token": 2.25e-08,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 262144,
     "max_output_tokens": 32768,
     "max_tokens": 262144,
-    "output_cost_per_token": 3e-07
+    "output_cost_per_token": 1.5e-07
   },
   "nano-gpt/qwen/qwen4-35b-a3b-uncensored": {
     "_price_provenance": {
@@ -258599,17 +259451,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.02,
-      "input": 0.2,
-      "output": 1.2
+      "cache_read": 0.01,
+      "input": 0.1,
+      "output": 0.6
     },
-    "cache_read_input_token_cost": 2e-08,
-    "input_cost_per_token": 2.0000000000000002e-07,
+    "cache_read_input_token_cost": 1e-08,
+    "input_cost_per_token": 1.0000000000000001e-07,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 262144,
     "max_output_tokens": 32768,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.2e-06
+    "output_cost_per_token": 6e-07
   },
   "nano-gpt/qwen/qwen4-max": {
     "_price_provenance": {
@@ -261185,28 +262037,6 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 2e-05
   },
-  "nearai/anthropic/claude-sonnet-4-5": {
-    "_price_provenance": {
-      "provider_id": "nearai",
-      "source": "models.dev",
-      "source_key": "anthropic/claude-sonnet-4-5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.3,
-      "cache_write": 3.75,
-      "input": 3,
-      "output": 15
-    },
-    "cache_creation_input_token_cost": 3.75e-06,
-    "cache_read_input_token_cost": 3e-07,
-    "input_cost_per_token": 3e-06,
-    "litellm_provider": "nearai",
-    "max_output_tokens": 64000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 1.5e-05
-  },
   "nearai/anthropic/claude-sonnet-4-6": {
     "_price_provenance": {
       "provider_id": "nearai",
@@ -261362,28 +262192,6 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 1.2e-06
   },
-  "nearai/google/gemini-2.5-flash": {
-    "_price_provenance": {
-      "provider_id": "nearai",
-      "source": "models.dev",
-      "source_key": "google/gemini-2.5-flash",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.03,
-      "input": 0.3,
-      "input_audio": 1,
-      "output": 2.5
-    },
-    "cache_read_input_token_cost": 3e-08,
-    "input_cost_per_audio_token": 1e-06,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "nearai",
-    "max_output_tokens": 65536,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 2.5e-06
-  },
   "nearai/google/gemini-2.5-flash-lite": {
     "_price_provenance": {
       "provider_id": "nearai",
@@ -261405,42 +262213,6 @@
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
     "output_cost_per_token": 4.0000000000000003e-07
-  },
-  "nearai/google/gemini-2.5-pro": {
-    "_price_provenance": {
-      "provider_id": "nearai",
-      "source": "models.dev",
-      "source_key": "google/gemini-2.5-pro",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.125,
-      "context_over_200k": {
-        "cache_read": 0.25,
-        "input": 2.5,
-        "output": 15
-      },
-      "input": 1.25,
-      "output": 10,
-      "tiers": [
-        {
-          "cache_read": 0.25,
-          "input": 2.5,
-          "output": 15,
-          "tier": {
-            "size": 200000,
-            "type": "context"
-          }
-        }
-      ]
-    },
-    "cache_read_input_token_cost": 1.25e-07,
-    "input_cost_per_token": 1.25e-06,
-    "litellm_provider": "nearai",
-    "max_output_tokens": 65536,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 1e-05
   },
   "nearai/google/gemini-3.1-flash-lite": {
     "_price_provenance": {
@@ -261464,28 +262236,6 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 1.5e-06
   },
-  "nearai/google/gemini-3.5-flash": {
-    "_price_provenance": {
-      "provider_id": "nearai",
-      "source": "models.dev",
-      "source_key": "google/gemini-3.5-flash",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.15,
-      "input": 1.5,
-      "input_audio": 1.5,
-      "output": 9
-    },
-    "cache_read_input_token_cost": 1.5e-07,
-    "input_cost_per_audio_token": 1.5e-06,
-    "input_cost_per_token": 1.5e-06,
-    "litellm_provider": "nearai",
-    "max_output_tokens": 65536,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 9e-06
-  },
   "nearai/google/gemini-3.8-flash": {
     "_price_provenance": {
       "provider_id": "nearai",
@@ -261505,6 +262255,26 @@
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
     "output_cost_per_token": 3.75e-06
+  },
+  "nearai/google/gemini-4-carbon": {
+    "_price_provenance": {
+      "provider_id": "nearai",
+      "source": "models.dev",
+      "source_key": "google/gemini-4-carbon",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2,
+      "input": 4,
+      "output": 20
+    },
+    "cache_read_input_token_cost": 2.0000000000000002e-07,
+    "input_cost_per_token": 4e-06,
+    "litellm_provider": "nearai",
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2e-05
   },
   "nearai/moonshotai/kimi-k2.6": {
     "_price_provenance": {
@@ -262014,46 +262784,6 @@
     "max_output_tokens": 100000,
     "max_tokens": 200000,
     "output_cost_per_token": 8e-06
-  },
-  "nearai/openai/o3-mini": {
-    "_price_provenance": {
-      "provider_id": "nearai",
-      "source": "models.dev",
-      "source_key": "openai/o3-mini",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.55,
-      "input": 1.1,
-      "output": 4.4
-    },
-    "cache_read_input_token_cost": 5.5e-07,
-    "input_cost_per_token": 1.1e-06,
-    "litellm_provider": "nearai",
-    "max_output_tokens": 100000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 4.4e-06
-  },
-  "nearai/openai/o4-mini": {
-    "_price_provenance": {
-      "provider_id": "nearai",
-      "source": "models.dev",
-      "source_key": "openai/o4-mini",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.275,
-      "input": 1.1,
-      "output": 4.4
-    },
-    "cache_read_input_token_cost": 2.75e-07,
-    "input_cost_per_token": 1.1e-06,
-    "litellm_provider": "nearai",
-    "max_output_tokens": 100000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 4.4e-06
   },
   "nearai/openai/whisper-large-v3": {
     "_price_provenance": {
@@ -272143,18 +272873,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.013,
-      "cache_write": 0.1625,
-      "input": 0.13,
-      "output": 0.65
+      "cache_read": 0.0117,
+      "cache_write": 0.14625,
+      "input": 0.117,
+      "output": 0.585
     },
-    "cache_creation_input_token_cost": 1.625e-07,
-    "cache_read_input_token_cost": 1.2999999999999999e-08,
-    "input_cost_per_token": 1.3e-07,
+    "cache_creation_input_token_cost": 1.4625e-07,
+    "cache_read_input_token_cost": 1.17e-08,
+    "input_cost_per_token": 1.17e-07,
     "litellm_provider": "obscurify",
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 6.5e-07
+    "output_cost_per_token": 5.85e-07
   },
   "obscurify/anthropic/claude-sonnet-5.5": {
     "_price_provenance": {
@@ -272165,18 +272895,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.13,
-      "cache_write": 3.25,
-      "input": 2.6,
-      "output": 13
+      "cache_read": 0.117,
+      "cache_write": 2.925,
+      "input": 2.34,
+      "output": 11.7
     },
-    "cache_creation_input_token_cost": 3.25e-06,
-    "cache_read_input_token_cost": 1.3e-07,
-    "input_cost_per_token": 2.6e-06,
+    "cache_creation_input_token_cost": 2.925e-06,
+    "cache_read_input_token_cost": 1.17e-07,
+    "input_cost_per_token": 2.34e-06,
     "litellm_provider": "obscurify",
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 1.3e-05
+    "output_cost_per_token": 1.17e-05
   },
   "obscurify/deepseek/deepseek-v4-flash": {
     "_price_provenance": {
@@ -282862,6 +283592,26 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 0.0
   },
+  "opencode/subq-savant-1.4-free": {
+    "_price_provenance": {
+      "provider_id": "opencode",
+      "source": "models.dev",
+      "source_key": "subq-savant-1.4-free",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0,
+      "input": 0,
+      "output": 0
+    },
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_output_tokens": 4194304,
+    "max_tokens": 4194304,
+    "output_cost_per_token": 0.0
+  },
   "opencode/tidepool-alpha-free": {
     "_price_provenance": {
       "provider_id": "opencode",
@@ -282879,6 +283629,26 @@
     "input_cost_per_token": 0.0,
     "litellm_provider": "opencode",
     "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 0.0
+  },
+  "opencode/tinsel-alpha-free": {
+    "_price_provenance": {
+      "provider_id": "opencode",
+      "source": "models.dev",
+      "source_key": "tinsel-alpha-free",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0,
+      "input": 0,
+      "output": 0
+    },
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_output_tokens": 524288,
     "max_tokens": 1048576,
     "output_cost_per_token": 0.0
   },
@@ -283916,14 +284686,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.3,
-      "output": 2.5
+      "input": 0.33,
+      "output": 2.75
     },
-    "input_cost_per_token": 3e-07,
+    "input_cost_per_token": 3.3e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 65535,
     "max_tokens": 1000000,
-    "output_cost_per_token": 2.5e-06
+    "output_cost_per_token": 2.75e-06
   },
   "openrouter/amazon/nova-lite-v1": {
     "_price_provenance": {
@@ -283998,26 +284768,6 @@
     "max_output_tokens": 5120,
     "max_tokens": 300000,
     "output_cost_per_token": 3.2000000000000003e-06
-  },
-  "openrouter/anthracite-org/magnum-v4-72b": {
-    "_price_provenance": {
-      "provider_id": "openrouter",
-      "source": "models.dev",
-      "source_key": "anthracite-org/magnum-v4-72b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 2.5,
-      "input": 2.5,
-      "output": 5
-    },
-    "cache_read_input_token_cost": 2.5e-06,
-    "input_cost_per_token": 2.5e-06,
-    "litellm_provider": "openrouter",
-    "max_output_tokens": 4096,
-    "max_tokens": 32768,
-    "output_cost_per_token": 5e-06
   },
   "openrouter/anthropic/claude-fable-5": {
     "_price_provenance": {
@@ -284945,12 +285695,12 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.28,
-      "input": 0.2837,
+      "cache_read": 0.13,
+      "input": 0.1307,
       "output": 4.4
     },
-    "cache_read_input_token_cost": 2.8e-07,
-    "input_cost_per_token": 2.8370000000000003e-07,
+    "cache_read_input_token_cost": 1.3e-07,
+    "input_cost_per_token": 1.307e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
@@ -284966,11 +285716,11 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.018,
-      "input": 0.0505,
+      "input": 0.0503,
       "output": 0.48
     },
     "cache_read_input_token_cost": 1.8e-08,
-    "input_cost_per_token": 5.05e-08,
+    "input_cost_per_token": 5.03e-08,
     "litellm_provider": "openrouter",
     "max_output_tokens": 384000,
     "max_tokens": 1048576,
@@ -285786,16 +286536,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.05,
-      "input": 0.09,
-      "output": 0.3
+      "cache_read": 0.0375,
+      "input": 0.0675,
+      "output": 0.225
     },
-    "cache_read_input_token_cost": 5.0000000000000004e-08,
-    "input_cost_per_token": 9e-08,
+    "cache_read_input_token_cost": 3.75e-08,
+    "input_cost_per_token": 6.75e-08,
     "litellm_provider": "openrouter",
     "max_output_tokens": 32768,
     "max_tokens": 262144,
-    "output_cost_per_token": 3e-07
+    "output_cost_per_token": 2.2500000000000002e-07
   },
   "openrouter/google/gemma-4-26b-a4b-it:free": {
     "_price_provenance": {
@@ -285896,16 +286646,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.2,
-      "input": 0.3,
-      "output": 0.5
+      "input": 0.08,
+      "output": 0.11
     },
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 3e-07,
+    "input_cost_per_token": 8e-08,
     "litellm_provider": "openrouter",
     "max_output_tokens": 3200,
-    "max_tokens": 8192,
-    "output_cost_per_token": 5e-07
+    "max_tokens": 4096,
+    "output_cost_per_token": 1.1e-07
   },
   "openrouter/ibm-granite/granite-4.2-8b": {
     "_price_provenance": {
@@ -286196,26 +286944,6 @@
     "max_output_tokens": 8192,
     "max_tokens": 262144,
     "output_cost_per_token": 0.0
-  },
-  "openrouter/mancer/weaver": {
-    "_price_provenance": {
-      "provider_id": "openrouter",
-      "source": "models.dev",
-      "source_key": "mancer/weaver",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.3,
-      "input": 0.3,
-      "output": 0.5
-    },
-    "cache_read_input_token_cost": 3e-07,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "openrouter",
-    "max_output_tokens": 6000,
-    "max_tokens": 8000,
-    "output_cost_per_token": 5e-07
   },
   "openrouter/meta-llama/llama-3.1-70b-instruct": {
     "_price_provenance": {
@@ -287042,16 +287770,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.15,
-      "input": 0.65,
-      "output": 3.41
+      "cache_read": 0.16,
+      "input": 0.95,
+      "output": 4
     },
-    "cache_read_input_token_cost": 1.5e-07,
-    "input_cost_per_token": 6.5e-07,
+    "cache_read_input_token_cost": 1.6e-07,
+    "input_cost_per_token": 9.499999999999999e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 262144,
     "max_tokens": 262144,
-    "output_cost_per_token": 3.41e-06
+    "output_cost_per_token": 4e-06
   },
   "openrouter/moonshotai/kimi-k2.7-code": {
     "_price_provenance": {
@@ -287084,14 +287812,14 @@
     "_source_cost": {
       "cache_read": 0.182,
       "input": 0.192,
-      "output": 16
+      "output": 15.9
     },
     "cache_read_input_token_cost": 1.82e-07,
     "input_cost_per_token": 1.92e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 1048576,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.6e-05
+    "output_cost_per_token": 1.59e-05
   },
   "openrouter/moonshotai/kimi-k3.1-pro": {
     "_price_provenance": {
@@ -288937,16 +289665,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.03,
-      "input": 0.03,
-      "output": 0.187
+      "input": 0.09,
+      "output": 0.36
     },
-    "cache_read_input_token_cost": 3e-08,
-    "input_cost_per_token": 3e-08,
+    "input_cost_per_token": 9e-08,
     "litellm_provider": "openrouter",
     "max_output_tokens": 131072,
     "max_tokens": 131072,
-    "output_cost_per_token": 1.87e-07
+    "output_cost_per_token": 3.6e-07
   },
   "openrouter/openai/gpt-oss-20b": {
     "_price_provenance": {
@@ -289758,16 +290484,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "input": 0.083,
-      "output": 0.122
+      "cache_read": 0.0765,
+      "input": 0.085,
+      "output": 0.125
     },
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 8.3e-08,
+    "cache_read_input_token_cost": 7.65e-08,
+    "input_cost_per_token": 8.500000000000001e-08,
     "litellm_provider": "openrouter",
     "max_output_tokens": 40960,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.22e-07
+    "output_cost_per_token": 1.25e-07
   },
   "openrouter/qwen/qwen3.5-flash-02-23": {
     "_price_provenance": {
@@ -289884,16 +290610,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.105,
-      "input": 0.117,
-      "output": 0.875
+      "cache_read": 0.098,
+      "input": 0.109,
+      "output": 0.815
     },
-    "cache_read_input_token_cost": 1.05e-07,
-    "input_cost_per_token": 1.17e-07,
+    "cache_read_input_token_cost": 9.8e-08,
+    "input_cost_per_token": 1.09e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 65536,
     "max_tokens": 262144,
-    "output_cost_per_token": 8.75e-07
+    "output_cost_per_token": 8.149999999999999e-07
   },
   "openrouter/qwen/qwen3.6-flash": {
     "_price_provenance": {
@@ -290194,6 +290920,26 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 4.6999999999999995e-07
   },
+  "openrouter/qwen/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "openrouter",
+      "source": "models.dev",
+      "source_key": "qwen/qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.003,
+      "input": 0.06,
+      "output": 0.36
+    },
+    "cache_read_input_token_cost": 3e-09,
+    "input_cost_per_token": 6e-08,
+    "litellm_provider": "openrouter",
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 3.6e-07
+  },
   "openrouter/qwen/qwen4-max": {
     "_price_provenance": {
       "provider_id": "openrouter",
@@ -290263,12 +291009,12 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.05,
-      "input": 0.25,
+      "cache_read": 0.04,
+      "input": 0.3,
       "output": 1
     },
-    "cache_read_input_token_cost": 5.0000000000000004e-08,
-    "input_cost_per_token": 2.5e-07,
+    "cache_read_input_token_cost": 4e-08,
+    "input_cost_per_token": 3e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
@@ -290586,6 +291332,24 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 0.0
   },
+  "openrouter/stealth/tinsel-alpha": {
+    "_price_provenance": {
+      "provider_id": "openrouter",
+      "source": "models.dev",
+      "source_key": "stealth/tinsel-alpha",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0,
+      "output": 0
+    },
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "openrouter",
+    "max_output_tokens": 943718,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 0.0
+  },
   "openrouter/stepfun/step-3.7-flash": {
     "_price_provenance": {
       "provider_id": "openrouter",
@@ -290712,17 +291476,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.021,
-      "input": 0.417,
-      "output": 1.2505
+      "cache_read": 0.042,
+      "input": 0.834,
+      "output": 2.501
     },
-    "cache_read_input_token_cost": 2.1000000000000003e-08,
-    "input_cost_per_token": 4.17e-07,
+    "cache_read_input_token_cost": 4.2000000000000006e-08,
+    "input_cost_per_token": 8.34e-07,
     "litellm_provider": "openrouter",
     "max_input_tokens": 983040,
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.2505e-06
+    "output_cost_per_token": 2.501e-06
   },
   "openrouter/tencent/hy4-flash": {
     "_price_provenance": {
@@ -290936,26 +291700,6 @@
     "mode": "evaluation",
     "output_cost_per_token": 0.0,
     "source": "https://openrouter.ai/togethercomputer/tev1-4b-experimental"
-  },
-  "openrouter/undi95/remm-slerp-l2-13b": {
-    "_price_provenance": {
-      "provider_id": "openrouter",
-      "source": "models.dev",
-      "source_key": "undi95/remm-slerp-l2-13b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.2,
-      "input": 0.3,
-      "output": 0.5
-    },
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 3e-07,
-    "litellm_provider": "openrouter",
-    "max_output_tokens": 5529,
-    "max_tokens": 6144,
-    "output_cost_per_token": 5e-07
   },
   "openrouter/upstage/solar-decide": {
     "_price_provenance": {
@@ -291884,12 +292628,12 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.28,
-      "input": 0.2837,
+      "cache_read": 0.13,
+      "input": 0.1307,
       "output": 4.4
     },
-    "cache_read_input_token_cost": 2.8e-07,
-    "input_cost_per_token": 2.8370000000000003e-07,
+    "cache_read_input_token_cost": 1.3e-07,
+    "input_cost_per_token": 1.307e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
@@ -291905,13 +292649,13 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.035,
-      "input": 0.0456,
+      "input": 0.0458,
       "output": 0.27
     },
     "cache_read_input_token_cost": 3.5e-08,
-    "input_cost_per_token": 4.5600000000000005e-08,
+    "input_cost_per_token": 4.58e-08,
     "litellm_provider": "openrouter",
-    "max_output_tokens": 384000,
+    "max_output_tokens": 943718,
     "max_tokens": 1048576,
     "output_cost_per_token": 2.7e-07
   },
@@ -307650,6 +308394,46 @@
     "max_tokens": 262144,
     "output_cost_per_token": 3.2000000000000003e-06
   },
+  "prime/qwen/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "prime",
+      "source": "models.dev",
+      "source_key": "qwen/qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.003,
+      "input": 0.06,
+      "output": 0.36
+    },
+    "cache_read_input_token_cost": 3e-09,
+    "input_cost_per_token": 6e-08,
+    "litellm_provider": "prime",
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 3.6e-07
+  },
+  "prime/qwen/qwen4-35b-a3b-fast": {
+    "_price_provenance": {
+      "provider_id": "prime",
+      "source": "models.dev",
+      "source_key": "qwen/qwen4-35b-a3b-fast",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.006,
+      "input": 0.12,
+      "output": 0.72
+    },
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 1.2e-07,
+    "litellm_provider": "prime",
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 7.2e-07
+  },
   "prime/ricursiveai/ripple-65b-preview": {
     "_price_provenance": {
       "provider_id": "prime",
@@ -309565,6 +310349,7 @@
     "input_cost_per_token": 2.2e-07,
     "input_cost_per_token_batches": 1.1e-07,
     "input_cost_per_token_flex": 1.1e-07,
+    "input_cost_per_token_priority": 3.85e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 8192,
@@ -309572,6 +310357,7 @@
     "output_cost_per_token": 8.8e-07,
     "output_cost_per_token_batches": 4.4e-07,
     "output_cost_per_token_flex": 4.4e-07,
+    "output_cost_per_token_priority": 1.54e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-235b-a22b-2507.html",
     "supports_function_calling": true,
     "supports_native_structured_output": true,
@@ -309612,6 +310398,7 @@
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 1.5e-07,
     "input_cost_per_token_batches": 7.5e-08,
+    "input_cost_per_token_flex": 7.5e-08,
     "input_cost_per_token_priority": 2.625e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
@@ -309619,6 +310406,7 @@
     "mode": "chat",
     "output_cost_per_token": 6e-07,
     "output_cost_per_token_batches": 3e-07,
+    "output_cost_per_token_flex": 3e-07,
     "output_cost_per_token_priority": 1.05e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
     "successor_model": "qwen.qwen3-coder-next",
@@ -309636,11 +310424,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html",
     "input_cost_per_token": 4.5e-07,
+    "input_cost_per_token_flex": 2.25e-07,
+    "input_cost_per_token_priority": 7.875e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 1.8e-06,
+    "output_cost_per_token_flex": 9e-07,
+    "output_cost_per_token_priority": 3.15e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html",
     "successor_model": "qwen.qwen3-coder-next",
     "supports_function_calling": true,
@@ -309706,6 +310498,7 @@
     "_price_status": "computable",
     "input_cost_per_token": 5.3e-07,
     "input_cost_per_token_batches": 2.6e-07,
+    "input_cost_per_token_flex": 2.6e-07,
     "input_cost_per_token_priority": 9.3e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
@@ -309713,6 +310506,7 @@
     "mode": "chat",
     "output_cost_per_token": 2.66e-06,
     "output_cost_per_token_batches": 1.33e-06,
+    "output_cost_per_token_flex": 1.33e-06,
     "output_cost_per_token_priority": 4.66e-06,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
     "supports_audio_input": false,
@@ -318577,6 +319371,50 @@
     "max_tokens": 256000,
     "output_cost_per_token": 2.2e-06
   },
+  "requesty/ergo-1.0": {
+    "_price_provenance": {
+      "provider_id": "requesty",
+      "source": "models.dev",
+      "source_key": "ergo-1.0",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.03,
+      "cache_write": 1.25,
+      "input": 1,
+      "output": 3
+    },
+    "cache_creation_input_token_cost": 1.25e-06,
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "requesty",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048568,
+    "output_cost_per_token": 3e-06
+  },
+  "requesty/ergo-1.0@us": {
+    "_price_provenance": {
+      "provider_id": "requesty",
+      "source": "models.dev",
+      "source_key": "ergo-1.0@us",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.033,
+      "cache_write": 1.375,
+      "input": 1.1,
+      "output": 3.3
+    },
+    "cache_creation_input_token_cost": 1.375e-06,
+    "cache_read_input_token_cost": 3.3000000000000004e-08,
+    "input_cost_per_token": 1.1e-06,
+    "litellm_provider": "requesty",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048568,
+    "output_cost_per_token": 3.2999999999999997e-06
+  },
   "requesty/fugu-ultra": {
     "_price_provenance": {
       "provider_id": "requesty",
@@ -319462,6 +320300,46 @@
     "max_output_tokens": 943718,
     "max_tokens": 1048576,
     "output_cost_per_token": 4.4e-06
+  },
+  "requesty/glm-5.4": {
+    "_price_provenance": {
+      "provider_id": "requesty",
+      "source": "models.dev",
+      "source_key": "glm-5.4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.26,
+      "input": 1.4,
+      "output": 4.4
+    },
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "requesty",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4.4e-06
+  },
+  "requesty/glm-5.4@eu": {
+    "_price_provenance": {
+      "provider_id": "requesty",
+      "source": "models.dev",
+      "source_key": "glm-5.4@eu",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.154,
+      "input": 1.54,
+      "output": 4.84
+    },
+    "cache_read_input_token_cost": 1.54e-07,
+    "input_cost_per_token": 1.54e-06,
+    "litellm_provider": "requesty",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4.84e-06
   },
   "requesty/gpt-4.1-mini@eu": {
     "_price_provenance": {
@@ -324928,8 +325806,8 @@
     "cache_read_input_token_cost": 1.4e-07,
     "input_cost_per_token": 2.8e-06,
     "litellm_provider": "sambanova",
-    "max_output_tokens": 1048576,
-    "max_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
     "output_cost_per_token": 8.8e-06
   },
   "sambanova/Llama-4-Maverick-17B-128E-Instruct": {
@@ -327595,6 +328473,48 @@
       "notes": "SearXNG is an open-source metasearch engine. Free to use when self-hosted or using public instances."
     },
     "mode": "search"
+  },
+  "seltz/search": {
+    "_price_provenance": {
+      "source": "litellm",
+      "source_key": "seltz/search"
+    },
+    "_price_status": "unknown",
+    "input_cost_per_query": 0.005,
+    "litellm_provider": "seltz",
+    "metadata": {
+      "notes": "Seltz POST /v1/search Pro tier, the default when tier is omitted. $5 per 1,000 searches. https://docs.seltz.ai/pricing"
+    },
+    "mode": "search",
+    "source": "https://docs.seltz.ai/pricing"
+  },
+  "seltz/search-base": {
+    "_price_provenance": {
+      "source": "litellm",
+      "source_key": "seltz/search-base"
+    },
+    "_price_status": "unknown",
+    "input_cost_per_query": 0.003,
+    "litellm_provider": "seltz",
+    "metadata": {
+      "notes": "Seltz POST /v1/search Base tier. $3 per 1,000 searches. https://docs.seltz.ai/pricing"
+    },
+    "mode": "search",
+    "source": "https://docs.seltz.ai/pricing"
+  },
+  "seltz/search-pro": {
+    "_price_provenance": {
+      "source": "litellm",
+      "source_key": "seltz/search-pro"
+    },
+    "_price_status": "unknown",
+    "input_cost_per_query": 0.005,
+    "litellm_provider": "seltz",
+    "metadata": {
+      "notes": "Seltz POST /v1/search Pro tier. $5 per 1,000 searches. https://docs.seltz.ai/pricing"
+    },
+    "mode": "search",
+    "source": "https://docs.seltz.ai/pricing"
   },
   "sensenova/deepseek-flash": {
     "_price_provenance": {
@@ -342073,6 +342993,8 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 4e-08,
+    "deprecation_date": "2026-12-18",
+    "deprecation_source": "https://docs.together.ai/docs/deprecations",
     "input_cost_per_token": 4e-07,
     "litellm_provider": "together_ai",
     "max_input_tokens": 1048576,
@@ -342080,6 +343002,7 @@
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
     "source": "https://api.together.ai/v1/models",
+    "successor_model": "together_ai/thinkingmachines/Inkling-2-Small",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true
@@ -347565,11 +348488,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nvidia-nemotron-nano-12b-v2-vl-bf16.html",
     "input_cost_per_token": 2.4e-07,
+    "input_cost_per_token_flex": 1.2e-07,
+    "input_cost_per_token_priority": 4.2e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 7.2e-07,
+    "output_cost_per_token_flex": 3.6e-07,
+    "output_cost_per_token_priority": 1.26e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nvidia-nemotron-nano-12b-v2-vl-bf16.html",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -347584,11 +348511,15 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 7.2e-08,
+    "input_cost_per_token_flex": 3.6e-08,
+    "input_cost_per_token_priority": 1.32e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 262144,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 2.88e-07,
+    "output_cost_per_token_flex": 1.44e-07,
+    "output_cost_per_token_priority": 5.04e-07,
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -347607,11 +348538,15 @@
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nvidia-nemotron-nano-9b-v2.html",
     "input_cost_per_token": 7.2e-08,
+    "input_cost_per_token_flex": 3.6e-08,
+    "input_cost_per_token_priority": 1.32e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 8192,
     "mode": "chat",
     "output_cost_per_token": 2.76e-07,
+    "output_cost_per_token_flex": 1.44e-07,
+    "output_cost_per_token_priority": 4.8e-07,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nvidia-nemotron-nano-9b-v2.html",
     "successor_model": "us-gov.nvidia.nemotron-nano-3-30b",
     "supports_audio_input": false,
@@ -347627,11 +348562,15 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 1.8e-07,
+    "input_cost_per_token_flex": 9e-08,
+    "input_cost_per_token_priority": 3.15e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 256000,
     "max_output_tokens": 32768,
     "mode": "chat",
     "output_cost_per_token": 7.8e-07,
+    "output_cost_per_token_flex": 3.9e-07,
+    "output_cost_per_token_priority": 1.365e-06,
     "source": "https://aws.amazon.com/bedrock/pricing/",
     "supports_audio_input": false,
     "supports_function_calling": true,
@@ -347802,11 +348741,15 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 1.8e-07,
+    "input_cost_per_token_flex": 9e-08,
+    "input_cost_per_token_priority": 3.15e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 7.2e-07,
+    "output_cost_per_token_flex": 3.6e-07,
+    "output_cost_per_token_priority": 1.26e-06,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-120b.html",
     "supported_endpoints": [
       "/v1/chat/completions"
@@ -347826,11 +348769,15 @@
     },
     "_price_status": "computable",
     "input_cost_per_token": 8.4e-08,
+    "input_cost_per_token_flex": 4.2e-08,
+    "input_cost_per_token_priority": 1.47e-07,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 128000,
     "max_output_tokens": 16384,
     "mode": "chat",
     "output_cost_per_token": 3.6e-07,
+    "output_cost_per_token_flex": 1.8e-07,
+    "output_cost_per_token_priority": 6.3e-07,
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-oss-20b.html",
     "supported_endpoints": [
       "/v1/chat/completions"
@@ -347850,12 +348797,18 @@
     },
     "_price_status": "computable",
     "cache_read_input_token_cost": 6.6e-07,
+    "cache_read_input_token_cost_flex": 3.3e-07,
+    "cache_read_input_token_cost_priority": 1.155e-06,
     "input_cost_per_token": 2.64e-06,
+    "input_cost_per_token_flex": 1.32e-06,
+    "input_cost_per_token_priority": 4.62e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 500000,
     "max_output_tokens": 500000,
     "mode": "chat",
     "output_cost_per_token": 7.92e-06,
+    "output_cost_per_token_flex": 3.96e-06,
+    "output_cost_per_token_priority": 1.386e-05,
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
@@ -347972,6 +348925,7 @@
     "input_cost_per_image_token": 1.375e-06,
     "input_cost_per_token": 1.375e-06,
     "input_cost_per_token_batches": 6.875e-07,
+    "input_cost_per_token_flex": 6.875e-07,
     "input_cost_per_token_priority": 2.40625e-06,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 1000000,
@@ -347979,6 +348933,7 @@
     "mode": "chat",
     "output_cost_per_token": 1.1e-05,
     "output_cost_per_token_batches": 5.5e-06,
+    "output_cost_per_token_flex": 5.5e-06,
     "output_cost_per_token_priority": 1.925e-05,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
     "supports_bedrock_tool_cache_point": false,
@@ -353616,6 +354571,24 @@
     "max_output_tokens": 131072,
     "max_tokens": 1000000,
     "output_cost_per_token": 7.5e-06
+  },
+  "venice/qwen-4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "venice",
+      "source": "models.dev",
+      "source_key": "qwen-4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0.04,
+      "output": 0.3
+    },
+    "input_cost_per_token": 4e-08,
+    "litellm_provider": "venice",
+    "max_output_tokens": 65536,
+    "max_tokens": 500000,
+    "output_cost_per_token": 3e-07
   },
   "venice/qwen-4-max": {
     "_price_provenance": {
@@ -361473,6 +362446,24 @@
     "max_tokens": 256000,
     "output_cost_per_token": 0.0
   },
+  "vercel/stealth/tinsel-alpha": {
+    "_price_provenance": {
+      "provider_id": "vercel",
+      "source": "models.dev",
+      "source_key": "stealth/tinsel-alpha",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0,
+      "output": 0
+    },
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "vercel",
+    "max_output_tokens": 1048576,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 0.0
+  },
   "vercel/stepfun/step-3.7-flash": {
     "_price_provenance": {
       "provider_id": "vercel",
@@ -362393,11 +363384,11 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.14,
+      "cache_read": 0.18,
       "input": 1.4,
       "output": 4.4
     },
-    "cache_read_input_token_cost": 1.4e-07,
+    "cache_read_input_token_cost": 1.8e-07,
     "input_cost_per_token": 1.4e-06,
     "litellm_provider": "vercel",
     "max_output_tokens": 262144,
@@ -367084,9 +368075,10 @@
       "source": "litellm",
       "source_key": "vertex_ai/gemini-3.5-transcribe"
     },
-    "_price_status": "unknown",
+    "_price_status": "computable",
     "input_cost_per_audio_token": 2e-06,
     "input_cost_per_second": 5e-05,
+    "input_cost_per_token": 2e-06,
     "litellm_provider": "vertex_ai",
     "mode": "audio_transcription",
     "output_cost_per_token": 1.2e-05,
