@@ -350,7 +350,7 @@ def add_devin_records(result, devin):
 def parse_grok(raw):
     text = raw.decode("utf-8")
     sections = re.findall(
-        r"^## Grok 4\.7 Fast pricing \(Cursor and Grok Build only\)\s*\n(.*?)(?=^## |\Z)",
+        r"^## Grok 4\.7 Fast pricing \((?:Cursor and )?Grok Build only\)\s*\n(.*?)(?=^## |\Z)",
         text, re.M | re.S)
     if len(sections) != 1:
         raise ValueError("grok: unique official Fast pricing section not found")
