@@ -152,6 +152,8 @@ class PricingTables(HTMLParser):
 
 
 def cursor_rate(cell):
+    if cell.strip() == "Free":
+        return 0.0
     if cell.strip() in ("-", "–", "—"):
         return None
     match = re.fullmatch(r"\$([0-9]+(?:\.[0-9]+)?)", cell.strip())
