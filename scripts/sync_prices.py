@@ -227,21 +227,26 @@ def parse_devin_promo_list_prices(md_raw):
     promo = {}
 
     swe2 = re.findall(
-        r"\bSWE-2(?![\w.-]|[ \t]+Flash\b)[^\n]*?List pricing \("
+        r"\bSWE-2(?![\w.-]|[ \t]+Flash\b)[^\n]*?[Ll]ist pricing \("
         + dollar + r"/1M input, " + dollar + r"/1M output, (?:and )?" + dollar
         + r"/1M cache (?:input|reads)\) applies afterward\.", body)
     if len(swe2) == 1:
         promo["swe-2"] = dict(zip(("input", "output", "cache_read"), map(float, swe2[0])))
 
     swe21 = re.findall(
-        r"\bSWE-2\.1[^\n]*?List pricing \("
+        r"\bSWE-2\.1[^\n]*?[Ll]ist pricing \("
         + dollar + r" input, " + dollar + r" output, (?:and )?" + dollar
         + r" cache (?:input|reads) per million tokens\) applies afterward\.", body)
+    swe21 += re.findall(
+        r"\bSWE-2\.1 is free[^\n]*?uses list pricing \("
+        + dollar + r"/1M input, " + dollar + r"/1M output, (?:and )?" + dollar
+        + r"/1M cache reads\) afterward\.", body)
     if len(swe21) == 1:
         promo["swe-2-1"] = dict(zip(("input", "output", "cache_read"), map(float, swe21[0])))
 
     swe2f = re.findall(
-        r"\bSWE-2 Flash[^\n]*?Afterward, all three variants cost "
+        r"\bSWE-2 Flash[^\n]*?(?:Afterward, all three variants cost "
+        r"|On Free \(Medium only\) and trial plans, it costs )"
         + dollar + r" per million input tokens, " + dollar + r" per million cache reads, "
         + dollar + r" per million cache writes, and " + dollar + r" per million output tokens\.", body)
     if len(swe2f) == 1:
