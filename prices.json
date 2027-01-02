@@ -3418,46 +3418,46 @@
     ],
     "devin_added": 307,
     "devin_replaced_aggregate_keys": 0,
-    "generated_at": "2027-01-01T11:11:43Z",
+    "generated_at": "2027-01-02T10:28:13Z",
     "grok_added": 1,
     "grok_replaced_aggregate_keys": 0,
-    "modelsdev_added": 10262,
-    "modelsdev_existing_keys_skipped": 682,
-    "record_count": 18647,
+    "modelsdev_added": 10303,
+    "modelsdev_existing_keys_skipped": 679,
+    "record_count": 18688,
     "schema_version": 1,
     "sources": {
       "cursor": {
         "count": 51,
-        "fetched_at": "2027-01-01T11:11:42Z",
-        "sha256": "5d0d778313abaf96a28d5fa8f7e7954f5f00ebf1090e4905df35e5f49b2ce858",
+        "fetched_at": "2027-01-02T10:28:13Z",
+        "sha256": "59f0ea080b8c7075cde08fe412f08a879d9d5153ff5b7b9d3d8fa51d6f141508",
         "status": "ok",
         "url": "https://cursor.com/docs/models-and-pricing"
       },
       "devin": {
         "count": 307,
-        "fetched_at": "2027-01-01T11:11:42Z",
+        "fetched_at": "2027-01-02T10:28:13Z",
         "sha256": "29743f1f12fb4b9f509e39645ef98d8bd4540bbc10d9969992499131fb560e7f",
         "status": "ok",
         "url": "https://docs.devin.ai/desktop/models.md"
       },
       "grok": {
         "count": 1,
-        "fetched_at": "2027-01-01T11:11:42Z",
+        "fetched_at": "2027-01-02T10:28:13Z",
         "sha256": "b7c51601061856e463df042f0e47c72814b7262e03a2835dc626c540434c53d3",
         "status": "ok",
         "url": "https://docs.x.ai/developers/pricing.md"
       },
       "litellm": {
         "count": 8027,
-        "fetched_at": "2027-01-01T11:11:41Z",
-        "sha256": "e18eaae05a8ccf5fb8a4475b21d97c9e7f88354e5c225f06e0001fd3ed8d9bfb",
+        "fetched_at": "2027-01-02T10:28:12Z",
+        "sha256": "2b3ce73ecfc92d5e55a43554cc6f7f16f165d29781fd482ab25163785f478d42",
         "status": "ok",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "models.dev": {
-        "count": 10944,
-        "fetched_at": "2027-01-01T11:11:42Z",
-        "sha256": "99a19651e94e3a00e6f86a78fb6b1abf5639cd1f853254b67cd5a7865e40d1d6",
+        "count": 10982,
+        "fetched_at": "2027-01-02T10:28:12Z",
+        "sha256": "f93e487e5a16ce55178251dd174c4a389d2f0fcaa973e29a69507318c1823cf2",
         "status": "ok",
         "url": "https://models.dev/api.json"
       }
@@ -4149,16 +4149,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "abacus",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "abacus/gemini-3.7-flash": {
     "_price_provenance": {
@@ -4169,16 +4169,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "abacus",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "abacus/gemini-3.8-flash": {
     "_price_provenance": {
@@ -4189,16 +4189,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "abacus",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "abacus/gemini-4-argon": {
     "_price_provenance": {
@@ -5000,6 +5000,26 @@
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
     "output_cost_per_token": 5e-07
+  },
+  "abacus/muse-ember-1.1": {
+    "_price_provenance": {
+      "provider_id": "abacus",
+      "source": "models.dev",
+      "source_key": "muse-ember-1.1",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.002,
+      "input": 0.07,
+      "output": 0.35
+    },
+    "cache_read_input_token_cost": 2e-09,
+    "input_cost_per_token": 7e-08,
+    "litellm_provider": "abacus",
+    "max_output_tokens": 524288,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 3.5e-07
   },
   "abacus/muse-spark-1.2": {
     "_price_provenance": {
@@ -27185,26 +27205,6 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 0.0
   },
-  "amd/DeepSeek-V4-Flash-Vision-Exp": {
-    "_price_provenance": {
-      "provider_id": "amd",
-      "source": "models.dev",
-      "source_key": "DeepSeek-V4-Flash-Vision-Exp",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0,
-      "input": 0,
-      "output": 0
-    },
-    "cache_read_input_token_cost": 0.0,
-    "input_cost_per_token": 0.0,
-    "litellm_provider": "amd",
-    "max_output_tokens": 384000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 0.0
-  },
   "amd/DeepSeek-V4.1-Flash": {
     "_price_provenance": {
       "provider_id": "amd",
@@ -27265,11 +27265,11 @@
     "max_tokens": 262144,
     "output_cost_per_token": 0.0
   },
-  "amd/Hy4-flash": {
+  "amd/Hy4.1-flash": {
     "_price_provenance": {
       "provider_id": "amd",
       "source": "models.dev",
-      "source_key": "Hy4-flash",
+      "source_key": "Hy4.1-flash",
       "source_unit": "USD per million tokens"
     },
     "_price_status": "computable",
@@ -35824,22 +35824,22 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.4,
-      "cache_write": 5,
+      "cache_read": 0.5,
+      "cache_write": 6.25,
       "context_over_200k": {
-        "cache_read": 0.8,
-        "cache_write": 10,
-        "input": 8,
-        "output": 30
+        "cache_read": 1,
+        "cache_write": 12.5,
+        "input": 10,
+        "output": 45
       },
-      "input": 4,
-      "output": 20,
+      "input": 5,
+      "output": 30,
       "tiers": [
         {
-          "cache_read": 0.8,
-          "cache_write": 10,
-          "input": 8,
-          "output": 30,
+          "cache_read": 1,
+          "cache_write": 12.5,
+          "input": 10,
+          "output": 45,
           "tier": {
             "size": 272000,
             "type": "context"
@@ -35847,14 +35847,14 @@
         }
       ]
     },
-    "cache_creation_input_token_cost": 5e-06,
-    "cache_read_input_token_cost": 4.0000000000000003e-07,
-    "input_cost_per_token": 4e-06,
+    "cache_creation_input_token_cost": 6.25e-06,
+    "cache_read_input_token_cost": 5e-07,
+    "input_cost_per_token": 5e-06,
     "litellm_provider": "azure-cognitive-services",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "max_tokens": 1050000,
-    "output_cost_per_token": 2e-05
+    "output_cost_per_token": 3e-05
   },
   "azure-cognitive-services/gpt-5.6-terra": {
     "_price_provenance": {
@@ -108869,18 +108869,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.00225,
-      "cache_write": 0.005,
-      "input": 0.005,
-      "output": 0.22
+      "cache_read": 0.00165,
+      "cache_write": 0.0037,
+      "input": 0.0037,
+      "output": 0.1615
     },
-    "cache_creation_input_token_cost": 5e-09,
-    "cache_read_input_token_cost": 2.25e-09,
-    "input_cost_per_token": 5e-09,
+    "cache_creation_input_token_cost": 3.7e-09,
+    "cache_read_input_token_cost": 1.65e-09,
+    "input_cost_per_token": 3.7e-09,
     "litellm_provider": "coralbricks",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
-    "output_cost_per_token": 2.2e-07
+    "output_cost_per_token": 1.615e-07
   },
   "coralbricks/glm-5.3": {
     "_price_provenance": {
@@ -110041,16 +110041,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.154,
-      "input": 1.751,
-      "output": 3.503
+      "cache_read": 0.155,
+      "input": 1.753,
+      "output": 3.507
     },
-    "cache_read_input_token_cost": 1.54e-07,
-    "input_cost_per_token": 1.7509999999999998e-06,
+    "cache_read_input_token_cost": 1.55e-07,
+    "input_cost_per_token": 1.753e-06,
     "litellm_provider": "cortecs",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.503e-06
+    "output_cost_per_token": 3.507e-06
   },
   "cortecs/deepseek-v4.1-flash": {
     "_price_provenance": {
@@ -110063,14 +110063,14 @@
     "_source_cost": {
       "cache_read": 0.077,
       "input": 0.309,
-      "output": 1.236
+      "output": 1.237
     },
     "cache_read_input_token_cost": 7.7e-08,
     "input_cost_per_token": 3.09e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.236e-06
+    "output_cost_per_token": 1.2370000000000002e-06
   },
   "cortecs/deepseek-v4.1-flash-1017": {
     "_price_provenance": {
@@ -110083,14 +110083,14 @@
     "_source_cost": {
       "cache_read": 0.003,
       "input": 0.207,
-      "output": 0.463
+      "output": 0.465
     },
     "cache_read_input_token_cost": 3e-09,
     "input_cost_per_token": 2.07e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 384000,
     "max_tokens": 1048576,
-    "output_cost_per_token": 4.63e-07
+    "output_cost_per_token": 4.6500000000000005e-07
   },
   "cortecs/deepseek-v4.1-flash-1214": {
     "_price_provenance": {
@@ -110103,14 +110103,14 @@
     "_source_cost": {
       "cache_read": 0.003,
       "input": 0.103,
-      "output": 0.515
+      "output": 0.516
     },
     "cache_read_input_token_cost": 3e-09,
     "input_cost_per_token": 1.03e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 64000,
     "max_tokens": 1048576,
-    "output_cost_per_token": 5.15e-07
+    "output_cost_per_token": 5.16e-07
   },
   "cortecs/devstral-2512": {
     "_price_provenance": {
@@ -110142,15 +110142,15 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.031,
-      "input": 1.031,
-      "output": 3.091
+      "input": 1.032,
+      "output": 3.095
     },
     "cache_read_input_token_cost": 3.1e-08,
-    "input_cost_per_token": 1.031e-06,
+    "input_cost_per_token": 1.032e-06,
     "litellm_provider": "cortecs",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.091e-06
+    "output_cost_per_token": 3.095e-06
   },
   "cortecs/gemini-2.5-flash": {
     "_price_provenance": {
@@ -110471,16 +110471,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.154,
-      "input": 0.515,
-      "output": 2.061
+      "cache_read": 0.155,
+      "input": 0.516,
+      "output": 2.063
     },
-    "cache_read_input_token_cost": 1.54e-07,
-    "input_cost_per_token": 5.15e-07,
+    "cache_read_input_token_cost": 1.55e-07,
+    "input_cost_per_token": 5.16e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 2.061e-06
+    "output_cost_per_token": 2.063e-06
   },
   "cortecs/glm-5.3-flash": {
     "_price_provenance": {
@@ -110511,16 +110511,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.268,
-      "input": 1.236,
-      "output": 4.328
+      "cache_read": 0.269,
+      "input": 1.237,
+      "output": 4.332
     },
-    "cache_read_input_token_cost": 2.68e-07,
-    "input_cost_per_token": 1.236e-06,
+    "cache_read_input_token_cost": 2.6900000000000004e-07,
+    "input_cost_per_token": 1.2370000000000002e-06,
     "litellm_provider": "cortecs",
     "max_output_tokens": 128000,
     "max_tokens": 1048576,
-    "output_cost_per_token": 4.328e-06
+    "output_cost_per_token": 4.332e-06
   },
   "cortecs/gpt-4.1": {
     "_price_provenance": {
@@ -111088,14 +111088,14 @@
     "_source_cost": {
       "cache_read": 0.062,
       "input": 0.309,
-      "output": 1.031
+      "output": 1.032
     },
     "cache_read_input_token_cost": 6.2e-08,
     "input_cost_per_token": 3.09e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 262144,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.031e-06
+    "output_cost_per_token": 1.032e-06
   },
   "cortecs/kimi-k2.6": {
     "_price_provenance": {
@@ -111108,14 +111108,14 @@
     "_source_cost": {
       "cache_read": 0.145,
       "input": 0.588,
-      "output": 3.513
+      "output": 3.517
     },
     "cache_read_input_token_cost": 1.45e-07,
     "input_cost_per_token": 5.879999999999999e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 256000,
     "max_tokens": 262144,
-    "output_cost_per_token": 3.513e-06
+    "output_cost_per_token": 3.517e-06
   },
   "cortecs/kimi-k2.7-code": {
     "_price_provenance": {
@@ -111126,16 +111126,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.154,
-      "input": 0.649,
-      "output": 3.606
+      "cache_read": 0.155,
+      "input": 0.65,
+      "output": 3.61
     },
-    "cache_read_input_token_cost": 1.54e-07,
-    "input_cost_per_token": 6.490000000000001e-07,
+    "cache_read_input_token_cost": 1.55e-07,
+    "input_cost_per_token": 6.5e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 256000,
     "max_tokens": 262144,
-    "output_cost_per_token": 3.606e-06
+    "output_cost_per_token": 3.6099999999999997e-06
   },
   "cortecs/kimi-k3": {
     "_price_provenance": {
@@ -111147,15 +111147,15 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.309,
-      "input": 3.091,
-      "output": 15.454
+      "input": 3.095,
+      "output": 15.472
     },
     "cache_read_input_token_cost": 3.09e-07,
-    "input_cost_per_token": 3.091e-06,
+    "input_cost_per_token": 3.095e-06,
     "litellm_provider": "cortecs",
     "max_output_tokens": 1024000,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.5454e-05
+    "output_cost_per_token": 1.5472e-05
   },
   "cortecs/kimi-k3.1-pro": {
     "_price_provenance": {
@@ -111167,15 +111167,35 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.207,
-      "input": 2.061,
-      "output": 10.303
+      "input": 2.063,
+      "output": 10.314
     },
     "cache_read_input_token_cost": 2.07e-07,
-    "input_cost_per_token": 2.061e-06,
+    "input_cost_per_token": 2.063e-06,
     "litellm_provider": "cortecs",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.0303000000000001e-05
+    "output_cost_per_token": 1.0314e-05
+  },
+  "cortecs/kimi-k3.2-flash": {
+    "_price_provenance": {
+      "provider_id": "cortecs",
+      "source": "models.dev",
+      "source_key": "kimi-k3.2-flash",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.006,
+      "input": 0.309,
+      "output": 1.237
+    },
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3.09e-07,
+    "litellm_provider": "cortecs",
+    "max_output_tokens": 1048576,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 1.2370000000000002e-06
   },
   "cortecs/kolibri-1": {
     "_price_provenance": {
@@ -111282,14 +111302,14 @@
     "_source_cost": {
       "cache_read": 0.062,
       "input": 0.309,
-      "output": 1.236
+      "output": 1.237
     },
     "cache_read_input_token_cost": 6.2e-08,
     "input_cost_per_token": 3.09e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.236e-06
+    "output_cost_per_token": 1.2370000000000002e-06
   },
   "cortecs/minimax-m3.1-flash": {
     "_price_provenance": {
@@ -111301,11 +111321,11 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.015,
-      "input": 0.154,
+      "input": 0.155,
       "output": 0.619
     },
     "cache_read_input_token_cost": 1.5e-08,
-    "input_cost_per_token": 1.54e-07,
+    "input_cost_per_token": 1.55e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
@@ -111700,14 +111720,14 @@
     "_source_cost": {
       "cache_read": 0.037,
       "input": 0.149,
-      "output": 1.546
+      "output": 1.547
     },
     "cache_read_input_token_cost": 3.7e-08,
     "input_cost_per_token": 1.49e-07,
     "litellm_provider": "cortecs",
     "max_output_tokens": 32768,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.546e-06
+    "output_cost_per_token": 1.547e-06
   },
   "cortecs/pixtral-large-2502": {
     "_price_provenance": {
@@ -145079,8 +145099,9 @@
     "cache_read_input_token_cost": 1.25e-07,
     "input_cost_per_token": 1.25e-06,
     "litellm_provider": "edenai",
+    "max_input_tokens": 272000,
     "max_output_tokens": 128000,
-    "max_tokens": 272000,
+    "max_tokens": 400000,
     "output_cost_per_token": 1e-05
   },
   "edenai/gpt-5-mini": {
@@ -145099,8 +145120,9 @@
     "cache_read_input_token_cost": 2.5000000000000002e-08,
     "input_cost_per_token": 2.5e-07,
     "litellm_provider": "edenai",
+    "max_input_tokens": 272000,
     "max_output_tokens": 128000,
-    "max_tokens": 272000,
+    "max_tokens": 400000,
     "output_cost_per_token": 2e-06
   },
   "edenai/gpt-5-nano": {
@@ -145119,8 +145141,9 @@
     "cache_read_input_token_cost": 5e-09,
     "input_cost_per_token": 5.0000000000000004e-08,
     "litellm_provider": "edenai",
+    "max_input_tokens": 272000,
     "max_output_tokens": 128000,
-    "max_tokens": 272000,
+    "max_tokens": 400000,
     "output_cost_per_token": 4.0000000000000003e-07
   },
   "edenai/gpt-5-pro": {
@@ -145137,8 +145160,9 @@
     },
     "input_cost_per_token": 1.5e-05,
     "litellm_provider": "edenai",
+    "max_input_tokens": 272000,
     "max_output_tokens": 272000,
-    "max_tokens": 272000,
+    "max_tokens": 400000,
     "output_cost_per_token": 0.00012
   },
   "edenai/gpt-5-search-api": {
@@ -145200,8 +145224,9 @@
     "cache_read_input_token_cost": 1.25e-07,
     "input_cost_per_token": 1.25e-06,
     "litellm_provider": "edenai",
+    "max_input_tokens": 272000,
     "max_output_tokens": 128000,
-    "max_tokens": 272000,
+    "max_tokens": 400000,
     "output_cost_per_token": 1e-05
   },
   "edenai/gpt-5.1-codex-max": {
@@ -145220,8 +145245,9 @@
     "cache_read_input_token_cost": 1.25e-07,
     "input_cost_per_token": 1.25e-06,
     "litellm_provider": "edenai",
+    "max_input_tokens": 272000,
     "max_output_tokens": 128000,
-    "max_tokens": 272000,
+    "max_tokens": 400000,
     "output_cost_per_token": 1e-05
   },
   "edenai/gpt-5.1-codex-mini": {
@@ -145240,8 +145266,9 @@
     "cache_read_input_token_cost": 2.5000000000000002e-08,
     "input_cost_per_token": 2.5e-07,
     "litellm_provider": "edenai",
+    "max_input_tokens": 272000,
     "max_output_tokens": 128000,
-    "max_tokens": 272000,
+    "max_tokens": 400000,
     "output_cost_per_token": 2e-06
   },
   "edenai/gpt-5.2": {
@@ -145283,8 +145310,9 @@
     "cache_read_input_token_cost": 1.75e-07,
     "input_cost_per_token": 1.75e-06,
     "litellm_provider": "edenai",
+    "max_input_tokens": 272000,
     "max_output_tokens": 128000,
-    "max_tokens": 272000,
+    "max_tokens": 400000,
     "output_cost_per_token": 1.4e-05
   },
   "edenai/gpt-5.2-pro": {
@@ -147126,16 +147154,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.01,
-      "input": 0.084,
-      "output": 0.24
+      "cache_read": 0.02,
+      "input": 0.168,
+      "output": 0.48
     },
-    "cache_read_input_token_cost": 1e-08,
-    "input_cost_per_token": 8.400000000000001e-08,
+    "cache_read_input_token_cost": 2e-08,
+    "input_cost_per_token": 1.6800000000000002e-07,
     "litellm_provider": "edenai",
     "max_output_tokens": 262144,
     "max_tokens": 1048576,
-    "output_cost_per_token": 2.4e-07
+    "output_cost_per_token": 4.8e-07
   },
   "edenai/mistral-5-nano": {
     "_price_provenance": {
@@ -147146,16 +147174,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.005,
-      "input": 0.042,
-      "output": 0.12
+      "cache_read": 0.01,
+      "input": 0.084,
+      "output": 0.24
     },
-    "cache_read_input_token_cost": 5e-09,
-    "input_cost_per_token": 4.2000000000000006e-08,
+    "cache_read_input_token_cost": 1e-08,
+    "input_cost_per_token": 8.400000000000001e-08,
     "litellm_provider": "edenai",
     "max_output_tokens": 262144,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.2e-07
+    "output_cost_per_token": 2.4e-07
   },
   "edenai/mistral-large-2512": {
     "_price_provenance": {
@@ -181293,11 +181321,11 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0,
+      "cache_read": 0.003,
       "input": 0.15,
       "output": 0.6
     },
-    "cache_read_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 3e-09,
     "input_cost_per_token": 1.5e-07,
     "litellm_provider": "fireworks-ai",
     "max_output_tokens": 1048573,
@@ -195680,12 +195708,12 @@
       "source_key": "gemini/gemini-3.7-flash"
     },
     "_price_status": "computable",
-    "cache_read_input_token_cost": 7.5e-08,
-    "cache_read_input_token_cost_batches": 3.75e-08,
-    "cache_read_input_token_cost_flex": 3.75e-08,
-    "cache_read_input_token_cost_priority": 1.35e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "cache_read_input_token_cost_batches": 7.5e-08,
+    "cache_read_input_token_cost_flex": 7.5e-08,
+    "cache_read_input_token_cost_priority": 2.7e-07,
     "gemini_chat_model_config": {
-      "output_cost_per_reasoning_token": 3.75e-06,
+      "output_cost_per_reasoning_token": 7.5e-06,
       "requires_thought_signature": true,
       "supports_function_call_id": true,
       "supports_integer_enums": true,
@@ -195709,40 +195737,21 @@
     "gemini_uses_thinking_level": true,
     "gemini_uses_v1alpha_api": true,
     "google_maps_grounding_cost_per_query": 0.014,
-    "input_cost_per_token": 7.5e-07,
-    "input_cost_per_token_batches": 3.75e-07,
-    "input_cost_per_token_flex": 3.75e-07,
-    "input_cost_per_token_priority": 1.35e-06,
+    "input_cost_per_token": 1.5e-06,
+    "input_cost_per_token_batches": 7.5e-07,
+    "input_cost_per_token_flex": 7.5e-07,
+    "input_cost_per_token_priority": 2.7e-06,
     "litellm_provider": "gemini",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_reasoning_token": 3.75e-06,
-    "output_cost_per_token": 3.75e-06,
-    "output_cost_per_token_batches": 1.875e-06,
-    "output_cost_per_token_flex": 1.875e-06,
-    "output_cost_per_token_priority": 6.75e-06,
+    "output_cost_per_reasoning_token": 7.5e-06,
+    "output_cost_per_token": 7.5e-06,
+    "output_cost_per_token_batches": 3.75e-06,
+    "output_cost_per_token_flex": 3.75e-06,
+    "output_cost_per_token_priority": 1.35e-05,
     "prompt_cache_min_tokens": 4096,
     "rpm": 2000,
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 1.5e-07,
-        "cache_read_input_token_cost_batches": 7.5e-08,
-        "cache_read_input_token_cost_flex": 7.5e-08,
-        "cache_read_input_token_cost_priority": 2.7e-07,
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_token": 1.5e-06,
-        "input_cost_per_token_batches": 7.5e-07,
-        "input_cost_per_token_flex": 7.5e-07,
-        "input_cost_per_token_priority": 2.7e-06,
-        "output_cost_per_reasoning_token": 7.5e-06,
-        "output_cost_per_token": 7.5e-06,
-        "output_cost_per_token_batches": 3.75e-06,
-        "output_cost_per_token_flex": 3.75e-06,
-        "output_cost_per_token_priority": 1.35e-05,
-        "source": "https://ai.google.dev/gemini-api/docs/pricing"
-      }
-    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -222982,16 +222991,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.009,
-      "input": 0.09,
-      "output": 0.38
+      "cache_read": 0.00975,
+      "input": 0.0975,
+      "output": 0.39
     },
-    "cache_read_input_token_cost": 9e-09,
-    "input_cost_per_token": 9e-08,
+    "cache_read_input_token_cost": 9.75e-09,
+    "input_cost_per_token": 9.75e-08,
     "litellm_provider": "huggingface",
     "max_output_tokens": 524288,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.8e-07
+    "output_cost_per_token": 3.9e-07
   },
   "huggingface/Motif-Technologies/Motif-3": {
     "_price_provenance": {
@@ -223476,16 +223485,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.025,
-      "input": 0.118,
-      "output": 1.078
+      "cache_read": 0.033,
+      "input": 0.11,
+      "output": 1.24
     },
-    "cache_read_input_token_cost": 2.5000000000000002e-08,
-    "input_cost_per_token": 1.18e-07,
+    "cache_read_input_token_cost": 3.3000000000000004e-08,
+    "input_cost_per_token": 1.1e-07,
     "litellm_provider": "huggingface",
     "max_output_tokens": 131072,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.078e-06
+    "output_cost_per_token": 1.24e-06
   },
   "huggingface/Qwen/Qwen4-35B-A3B": {
     "_price_provenance": {
@@ -223717,7 +223726,7 @@
     "cache_read_input_token_cost": 1.3e-07,
     "input_cost_per_token": 2.6e-07,
     "litellm_provider": "huggingface",
-    "max_output_tokens": 32768,
+    "max_output_tokens": 64000,
     "max_tokens": 163840,
     "output_cost_per_token": 3.8e-07
   },
@@ -223982,16 +223991,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.025,
+      "cache_read": 0.024,
       "input": 0.049,
-      "output": 0.177
+      "output": 0.175
     },
-    "cache_read_input_token_cost": 2.5000000000000002e-08,
+    "cache_read_input_token_cost": 2.4e-08,
     "input_cost_per_token": 4.9e-08,
     "litellm_provider": "huggingface",
     "max_output_tokens": 32768,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.7699999999999998e-07
+    "output_cost_per_token": 1.75e-07
   },
   "huggingface/google/gemma-4-31B-it": {
     "_price_provenance": {
@@ -224002,16 +224011,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.039,
-      "input": 0.079,
-      "output": 0.132
+      "cache_read": 0.029,
+      "input": 0.059,
+      "output": 0.098
     },
-    "cache_read_input_token_cost": 3.9e-08,
-    "input_cost_per_token": 7.9e-08,
+    "cache_read_input_token_cost": 2.9e-08,
+    "input_cost_per_token": 5.9e-08,
     "litellm_provider": "huggingface",
     "max_output_tokens": 32768,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.3200000000000002e-07
+    "output_cost_per_token": 9.8e-08
   },
   "huggingface/ibm-granite/granite-4.2-8b": {
     "_price_provenance": {
@@ -224241,24 +224250,6 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 4.25e-06
   },
-  "huggingface/microsoft/phi-4": {
-    "_price_provenance": {
-      "provider_id": "huggingface",
-      "source": "models.dev",
-      "source_key": "microsoft/phi-4",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.07,
-      "output": 0.14
-    },
-    "input_cost_per_token": 7e-08,
-    "litellm_provider": "huggingface",
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
-    "output_cost_per_token": 1.4e-07
-  },
   "huggingface/mistralai/Mistral-Large-4-1T-A52B": {
     "_price_provenance": {
       "provider_id": "huggingface",
@@ -224408,16 +224399,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.1,
-      "input": 1,
-      "output": 5
+      "cache_read": 0.15,
+      "input": 1.2,
+      "output": 4.5
     },
-    "cache_read_input_token_cost": 1.0000000000000001e-07,
-    "input_cost_per_token": 1e-06,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.2e-06,
     "litellm_provider": "huggingface",
     "max_output_tokens": 1048576,
     "max_tokens": 1048576,
-    "output_cost_per_token": 5e-06
+    "output_cost_per_token": 4.5e-06
   },
   "huggingface/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8": {
     "_price_provenance": {
@@ -224687,11 +224678,11 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.029,
+      "cache_read": 0.03,
       "input": 0.3,
       "output": 1
     },
-    "cache_read_input_token_cost": 2.9e-08,
+    "cache_read_input_token_cost": 3e-08,
     "input_cost_per_token": 3e-07,
     "litellm_provider": "huggingface",
     "max_output_tokens": 262144,
@@ -224843,16 +224834,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.041,
-      "input": 0.042,
-      "output": 0.184
+      "cache_read": 0.03,
+      "input": 0.05,
+      "output": 0.12
     },
-    "cache_read_input_token_cost": 4.1e-08,
-    "input_cost_per_token": 4.2000000000000006e-08,
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 5.0000000000000004e-08,
     "litellm_provider": "huggingface",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.84e-07
+    "output_cost_per_token": 1.2e-07
   },
   "huggingface/zai-org/GLM-5.4": {
     "_price_provenance": {
@@ -235061,16 +235052,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0026,
-      "input": 0.0903,
-      "output": 0.1667
+      "cache_read": 0.0053,
+      "input": 0.1806,
+      "output": 0.3333
     },
-    "cache_read_input_token_cost": 2.5999999999999997e-09,
-    "input_cost_per_token": 9.030000000000001e-08,
+    "cache_read_input_token_cost": 5.3e-09,
+    "input_cost_per_token": 1.8060000000000002e-07,
     "litellm_provider": "kenari",
     "max_output_tokens": 384000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 1.6669999999999998e-07
+    "output_cost_per_token": 3.333e-07
   },
   "kenari/deepseek-v4-1-flash-1214-abliterated": {
     "_price_provenance": {
@@ -238328,18 +238319,18 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.15,
-      "cache_write": 0.041667,
+      "cache_write": 0.083333,
       "input": 1.5,
       "output": 7.5,
-      "reasoning": 3.75
+      "reasoning": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
     "cache_read_input_token_cost": 1.5e-07,
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "kilo",
     "max_output_tokens": 64000,
     "max_tokens": 1000000,
-    "output_cost_per_reasoning_token": 3.75e-06,
+    "output_cost_per_reasoning_token": 7.5e-06,
     "output_cost_per_token": 7.5e-06
   },
   "kilo/google/gemini-3.7-flash": {
@@ -238352,18 +238343,18 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.15,
-      "cache_write": 0.041667,
+      "cache_write": 0.083333,
       "input": 1.5,
       "output": 7.5,
-      "reasoning": 3.75
+      "reasoning": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
     "cache_read_input_token_cost": 1.5e-07,
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "kilo",
     "max_output_tokens": 65535,
     "max_tokens": 1000000,
-    "output_cost_per_reasoning_token": 3.75e-06,
+    "output_cost_per_reasoning_token": 7.5e-06,
     "output_cost_per_token": 7.5e-06
   },
   "kilo/google/gemini-3.8-flash": {
@@ -238376,18 +238367,18 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.15,
-      "cache_write": 0.041667,
+      "cache_write": 0.083333,
       "input": 1.5,
       "output": 7.5,
-      "reasoning": 3.75
+      "reasoning": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
     "cache_read_input_token_cost": 1.5e-07,
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "kilo",
     "max_output_tokens": 65535,
     "max_tokens": 1000000,
-    "output_cost_per_reasoning_token": 3.75e-06,
+    "output_cost_per_reasoning_token": 7.5e-06,
     "output_cost_per_token": 7.5e-06
   },
   "kilo/google/gemini-4-argon": {
@@ -238739,11 +238730,11 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.039,
+      "cache_read": 0.029,
       "input": 0.14,
       "output": 0.4
     },
-    "cache_read_input_token_cost": 3.9e-08,
+    "cache_read_input_token_cost": 2.9e-08,
     "input_cost_per_token": 1.4e-07,
     "litellm_provider": "kilo",
     "max_output_tokens": 131072,
@@ -240567,6 +240558,24 @@
     "max_output_tokens": 128000,
     "max_tokens": 262144,
     "output_cost_per_token": 2.4e-06
+  },
+  "kilo/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "_price_provenance": {
+      "provider_id": "kilo",
+      "source": "models.dev",
+      "source_key": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0,
+      "output": 0
+    },
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "kilo",
+    "max_output_tokens": 65536,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 0.0
   },
   "kilo/nvidia/nemotron-3.5-lightning": {
     "_price_provenance": {
@@ -243041,7 +243050,7 @@
     "input_cost_per_token": 1.5e-07,
     "litellm_provider": "kilo",
     "max_output_tokens": 16384,
-    "max_tokens": 40960,
+    "max_tokens": 128000,
     "output_cost_per_token": 6e-07
   },
   "kilo/qwen/qwen3-coder": {
@@ -244042,6 +244051,26 @@
     "max_tokens": 131072,
     "output_cost_per_token": 6e-07
   },
+  "kilo/river/river-1-base": {
+    "_price_provenance": {
+      "provider_id": "kilo",
+      "source": "models.dev",
+      "source_key": "river/river-1-base",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.05,
+      "input": 0.5,
+      "output": 2.5
+    },
+    "cache_read_input_token_cost": 5.0000000000000004e-08,
+    "input_cost_per_token": 5e-07,
+    "litellm_provider": "kilo",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.5e-06
+  },
   "kilo/sakana/fugu-max": {
     "_price_provenance": {
       "provider_id": "kilo",
@@ -244807,6 +244836,26 @@
     "max_tokens": 524288,
     "output_cost_per_reasoning_token": 0.0,
     "output_cost_per_token": 0.0
+  },
+  "kilo/upstage/solar-mini4": {
+    "_price_provenance": {
+      "provider_id": "kilo",
+      "source": "models.dev",
+      "source_key": "upstage/solar-mini4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.005,
+      "input": 0.05,
+      "output": 0.2
+    },
+    "cache_read_input_token_cost": 5e-09,
+    "input_cost_per_token": 5.0000000000000004e-08,
+    "litellm_provider": "kilo",
+    "max_output_tokens": 131072,
+    "max_tokens": 524288,
+    "output_cost_per_token": 2.0000000000000002e-07
   },
   "kilo/upstage/solar-pro-4-contributor": {
     "_price_provenance": {
@@ -246219,16 +246268,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.45,
-      "input": 1.8,
-      "output": 5.75
+      "cache_read": 0.25998,
+      "input": 1.4,
+      "output": 4.4
     },
-    "cache_read_input_token_cost": 4.5000000000000003e-07,
-    "input_cost_per_token": 1.8000000000000001e-06,
+    "cache_read_input_token_cost": 2.5998e-07,
+    "input_cost_per_token": 1.4e-06,
     "litellm_provider": "kilo",
-    "max_output_tokens": 943718,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 5.75e-06
+    "max_output_tokens": 131072,
+    "max_tokens": 262144,
+    "output_cost_per_token": 4.4e-06
   },
   "kimchi/deepseek-v4-flash-0731": {
     "_price_provenance": {
@@ -247931,6 +247980,28 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 1.4e-05
   },
+  "kunavo/claude-opus-5-6": {
+    "_price_provenance": {
+      "provider_id": "kunavo",
+      "source": "models.dev",
+      "source_key": "claude-opus-5-6",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.14,
+      "cache_write": 3.5,
+      "input": 2.8,
+      "output": 14
+    },
+    "cache_creation_input_token_cost": 3.5e-06,
+    "cache_read_input_token_cost": 1.4e-07,
+    "input_cost_per_token": 2.8e-06,
+    "litellm_provider": "kunavo",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.4e-05
+  },
   "kunavo/claude-sonnet-4-6": {
     "_price_provenance": {
       "provider_id": "kunavo",
@@ -247980,6 +248051,28 @@
       "provider_id": "kunavo",
       "source": "models.dev",
       "source_key": "claude-sonnet-5-5",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.07,
+      "cache_write": 1.75,
+      "input": 1.4,
+      "output": 7
+    },
+    "cache_creation_input_token_cost": 1.75e-06,
+    "cache_read_input_token_cost": 7e-08,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "kunavo",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 7e-06
+  },
+  "kunavo/claude-sonnet-5-6": {
+    "_price_provenance": {
+      "provider_id": "kunavo",
+      "source": "models.dev",
+      "source_key": "claude-sonnet-5-6",
       "source_unit": "USD per million tokens"
     },
     "_price_status": "computable",
@@ -248283,6 +248376,47 @@
     "max_output_tokens": 128000,
     "max_tokens": 1050000,
     "output_cost_per_token": 4e-06
+  },
+  "kunavo/gpt-6-3-astra": {
+    "_price_provenance": {
+      "provider_id": "kunavo",
+      "source": "models.dev",
+      "source_key": "gpt-6-3-astra",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.16,
+      "cache_write": 4,
+      "context_over_200k": {
+        "cache_read": 0.32,
+        "cache_write": 8,
+        "input": 6.4,
+        "output": 24
+      },
+      "input": 3.2,
+      "output": 16,
+      "tiers": [
+        {
+          "cache_read": 0.32,
+          "cache_write": 8,
+          "input": 6.4,
+          "output": 24,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_creation_input_token_cost": 4e-06,
+    "cache_read_input_token_cost": 1.6e-07,
+    "input_cost_per_token": 3.2000000000000003e-06,
+    "litellm_provider": "kunavo",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "max_tokens": 1050000,
+    "output_cost_per_token": 1.6e-05
   },
   "kunavo/gpt-6-astra": {
     "_price_provenance": {
@@ -257206,18 +257340,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.083335,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.16667,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 8.333500000000001e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 1.6667000000000002e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "llmgateway-providers",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "llmgateway-providers/google-ai-studio/gemini-3.8-flash": {
     "_price_provenance": {
@@ -257228,18 +257362,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.083335,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.16667,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 8.333500000000001e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 1.6667000000000002e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "llmgateway-providers",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "llmgateway-providers/google-ai-studio/gemini-4-carbon": {
     "_price_provenance": {
@@ -257502,18 +257636,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.083335,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.16667,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 8.333500000000001e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 1.6667000000000002e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "llmgateway-providers",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "llmgateway-providers/google-vertex/gemini-3.8-flash": {
     "_price_provenance": {
@@ -257524,18 +257658,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.083335,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.16667,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 8.333500000000001e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 1.6667000000000002e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "llmgateway-providers",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "llmgateway-providers/google-vertex/gemini-4-argon": {
     "_price_provenance": {
@@ -257640,80 +257774,6 @@
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
     "output_cost_per_token": 7.5e-06
-  },
-  "llmgateway-providers/greenference/glm-5.3-flash": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "greenference/glm-5.3-flash",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.014,
-      "input": 0.07,
-      "output": 0.245
-    },
-    "cache_read_input_token_cost": 1.4e-08,
-    "input_cost_per_token": 7e-08,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 131072,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 2.45e-07
-  },
-  "llmgateway-providers/greenference/qwen3-14b": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "greenference/qwen3-14b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.0608,
-      "output": 0.1824
-    },
-    "input_cost_per_token": 6.08e-08,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 8192,
-    "max_tokens": 16384,
-    "output_cost_per_token": 1.8240000000000002e-07
-  },
-  "llmgateway-providers/greenference/qwen3-30b-a3b": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "greenference/qwen3-30b-a3b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.076,
-      "output": 0.228
-    },
-    "input_cost_per_token": 7.599999999999999e-08,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 4096,
-    "max_tokens": 8192,
-    "output_cost_per_token": 2.28e-07
-  },
-  "llmgateway-providers/greenference/qwen3.6-27b": {
-    "_price_provenance": {
-      "provider_id": "llmgateway-providers",
-      "source": "models.dev",
-      "source_key": "greenference/qwen3.6-27b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.12,
-      "output": 1.08
-    },
-    "input_cost_per_token": 1.2e-07,
-    "litellm_provider": "llmgateway-providers",
-    "max_output_tokens": 8192,
-    "max_tokens": 16384,
-    "output_cost_per_token": 1.08e-06
   },
   "llmgateway-providers/groq/gpt-oss-120b": {
     "_price_provenance": {
@@ -264909,18 +264969,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.083335,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.16667,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 8.333500000000001e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 1.6667000000000002e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "llmgateway",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "llmgateway/gemini-3.7-flash": {
     "_price_provenance": {
@@ -264931,18 +264991,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.083335,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.16667,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 8.333500000000001e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 1.6667000000000002e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "llmgateway",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "llmgateway/gemini-3.8-flash": {
     "_price_provenance": {
@@ -264953,18 +265013,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.083335,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.16667,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 8.333500000000001e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 1.6667000000000002e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "llmgateway",
     "max_output_tokens": 1048576,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "llmgateway/gemini-4-argon": {
     "_price_provenance": {
@@ -268124,42 +268184,6 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 1.2e-06
   },
-  "llmgateway/qwen3-14b": {
-    "_price_provenance": {
-      "provider_id": "llmgateway",
-      "source": "models.dev",
-      "source_key": "qwen3-14b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.0608,
-      "output": 0.1824
-    },
-    "input_cost_per_token": 6.08e-08,
-    "litellm_provider": "llmgateway",
-    "max_output_tokens": 16384,
-    "max_tokens": 16384,
-    "output_cost_per_token": 1.8240000000000002e-07
-  },
-  "llmgateway/qwen3-30b-a3b": {
-    "_price_provenance": {
-      "provider_id": "llmgateway",
-      "source": "models.dev",
-      "source_key": "qwen3-30b-a3b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "input": 0.076,
-      "output": 0.228
-    },
-    "input_cost_per_token": 7.599999999999999e-08,
-    "litellm_provider": "llmgateway",
-    "max_output_tokens": 8192,
-    "max_tokens": 8192,
-    "output_cost_per_token": 2.28e-07
-  },
   "llmgateway/qwen3-32b": {
     "_price_provenance": {
       "provider_id": "llmgateway",
@@ -268347,14 +268371,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.12,
-      "output": 1.08
+      "input": 0.6,
+      "output": 3.6
     },
-    "input_cost_per_token": 1.2e-07,
+    "input_cost_per_token": 6e-07,
     "litellm_provider": "llmgateway",
     "max_output_tokens": 16384,
     "max_tokens": 229376,
-    "output_cost_per_token": 1.08e-06
+    "output_cost_per_token": 3.6000000000000003e-06
   },
   "llmgateway/qwen3.6-35b-a3b": {
     "_price_provenance": {
@@ -286949,9 +286973,9 @@
     "cache_read_input_token_cost": 3e-08,
     "input_cost_per_token": 1e-06,
     "litellm_provider": "nano-gpt",
-    "max_input_tokens": 1000000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 131072,
-    "max_tokens": 1000000,
+    "max_tokens": 1048576,
     "output_cost_per_token": 3e-06
   },
   "nano-gpt/amazon/nova-2-lite-v1": {
@@ -288284,6 +288308,25 @@
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
     "output_cost_per_token": 5.939999999999999e-07
+  },
+  "nano-gpt/daily-co/phonellm-mini-alpha-2": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "daily-co/phonellm-mini-alpha-2",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0.060005,
+      "output": 0.24
+    },
+    "input_cost_per_token": 6.0005e-08,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 262140,
+    "max_output_tokens": 262140,
+    "max_tokens": 262140,
+    "output_cost_per_token": 2.4e-07
   },
   "nano-gpt/dealignai/deepseek-v4.1-flash-1214-uncensored": {
     "_price_provenance": {
@@ -289973,19 +290016,19 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.041667,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.083333,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "nano-gpt/google/gemini-3.7-flash": {
     "_price_provenance": {
@@ -289996,19 +290039,19 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.041667,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.083333,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "nano-gpt/google/gemini-3.8-flash": {
     "_price_provenance": {
@@ -290019,19 +290062,19 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.041667,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.083333,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "nano-gpt/google/gemini-4-argon": {
     "_price_provenance": {
@@ -290283,17 +290326,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.025,
-      "input": 0.049,
-      "output": 0.177
+      "cache_read": 0.028125,
+      "input": 0.05625,
+      "output": 0.16875
     },
-    "cache_read_input_token_cost": 2.5000000000000002e-08,
-    "input_cost_per_token": 4.9e-08,
+    "cache_read_input_token_cost": 2.8125000000000002e-08,
+    "input_cost_per_token": 5.6250000000000004e-08,
     "litellm_provider": "nano-gpt",
     "max_input_tokens": 262144,
     "max_output_tokens": 131072,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.7699999999999998e-07
+    "output_cost_per_token": 1.6875e-07
   },
   "nano-gpt/google/gemma-4-31b-it": {
     "_price_provenance": {
@@ -290668,6 +290711,25 @@
     "max_output_tokens": 32000,
     "max_tokens": 128000,
     "output_cost_per_token": 1e-05
+  },
+  "nano-gpt/ibm-granite/granite-4.0-h-micro": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "ibm-granite/granite-4.0-h-micro",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0.017,
+      "output": 0.112
+    },
+    "input_cost_per_token": 1.7e-08,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 131000,
+    "max_output_tokens": 131000,
+    "max_tokens": 131000,
+    "output_cost_per_token": 1.12e-07
   },
   "nano-gpt/ibm-granite/granite-4.2-8b": {
     "_price_provenance": {
@@ -291086,27 +291148,6 @@
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
     "output_cost_per_token": 3.33e-06
-  },
-  "nano-gpt/lyber/hy4.1-flash-abliterated": {
-    "_price_provenance": {
-      "provider_id": "nano-gpt",
-      "source": "models.dev",
-      "source_key": "lyber/hy4.1-flash-abliterated",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.002,
-      "input": 0.05,
-      "output": 0.2
-    },
-    "cache_read_input_token_cost": 2e-09,
-    "input_cost_per_token": 5.0000000000000004e-08,
-    "litellm_provider": "nano-gpt",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 262144,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 2.0000000000000002e-07
   },
   "nano-gpt/lyber/kimi-k3.1-pro-abliterated": {
     "_price_provenance": {
@@ -292303,27 +292344,6 @@
     "max_tokens": 262144,
     "output_cost_per_token": 3e-06
   },
-  "nano-gpt/moonshotai/kimi-k2.7-code-highspeed": {
-    "_price_provenance": {
-      "provider_id": "nano-gpt",
-      "source": "models.dev",
-      "source_key": "moonshotai/kimi-k2.7-code-highspeed",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.38,
-      "input": 1.9,
-      "output": 8
-    },
-    "cache_read_input_token_cost": 3.8e-07,
-    "input_cost_per_token": 1.8999999999999998e-06,
-    "litellm_provider": "nano-gpt",
-    "max_input_tokens": 262144,
-    "max_output_tokens": 65536,
-    "max_tokens": 262144,
-    "output_cost_per_token": 8e-06
-  },
   "nano-gpt/moonshotai/kimi-k3": {
     "_price_provenance": {
       "provider_id": "nano-gpt",
@@ -292684,27 +292704,6 @@
     "max_output_tokens": 8192,
     "max_tokens": 16384,
     "output_cost_per_token": 4.0799999999999995e-07
-  },
-  "nano-gpt/nvidia/nemotron-3-nano-30b-a3b": {
-    "_price_provenance": {
-      "provider_id": "nano-gpt",
-      "source": "models.dev",
-      "source_key": "nvidia/nemotron-3-nano-30b-a3b",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.012,
-      "input": 0.06,
-      "output": 0.24
-    },
-    "cache_read_input_token_cost": 1.2e-08,
-    "input_cost_per_token": 6e-08,
-    "litellm_provider": "nano-gpt",
-    "max_input_tokens": 262144,
-    "max_output_tokens": 235929,
-    "max_tokens": 262144,
-    "output_cost_per_token": 2.4e-07
   },
   "nano-gpt/nvidia/nemotron-3-super-120b-a12b": {
     "_price_provenance": {
@@ -293941,17 +293940,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.09,
-      "input": 0.17,
-      "output": 0.36
+      "cache_read": 0.07,
+      "input": 0.07,
+      "output": 0.2
     },
-    "cache_read_input_token_cost": 9e-08,
-    "input_cost_per_token": 1.7000000000000001e-07,
+    "cache_read_input_token_cost": 7e-08,
+    "input_cost_per_token": 7e-08,
     "litellm_provider": "nano-gpt",
-    "max_input_tokens": 131072,
-    "max_output_tokens": 65536,
-    "max_tokens": 131072,
-    "output_cost_per_token": 3.6e-07
+    "max_input_tokens": 128000,
+    "max_output_tokens": 16384,
+    "max_tokens": 128000,
+    "output_cost_per_token": 2.0000000000000002e-07
   },
   "nano-gpt/openai/gpt-sol-latest": {
     "_price_provenance": {
@@ -294141,27 +294140,6 @@
     "max_output_tokens": 131072,
     "max_tokens": 262144,
     "output_cost_per_token": 3.6000000000000003e-06
-  },
-  "nano-gpt/openuncensored/kimi-k3.1-pro-uncensored": {
-    "_price_provenance": {
-      "provider_id": "nano-gpt",
-      "source": "models.dev",
-      "source_key": "openuncensored/kimi-k3.1-pro-uncensored",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.3375,
-      "input": 3.375,
-      "output": 6.75
-    },
-    "cache_read_input_token_cost": 3.375e-07,
-    "input_cost_per_token": 3.375e-06,
-    "litellm_provider": "nano-gpt",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 131072,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 6.75e-06
   },
   "nano-gpt/openuncensored/muse-glimmer-1.5-30b-uncensored": {
     "_price_provenance": {
@@ -296446,6 +296424,27 @@
     "max_tokens": 256000,
     "output_cost_per_token": 3e-06
   },
+  "nano-gpt/river/river-1-base": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "river/river-1-base",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1,
+      "input": 1,
+      "output": 5
+    },
+    "cache_read_input_token_cost": 1.0000000000000001e-07,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 5e-06
+  },
   "nano-gpt/routerhub/gemma-4-26b-uncensored": {
     "_price_provenance": {
       "provider_id": "nano-gpt",
@@ -296716,6 +296715,25 @@
     "max_output_tokens": 30000,
     "max_tokens": 30000,
     "output_cost_per_token": 2.0000000000000002e-07
+  },
+  "nano-gpt/synth-2.6-flash-r": {
+    "_price_provenance": {
+      "provider_id": "nano-gpt",
+      "source": "models.dev",
+      "source_key": "synth-2.6-flash-r",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 0.03,
+      "output": 0.1
+    },
+    "input_cost_per_token": 3e-08,
+    "litellm_provider": "nano-gpt",
+    "max_input_tokens": 128000,
+    "max_output_tokens": 128000,
+    "max_tokens": 128000,
+    "output_cost_per_token": 1.0000000000000001e-07
   },
   "nano-gpt/tencent/hy4": {
     "_price_provenance": {
@@ -298920,16 +298938,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "nearai",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "nearai/google/gemini-4-carbon": {
     "_price_provenance": {
@@ -310256,16 +310274,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0975,
-      "input": 0.975,
-      "output": 4.875
+      "cache_read": 0.195,
+      "input": 1.95,
+      "output": 9.75
     },
-    "cache_read_input_token_cost": 9.75e-08,
-    "input_cost_per_token": 9.75e-07,
+    "cache_read_input_token_cost": 1.95e-07,
+    "input_cost_per_token": 1.95e-06,
     "litellm_provider": "obscurify",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 4.875e-06
+    "output_cost_per_token": 9.75e-06
   },
   "obscurify/meta-llama/llama-3.3-70b-instruct": {
     "_price_provenance": {
@@ -310294,16 +310312,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.012675,
-      "input": 0.12675,
-      "output": 0.585
+      "cache_read": 0.0195,
+      "input": 0.195,
+      "output": 0.78
     },
-    "cache_read_input_token_cost": 1.2675000000000001e-08,
-    "input_cost_per_token": 1.2675e-07,
+    "cache_read_input_token_cost": 1.95e-08,
+    "input_cost_per_token": 1.95e-07,
     "litellm_provider": "obscurify",
     "max_output_tokens": 524288,
     "max_tokens": 1000000,
-    "output_cost_per_token": 5.85e-07
+    "output_cost_per_token": 7.8e-07
   },
   "obscurify/moonshotai/kimi-k2-0905": {
     "_price_provenance": {
@@ -310394,16 +310412,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0546,
-      "input": 0.182,
-      "output": 1.612
+      "cache_read": 0.0585,
+      "input": 0.195,
+      "output": 1.755
     },
-    "cache_read_input_token_cost": 5.4600000000000006e-08,
-    "input_cost_per_token": 1.82e-07,
+    "cache_read_input_token_cost": 5.85e-08,
+    "input_cost_per_token": 1.95e-07,
     "litellm_provider": "obscurify",
     "max_output_tokens": 131072,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.6120000000000002e-06
+    "output_cost_per_token": 1.755e-06
   },
   "obscurify/x-ai/grok-4.7": {
     "_price_provenance": {
@@ -310454,14 +310472,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.0962,
-      "output": 0.312
+      "input": 0.0754,
+      "output": 0.26
     },
-    "input_cost_per_token": 9.619999999999999e-08,
+    "input_cost_per_token": 7.54e-08,
     "litellm_provider": "obscurify",
     "max_output_tokens": 131072,
     "max_tokens": 1000000,
-    "output_cost_per_token": 3.12e-07
+    "output_cost_per_token": 2.6e-07
   },
   "oci/cohere.command-a-03-2025": {
     "_price_provenance": {
@@ -320414,32 +320432,23 @@
       "source_key": "opencode/gemini-3.6-flash"
     },
     "_price_status": "computable",
-    "cache_read_input_token_cost": 7.5e-08,
+    "cache_read_input_token_cost": 1.5e-07,
     "cache_read_input_token_cost_batches": 3.75e-08,
-    "input_cost_per_audio_token": 7.5e-07,
+    "input_cost_per_audio_token": 1.5e-06,
     "input_cost_per_audio_token_batches": 3.75e-07,
-    "input_cost_per_token": 7.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "input_cost_per_token_batches": 3.75e-07,
     "litellm_provider": "opencode",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 3.75e-06,
+    "output_cost_per_token": 7.5e-06,
     "output_cost_per_token_batches": 1.875e-06,
     "reasoning_effort_levels": [
       "minimal",
       "low",
       "medium",
       "high"
-    ],
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 1.5e-07,
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_audio_token": 1.5e-06,
-        "input_cost_per_token": 1.5e-06,
-        "output_cost_per_token": 7.5e-06
-      }
     ],
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
@@ -320465,27 +320474,18 @@
       "source_key": "opencode/gemini-3.7-flash"
     },
     "_price_status": "computable",
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_audio_token": 7.5e-07,
-    "input_cost_per_token": 7.5e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_audio_token": 1.5e-06,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "opencode",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 3.75e-06,
+    "output_cost_per_token": 7.5e-06,
     "reasoning_effort_levels": [
       "low",
       "medium",
       "high"
-    ],
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 1.5e-07,
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_audio_token": 1.5e-06,
-        "input_cost_per_token": 1.5e-06,
-        "output_cost_per_token": 7.5e-06
-      }
     ],
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
@@ -320511,31 +320511,22 @@
       "source_key": "opencode/gemini-3.8-flash"
     },
     "_price_status": "computable",
-    "cache_read_input_token_cost": 7.5e-08,
+    "cache_read_input_token_cost": 1.5e-07,
     "cache_read_input_token_cost_batches": 3.75e-08,
-    "input_cost_per_audio_token": 7.5e-07,
+    "input_cost_per_audio_token": 1.5e-06,
     "input_cost_per_audio_token_batches": 3.75e-07,
-    "input_cost_per_token": 7.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "input_cost_per_token_batches": 3.75e-07,
     "litellm_provider": "opencode",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 3.75e-06,
+    "output_cost_per_token": 7.5e-06,
     "output_cost_per_token_batches": 1.875e-06,
     "reasoning_effort_levels": [
       "low",
       "medium",
       "high"
-    ],
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 1.5e-07,
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_audio_token": 1.5e-06,
-        "input_cost_per_token": 1.5e-06,
-        "output_cost_per_token": 7.5e-06
-      }
     ],
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
@@ -320561,21 +320552,13 @@
       "source_key": "opencode/gemini-3.8-flash-lite-tts"
     },
     "_price_status": "computable",
-    "input_cost_per_token": 5e-07,
+    "input_cost_per_token": 1e-06,
     "litellm_provider": "opencode",
     "max_input_tokens": 8192,
     "max_output_tokens": 16384,
     "mode": "audio_speech",
-    "output_cost_per_audio_token": 6e-06,
-    "output_cost_per_token": 6e-06,
-    "scheduled_pricing": [
-      {
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_token": 1e-06,
-        "output_cost_per_audio_token": 1.2e-05,
-        "output_cost_per_token": 1.2e-05
-      }
-    ],
+    "output_cost_per_audio_token": 1.2e-05,
+    "output_cost_per_token": 1.2e-05,
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
       "/v1/audio/speech"
@@ -320596,21 +320579,13 @@
       "source_key": "opencode/gemini-3.8-flash-tts"
     },
     "_price_status": "computable",
-    "input_cost_per_token": 5e-07,
+    "input_cost_per_token": 1e-06,
     "litellm_provider": "opencode",
     "max_input_tokens": 8192,
     "max_output_tokens": 16384,
     "mode": "audio_speech",
-    "output_cost_per_audio_token": 9e-06,
-    "output_cost_per_token": 9e-06,
-    "scheduled_pricing": [
-      {
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_token": 1e-06,
-        "output_cost_per_audio_token": 1.8e-05,
-        "output_cost_per_token": 1.8e-05
-      }
-    ],
+    "output_cost_per_audio_token": 1.8e-05,
+    "output_cost_per_token": 1.8e-05,
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
       "/v1/audio/speech"
@@ -328389,22 +328364,22 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.041667,
-      "input": 0.75,
-      "input_audio": 0.75,
-      "output": 3.75,
-      "reasoning": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.083333,
+      "input": 1.5,
+      "input_audio": 1.5,
+      "output": 7.5,
+      "reasoning": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_audio_token": 7.5e-07,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_audio_token": 1.5e-06,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "openrouter",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_reasoning_token": 3.75e-06,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_reasoning_token": 7.5e-06,
+    "output_cost_per_token": 7.5e-06
   },
   "openrouter/google/gemini-3.7-flash": {
     "_price_provenance": {
@@ -328415,22 +328390,22 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.041667,
-      "input": 0.75,
-      "input_audio": 0.75,
-      "output": 3.75,
-      "reasoning": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.083333,
+      "input": 1.5,
+      "input_audio": 1.5,
+      "output": 7.5,
+      "reasoning": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_audio_token": 7.5e-07,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_audio_token": 1.5e-06,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "openrouter",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_reasoning_token": 3.75e-06,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_reasoning_token": 7.5e-06,
+    "output_cost_per_token": 7.5e-06
   },
   "openrouter/google/gemini-3.8-flash": {
     "_price_provenance": {
@@ -328441,22 +328416,22 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "cache_write": 0.041667,
-      "input": 0.75,
-      "input_audio": 0.75,
-      "output": 3.75,
-      "reasoning": 3.75
+      "cache_read": 0.15,
+      "cache_write": 0.083333,
+      "input": 1.5,
+      "input_audio": 1.5,
+      "output": 7.5,
+      "reasoning": 7.5
     },
-    "cache_creation_input_token_cost": 4.1667000000000005e-08,
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_audio_token": 7.5e-07,
-    "input_cost_per_token": 7.5e-07,
+    "cache_creation_input_token_cost": 8.333300000000001e-08,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_audio_token": 1.5e-06,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "openrouter",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_reasoning_token": 3.75e-06,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_reasoning_token": 7.5e-06,
+    "output_cost_per_token": 7.5e-06
   },
   "openrouter/google/gemini-4-argon": {
     "_price_provenance": {
@@ -328794,16 +328769,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.039,
-      "input": 0.079,
-      "output": 0.132
+      "cache_read": 0.029,
+      "input": 0.059,
+      "output": 0.098
     },
-    "cache_read_input_token_cost": 3.9e-08,
-    "input_cost_per_token": 7.9e-08,
+    "cache_read_input_token_cost": 2.9e-08,
+    "input_cost_per_token": 5.9e-08,
     "litellm_provider": "openrouter",
     "max_output_tokens": 16384,
     "max_tokens": 262144,
-    "output_cost_per_token": 1.3200000000000002e-07
+    "output_cost_per_token": 9.8e-08
   },
   "openrouter/google/gemma-4-31b-it:free": {
     "_price_provenance": {
@@ -329702,6 +329677,26 @@
     },
     "_price_status": "computable",
     "_source_cost": {
+      "cache_read": 0.02,
+      "input": 0.168,
+      "output": 0.48
+    },
+    "cache_read_input_token_cost": 2e-08,
+    "input_cost_per_token": 1.6800000000000002e-07,
+    "litellm_provider": "openrouter",
+    "max_output_tokens": 262144,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 4.8e-07
+  },
+  "openrouter/mistralai/mistral-5-nano": {
+    "_price_provenance": {
+      "provider_id": "openrouter",
+      "source": "models.dev",
+      "source_key": "mistralai/mistral-5-nano",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
       "cache_read": 0.01,
       "input": 0.084,
       "output": 0.24
@@ -329713,26 +329708,6 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 2.4e-07
   },
-  "openrouter/mistralai/mistral-5-nano": {
-    "_price_provenance": {
-      "provider_id": "openrouter",
-      "source": "models.dev",
-      "source_key": "mistralai/mistral-5-nano",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.005,
-      "input": 0.042,
-      "output": 0.12
-    },
-    "cache_read_input_token_cost": 5e-09,
-    "input_cost_per_token": 4.2000000000000006e-08,
-    "litellm_provider": "openrouter",
-    "max_output_tokens": 262144,
-    "max_tokens": 1048576,
-    "output_cost_per_token": 1.2e-07
-  },
   "openrouter/mistralai/mistral-large-2512": {
     "_price_provenance": {
       "provider_id": "openrouter",
@@ -329742,9 +329717,11 @@
     },
     "_price_status": "computable",
     "_source_cost": {
+      "cache_read": 0.05,
       "input": 0.5,
       "output": 1.5
     },
+    "cache_read_input_token_cost": 5.0000000000000004e-08,
     "input_cost_per_token": 5e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 209715,
@@ -329780,9 +329757,11 @@
     },
     "_price_status": "computable",
     "_source_cost": {
+      "cache_read": 0.15,
       "input": 1.5,
       "output": 7.5
     },
+    "cache_read_input_token_cost": 1.5e-07,
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "openrouter",
     "max_output_tokens": 209715,
@@ -332450,14 +332429,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.07,
-      "output": 0.28
+      "input": 0.15,
+      "output": 0.6
     },
-    "input_cost_per_token": 7e-08,
+    "input_cost_per_token": 1.5e-07,
     "litellm_provider": "openrouter",
     "max_output_tokens": 65536,
     "max_tokens": 262144,
-    "output_cost_per_token": 2.8e-07
+    "output_cost_per_token": 6e-07
   },
   "openrouter/qwen/qwen3-coder-flash": {
     "_price_provenance": {
@@ -333480,6 +333459,26 @@
     "max_tokens": 131072,
     "output_cost_per_token": 6e-07
   },
+  "openrouter/river/river-1-base": {
+    "_price_provenance": {
+      "provider_id": "openrouter",
+      "source": "models.dev",
+      "source_key": "river/river-1-base",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.05,
+      "input": 0.5,
+      "output": 2.5
+    },
+    "cache_read_input_token_cost": 5.0000000000000004e-08,
+    "input_cost_per_token": 5e-07,
+    "litellm_provider": "openrouter",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.5e-06
+  },
   "openrouter/sakana/fugu-max": {
     "_price_provenance": {
       "provider_id": "openrouter",
@@ -334119,6 +334118,26 @@
     "max_tokens": 524288,
     "output_cost_per_token": 1.2e-07
   },
+  "openrouter/upstage/solar-mini4": {
+    "_price_provenance": {
+      "provider_id": "openrouter",
+      "source": "models.dev",
+      "source_key": "upstage/solar-mini4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.005,
+      "input": 0.05,
+      "output": 0.2
+    },
+    "cache_read_input_token_cost": 5e-09,
+    "input_cost_per_token": 5.0000000000000004e-08,
+    "litellm_provider": "openrouter",
+    "max_output_tokens": 131072,
+    "max_tokens": 524288,
+    "output_cost_per_token": 2.0000000000000002e-07
+  },
   "openrouter/upstage/solar-pro-4-contributor": {
     "_price_provenance": {
       "provider_id": "openrouter",
@@ -334600,16 +334619,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.312,
-      "input": 1.95,
-      "output": 6.2
+      "cache_read": 0.6,
+      "input": 1.19,
+      "output": 3.74
     },
-    "cache_read_input_token_cost": 3.12e-07,
-    "input_cost_per_token": 1.95e-06,
+    "cache_read_input_token_cost": 6e-07,
+    "input_cost_per_token": 1.19e-06,
     "litellm_provider": "openrouter",
-    "max_output_tokens": 65535,
+    "max_output_tokens": 131072,
     "max_tokens": 204800,
-    "output_cost_per_token": 6.2e-06
+    "output_cost_per_token": 3.74e-06
   },
   "openrouter/z-ai/glm-5.1:tee": {
     "_price_provenance": {
@@ -365560,14 +365579,14 @@
     "_source_cost": {
       "cache_read": 0.15,
       "input": 1.5,
-      "output": 7
+      "output": 7.5
     },
     "cache_read_input_token_cost": 1.5e-07,
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "requesty",
     "max_output_tokens": 65535,
     "max_tokens": 1048576,
-    "output_cost_per_token": 7e-06
+    "output_cost_per_token": 7.5e-06
   },
   "requesty/gemini-3.7-flash": {
     "_price_provenance": {
@@ -365578,16 +365597,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "requesty",
     "max_output_tokens": 65535,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "requesty/gemini-3.7-flash@eu": {
     "_price_provenance": {
@@ -365598,16 +365617,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0825,
-      "input": 0.825,
-      "output": 4.125
+      "cache_read": 0.165,
+      "input": 1.65,
+      "output": 8.25
     },
-    "cache_read_input_token_cost": 8.25e-08,
-    "input_cost_per_token": 8.249999999999999e-07,
+    "cache_read_input_token_cost": 1.65e-07,
+    "input_cost_per_token": 1.6499999999999999e-06,
     "litellm_provider": "requesty",
     "max_output_tokens": 65535,
     "max_tokens": 1048576,
-    "output_cost_per_token": 4.125e-06
+    "output_cost_per_token": 8.25e-06
   },
   "requesty/gemini-3.8-flash": {
     "_price_provenance": {
@@ -365618,16 +365637,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "requesty",
     "max_output_tokens": 65535,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "requesty/gemini-3.8-flash@eu": {
     "_price_provenance": {
@@ -365638,16 +365657,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0825,
-      "input": 0.825,
-      "output": 4.125
+      "cache_read": 0.165,
+      "input": 1.65,
+      "output": 8.25
     },
-    "cache_read_input_token_cost": 8.25e-08,
-    "input_cost_per_token": 8.249999999999999e-07,
+    "cache_read_input_token_cost": 1.65e-07,
+    "input_cost_per_token": 1.6499999999999999e-06,
     "litellm_provider": "requesty",
     "max_output_tokens": 65535,
     "max_tokens": 1048576,
-    "output_cost_per_token": 4.125e-06
+    "output_cost_per_token": 8.25e-06
   },
   "requesty/gemini-4-argon": {
     "_price_provenance": {
@@ -366760,22 +366779,22 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.44,
-      "cache_write": 5.5,
+      "cache_read": 0.6,
+      "cache_write": 7.5,
       "context_over_200k": {
-        "cache_read": 0.88,
-        "cache_write": 11,
-        "input": 8.8,
-        "output": 33
+        "cache_read": 1.2,
+        "cache_write": 15,
+        "input": 12,
+        "output": 54
       },
-      "input": 4.4,
-      "output": 22,
+      "input": 6,
+      "output": 36,
       "tiers": [
         {
-          "cache_read": 0.88,
-          "cache_write": 11,
-          "input": 8.8,
-          "output": 33,
+          "cache_read": 1.2,
+          "cache_write": 15,
+          "input": 12,
+          "output": 54,
           "tier": {
             "size": 272000,
             "type": "context"
@@ -366783,14 +366802,14 @@
         }
       ]
     },
-    "cache_creation_input_token_cost": 5.5e-06,
-    "cache_read_input_token_cost": 4.4e-07,
-    "input_cost_per_token": 4.4e-06,
+    "cache_creation_input_token_cost": 7.5e-06,
+    "cache_read_input_token_cost": 6e-07,
+    "input_cost_per_token": 6e-06,
     "litellm_provider": "requesty",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "max_tokens": 1050000,
-    "output_cost_per_token": 2.2e-05
+    "output_cost_per_token": 3.6e-05
   },
   "requesty/gpt-5.6-sol@eu": {
     "_price_provenance": {
@@ -366801,22 +366820,22 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.44,
-      "cache_write": 5.5,
+      "cache_read": 0.55,
+      "cache_write": 6.875,
       "context_over_200k": {
-        "cache_read": 0.88,
-        "cache_write": 11,
-        "input": 8.8,
-        "output": 33
+        "cache_read": 1.1,
+        "cache_write": 13.75,
+        "input": 11,
+        "output": 49.5
       },
-      "input": 4.4,
-      "output": 22,
+      "input": 5.5,
+      "output": 33,
       "tiers": [
         {
-          "cache_read": 0.88,
-          "cache_write": 11,
-          "input": 8.8,
-          "output": 33,
+          "cache_read": 1.1,
+          "cache_write": 13.75,
+          "input": 11,
+          "output": 49.5,
           "tier": {
             "size": 272000,
             "type": "context"
@@ -366824,14 +366843,14 @@
         }
       ]
     },
-    "cache_creation_input_token_cost": 5.5e-06,
-    "cache_read_input_token_cost": 4.4e-07,
-    "input_cost_per_token": 4.4e-06,
+    "cache_creation_input_token_cost": 6.875e-06,
+    "cache_read_input_token_cost": 5.5e-07,
+    "input_cost_per_token": 5.5e-06,
     "litellm_provider": "requesty",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "max_tokens": 1050000,
-    "output_cost_per_token": 2.2e-05
+    "output_cost_per_token": 3.3e-05
   },
   "requesty/gpt-5.6-sol@us": {
     "_price_provenance": {
@@ -366842,22 +366861,22 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.4,
-      "cache_write": 5,
+      "cache_read": 0.5,
+      "cache_write": 6.25,
       "context_over_200k": {
-        "cache_read": 0.8,
-        "cache_write": 10,
-        "input": 8,
-        "output": 30
+        "cache_read": 1,
+        "cache_write": 12.5,
+        "input": 10,
+        "output": 45
       },
-      "input": 4,
-      "output": 20,
+      "input": 5,
+      "output": 30,
       "tiers": [
         {
-          "cache_read": 0.8,
-          "cache_write": 10,
-          "input": 8,
-          "output": 30,
+          "cache_read": 1,
+          "cache_write": 12.5,
+          "input": 10,
+          "output": 45,
           "tier": {
             "size": 272000,
             "type": "context"
@@ -366865,14 +366884,14 @@
         }
       ]
     },
-    "cache_creation_input_token_cost": 5e-06,
-    "cache_read_input_token_cost": 4.0000000000000003e-07,
-    "input_cost_per_token": 4e-06,
+    "cache_creation_input_token_cost": 6.25e-06,
+    "cache_read_input_token_cost": 5e-07,
+    "input_cost_per_token": 5e-06,
     "litellm_provider": "requesty",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "max_tokens": 1050000,
-    "output_cost_per_token": 2e-05
+    "output_cost_per_token": 3e-05
   },
   "requesty/gpt-5.6-terra": {
     "_price_provenance": {
@@ -369184,634 +369203,6 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 2.7e-06
   },
-  "requesty/vertex/claude-haiku-4-5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-haiku-4-5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.1,
-      "cache_write": 1.25,
-      "input": 1,
-      "output": 5
-    },
-    "cache_creation_input_token_cost": 1.25e-06,
-    "cache_read_input_token_cost": 1.0000000000000001e-07,
-    "input_cost_per_token": 1e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 5e-06
-  },
-  "requesty/vertex/claude-haiku-4-5@europe-west1": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-haiku-4-5@europe-west1",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.11,
-      "cache_write": 1.375,
-      "input": 1.1,
-      "output": 5.5
-    },
-    "cache_creation_input_token_cost": 1.375e-06,
-    "cache_read_input_token_cost": 1.1e-07,
-    "input_cost_per_token": 1.1e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 5.5e-06
-  },
-  "requesty/vertex/claude-haiku-4-5@us-east5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-haiku-4-5@us-east5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.11,
-      "cache_write": 1.375,
-      "input": 1.1,
-      "output": 5.5
-    },
-    "cache_creation_input_token_cost": 1.375e-06,
-    "cache_read_input_token_cost": 1.1e-07,
-    "input_cost_per_token": 1.1e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 5.5e-06
-  },
-  "requesty/vertex/claude-haiku-5-5@eu": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-haiku-5-5@eu",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.02,
-      "cache_write": 0.14,
-      "input": 0.11,
-      "output": 0.55,
-      "tiers": [
-        {
-          "cache_read": 0.06,
-          "cache_write": 0.69,
-          "input": 0.55,
-          "output": 2.75,
-          "tier": {
-            "size": 100000,
-            "type": "context"
-          }
-        }
-      ]
-    },
-    "cache_creation_input_token_cost": 1.4e-07,
-    "cache_read_input_token_cost": 2e-08,
-    "input_cost_per_token": 1.1e-07,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 5.5e-07
-  },
-  "requesty/vertex/claude-opus-4-5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-4-5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.5,
-      "cache_write": 6.25,
-      "input": 5,
-      "output": 25
-    },
-    "cache_creation_input_token_cost": 6.25e-06,
-    "cache_read_input_token_cost": 5e-07,
-    "input_cost_per_token": 5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 2.5e-05
-  },
-  "requesty/vertex/claude-opus-4-5@europe-west1": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-4-5@europe-west1",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.55,
-      "cache_write": 6.875,
-      "input": 5.5,
-      "output": 27.5
-    },
-    "cache_creation_input_token_cost": 6.875e-06,
-    "cache_read_input_token_cost": 5.5e-07,
-    "input_cost_per_token": 5.5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 2.75e-05
-  },
-  "requesty/vertex/claude-opus-4-5@us-east5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-4-5@us-east5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.55,
-      "cache_write": 6.875,
-      "input": 5.5,
-      "output": 27.5
-    },
-    "cache_creation_input_token_cost": 6.875e-06,
-    "cache_read_input_token_cost": 5.5e-07,
-    "input_cost_per_token": 5.5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 200000,
-    "output_cost_per_token": 2.75e-05
-  },
-  "requesty/vertex/claude-opus-4-6": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-4-6",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.5,
-      "cache_write": 6.25,
-      "input": 5,
-      "output": 25
-    },
-    "cache_creation_input_token_cost": 6.25e-06,
-    "cache_read_input_token_cost": 5e-07,
-    "input_cost_per_token": 5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.5e-05
-  },
-  "requesty/vertex/claude-opus-4-7": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-4-7",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.5,
-      "cache_write": 6.25,
-      "input": 5,
-      "output": 25
-    },
-    "cache_creation_input_token_cost": 6.25e-06,
-    "cache_read_input_token_cost": 5e-07,
-    "input_cost_per_token": 5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.5e-05
-  },
-  "requesty/vertex/claude-opus-4-7@eu": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-4-7@eu",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.55,
-      "cache_write": 6.875,
-      "input": 5.5,
-      "output": 27.5
-    },
-    "cache_creation_input_token_cost": 6.875e-06,
-    "cache_read_input_token_cost": 5.5e-07,
-    "input_cost_per_token": 5.5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.75e-05
-  },
-  "requesty/vertex/claude-opus-4-8": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-4-8",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.5,
-      "cache_write": 6.25,
-      "input": 5,
-      "output": 25
-    },
-    "cache_creation_input_token_cost": 6.25e-06,
-    "cache_read_input_token_cost": 5e-07,
-    "input_cost_per_token": 5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.5e-05
-  },
-  "requesty/vertex/claude-opus-4-8@eu": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-4-8@eu",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.55,
-      "cache_write": 6.875,
-      "input": 5.5,
-      "output": 27.5
-    },
-    "cache_creation_input_token_cost": 6.875e-06,
-    "cache_read_input_token_cost": 5.5e-07,
-    "input_cost_per_token": 5.5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.75e-05
-  },
-  "requesty/vertex/claude-opus-5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.5,
-      "cache_write": 6.25,
-      "input": 5,
-      "output": 25
-    },
-    "cache_creation_input_token_cost": 6.25e-06,
-    "cache_read_input_token_cost": 5e-07,
-    "input_cost_per_token": 5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.5e-05
-  },
-  "requesty/vertex/claude-opus-5-5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-5-5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.2,
-      "cache_write": 5,
-      "input": 4,
-      "output": 20
-    },
-    "cache_creation_input_token_cost": 5e-06,
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 4e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2e-05
-  },
-  "requesty/vertex/claude-opus-5-5@eu": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-5-5@eu",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.22,
-      "cache_write": 5.5,
-      "input": 4.4,
-      "output": 22
-    },
-    "cache_creation_input_token_cost": 5.5e-06,
-    "cache_read_input_token_cost": 2.2e-07,
-    "input_cost_per_token": 4.4e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.2e-05
-  },
-  "requesty/vertex/claude-opus-5-5@us": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-5-5@us",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.22,
-      "cache_write": 5.5,
-      "input": 4.4,
-      "output": 22
-    },
-    "cache_creation_input_token_cost": 5.5e-06,
-    "cache_read_input_token_cost": 2.2e-07,
-    "input_cost_per_token": 4.4e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.2e-05
-  },
-  "requesty/vertex/claude-opus-5-6": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-5-6",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.2,
-      "cache_write": 5,
-      "input": 4,
-      "output": 20
-    },
-    "cache_creation_input_token_cost": 5e-06,
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 4e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2e-05
-  },
-  "requesty/vertex/claude-opus-5@eu": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-opus-5@eu",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.55,
-      "cache_write": 6.875,
-      "input": 5.5,
-      "output": 27.5
-    },
-    "cache_creation_input_token_cost": 6.875e-06,
-    "cache_read_input_token_cost": 5.5e-07,
-    "input_cost_per_token": 5.5e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 2.75e-05
-  },
-  "requesty/vertex/claude-sonnet-4-6": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-4-6",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.3,
-      "cache_write": 3.75,
-      "input": 3,
-      "output": 15
-    },
-    "cache_creation_input_token_cost": 3.75e-06,
-    "cache_read_input_token_cost": 3e-07,
-    "input_cost_per_token": 3e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.5e-05
-  },
-  "requesty/vertex/claude-sonnet-4-6@europe-west1": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-4-6@europe-west1",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.33,
-      "cache_write": 4.125,
-      "input": 3.3,
-      "output": 16.5
-    },
-    "cache_creation_input_token_cost": 4.125e-06,
-    "cache_read_input_token_cost": 3.3e-07,
-    "input_cost_per_token": 3.2999999999999997e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.65e-05
-  },
-  "requesty/vertex/claude-sonnet-4-6@us-east5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-4-6@us-east5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.33,
-      "cache_write": 4.125,
-      "input": 3.3,
-      "output": 16.5
-    },
-    "cache_creation_input_token_cost": 4.125e-06,
-    "cache_read_input_token_cost": 3.3e-07,
-    "input_cost_per_token": 3.2999999999999997e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 64000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.65e-05
-  },
-  "requesty/vertex/claude-sonnet-5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.2,
-      "cache_write": 2.5,
-      "input": 2,
-      "output": 10
-    },
-    "cache_creation_input_token_cost": 2.5e-06,
-    "cache_read_input_token_cost": 2.0000000000000002e-07,
-    "input_cost_per_token": 2e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1e-05
-  },
-  "requesty/vertex/claude-sonnet-5-5": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-5-5",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.1,
-      "cache_write": 2.5,
-      "input": 2,
-      "output": 10
-    },
-    "cache_creation_input_token_cost": 2.5e-06,
-    "cache_read_input_token_cost": 1.0000000000000001e-07,
-    "input_cost_per_token": 2e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1e-05
-  },
-  "requesty/vertex/claude-sonnet-5-5@eu": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-5-5@eu",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.11,
-      "cache_write": 2.75,
-      "input": 2.2,
-      "output": 11
-    },
-    "cache_creation_input_token_cost": 2.75e-06,
-    "cache_read_input_token_cost": 1.1e-07,
-    "input_cost_per_token": 2.2e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.1e-05
-  },
-  "requesty/vertex/claude-sonnet-5-5@us": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-5-5@us",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.11,
-      "cache_write": 2.75,
-      "input": 2.2,
-      "output": 11
-    },
-    "cache_creation_input_token_cost": 2.75e-06,
-    "cache_read_input_token_cost": 1.1e-07,
-    "input_cost_per_token": 2.2e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.1e-05
-  },
-  "requesty/vertex/claude-sonnet-5-6": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-5-6",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.1,
-      "cache_write": 2.5,
-      "input": 2,
-      "output": 10
-    },
-    "cache_creation_input_token_cost": 2.5e-06,
-    "cache_read_input_token_cost": 1.0000000000000001e-07,
-    "input_cost_per_token": 2e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1e-05
-  },
-  "requesty/vertex/claude-sonnet-5@eu": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-5@eu",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.22,
-      "cache_write": 2.75,
-      "input": 2.2,
-      "output": 11
-    },
-    "cache_creation_input_token_cost": 2.75e-06,
-    "cache_read_input_token_cost": 2.2e-07,
-    "input_cost_per_token": 2.2e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.1e-05
-  },
-  "requesty/vertex/claude-sonnet-5@us": {
-    "_price_provenance": {
-      "provider_id": "requesty",
-      "source": "models.dev",
-      "source_key": "vertex/claude-sonnet-5@us",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.22,
-      "cache_write": 2.75,
-      "input": 2.2,
-      "output": 11
-    },
-    "cache_creation_input_token_cost": 2.75e-06,
-    "cache_read_input_token_cost": 2.2e-07,
-    "input_cost_per_token": 2.2e-06,
-    "litellm_provider": "requesty",
-    "max_output_tokens": 128000,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 1.1e-05
-  },
   "rerank-english-v3.0": {
     "_price_provenance": {
       "source": "litellm",
@@ -370177,14 +369568,14 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 1.32,
-      "output": 3.96
+      "input": 0.66,
+      "output": 1.98
     },
-    "input_cost_per_token": 1.32e-06,
+    "input_cost_per_token": 6.6e-07,
     "litellm_provider": "respan",
     "max_output_tokens": 384000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 3.96e-06
+    "output_cost_per_token": 1.98e-06
   },
   "respan/deepseek-v4.1-flash": {
     "_price_provenance": {
@@ -375139,18 +374530,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0579375,
-      "input": 0.579375,
-      "input_audio": 0.579375,
-      "output": 2.896875
+      "cache_read": 0.115875,
+      "input": 1.15875,
+      "input_audio": 1.15875,
+      "output": 5.79375
     },
-    "cache_read_input_token_cost": 5.7937500000000005e-08,
-    "input_cost_per_audio_token": 5.79375e-07,
-    "input_cost_per_token": 5.79375e-07,
+    "cache_read_input_token_cost": 1.1587500000000001e-07,
+    "input_cost_per_audio_token": 1.15875e-06,
+    "input_cost_per_token": 1.15875e-06,
     "litellm_provider": "saygm",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 2.896875e-06
+    "output_cost_per_token": 5.79375e-06
   },
   "saygm/gemini-3.8-flash": {
     "_price_provenance": {
@@ -375161,18 +374552,18 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.0579375,
-      "input": 0.579375,
-      "input_audio": 0.579375,
-      "output": 2.896875
+      "cache_read": 0.115875,
+      "input": 1.15875,
+      "input_audio": 1.15875,
+      "output": 5.79375
     },
-    "cache_read_input_token_cost": 5.7937500000000005e-08,
-    "input_cost_per_audio_token": 5.79375e-07,
-    "input_cost_per_token": 5.79375e-07,
+    "cache_read_input_token_cost": 1.1587500000000001e-07,
+    "input_cost_per_audio_token": 1.15875e-06,
+    "input_cost_per_token": 1.15875e-06,
     "litellm_provider": "saygm",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 2.896875e-06
+    "output_cost_per_token": 5.79375e-06
   },
   "saygm/gemini-4-argon": {
     "_price_provenance": {
@@ -375369,16 +374760,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.24102,
-      "input": 1.2978,
-      "output": 4.0788
+      "cache_read": 0.235664,
+      "input": 1.26896,
+      "output": 3.98816
     },
-    "cache_read_input_token_cost": 2.4102e-07,
-    "input_cost_per_token": 1.2978e-06,
+    "cache_read_input_token_cost": 2.35664e-07,
+    "input_cost_per_token": 1.26896e-06,
     "litellm_provider": "saygm",
     "max_output_tokens": 131072,
     "max_tokens": 1000000,
-    "output_cost_per_token": 4.0788e-06
+    "output_cost_per_token": 3.98816e-06
   },
   "saygm/glm-5.2-tee": {
     "_price_provenance": {
@@ -375802,22 +375193,22 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.00515,
-      "cache_write": 0.064375,
+      "cache_read": 0.00824,
+      "cache_write": 0.103,
       "context_over_200k": {
-        "cache_read": 0.0103,
-        "cache_write": 0.12875,
-        "input": 0.103,
-        "output": 0.38625
+        "cache_read": 0.01648,
+        "cache_write": 0.206,
+        "input": 0.1648,
+        "output": 0.618
       },
-      "input": 0.0515,
-      "output": 0.2575,
+      "input": 0.0824,
+      "output": 0.412,
       "tiers": [
         {
-          "cache_read": 0.0103,
-          "cache_write": 0.12875,
-          "input": 0.103,
-          "output": 0.38625,
+          "cache_read": 0.01648,
+          "cache_write": 0.206,
+          "input": 0.1648,
+          "output": 0.618,
           "tier": {
             "size": 272000,
             "type": "context"
@@ -375825,14 +375216,14 @@
         }
       ]
     },
-    "cache_creation_input_token_cost": 6.4375e-08,
-    "cache_read_input_token_cost": 5.15e-09,
-    "input_cost_per_token": 5.15e-08,
+    "cache_creation_input_token_cost": 1.03e-07,
+    "cache_read_input_token_cost": 8.240000000000001e-09,
+    "input_cost_per_token": 8.24e-08,
     "litellm_provider": "saygm",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "max_tokens": 1050000,
-    "output_cost_per_token": 2.575e-07
+    "output_cost_per_token": 4.12e-07
   },
   "saygm/gpt-6-sol": {
     "_price_provenance": {
@@ -381308,15 +380699,39 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.25,
+      "cache_write": 12.5,
       "input": 10,
       "output": 50
     },
+    "cache_creation_input_token_cost": 1.25e-05,
     "cache_read_input_token_cost": 2.5e-07,
     "input_cost_per_token": 1e-05,
     "litellm_provider": "sparrowcodes",
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
     "output_cost_per_token": 5e-05
+  },
+  "sparrowcodes/anthropic/claude-fable-5.2": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-fable-5.2",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2,
+      "cache_write": 10,
+      "input": 8,
+      "output": 40
+    },
+    "cache_creation_input_token_cost": 1e-05,
+    "cache_read_input_token_cost": 2.0000000000000002e-07,
+    "input_cost_per_token": 8e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4e-05
   },
   "sparrowcodes/anthropic/claude-haiku-5.5": {
     "_price_provenance": {
@@ -381328,10 +380743,13 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.01,
+      "cache_write": 0.125,
       "input": 0.1,
       "output": 0.5,
       "tiers": [
         {
+          "cache_read": 0.05,
+          "cache_write": 0.625,
           "input": 0.5,
           "output": 2.5,
           "tier": {
@@ -381341,6 +380759,7 @@
         }
       ]
     },
+    "cache_creation_input_token_cost": 1.25e-07,
     "cache_read_input_token_cost": 1e-08,
     "input_cost_per_token": 1.0000000000000001e-07,
     "litellm_provider": "sparrowcodes",
@@ -381358,9 +380777,33 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.2,
+      "cache_write": 5,
       "input": 4,
       "output": 20
     },
+    "cache_creation_input_token_cost": 5e-06,
+    "cache_read_input_token_cost": 2.0000000000000002e-07,
+    "input_cost_per_token": 4e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 2e-05
+  },
+  "sparrowcodes/anthropic/claude-opus-5.6": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-opus-5.6",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2,
+      "cache_write": 5,
+      "input": 4,
+      "output": 20
+    },
+    "cache_creation_input_token_cost": 5e-06,
     "cache_read_input_token_cost": 2.0000000000000002e-07,
     "input_cost_per_token": 4e-06,
     "litellm_provider": "sparrowcodes",
@@ -381378,15 +380821,211 @@
     "_price_status": "computable",
     "_source_cost": {
       "cache_read": 0.1,
+      "cache_write": 2.5,
       "input": 2,
       "output": 10
     },
+    "cache_creation_input_token_cost": 2.5e-06,
     "cache_read_input_token_cost": 1.0000000000000001e-07,
     "input_cost_per_token": 2e-06,
     "litellm_provider": "sparrowcodes",
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
     "output_cost_per_token": 1e-05
+  },
+  "sparrowcodes/anthropic/claude-sonnet-5.6": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-sonnet-5.6",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1,
+      "cache_write": 2.5,
+      "input": 2,
+      "output": 10
+    },
+    "cache_creation_input_token_cost": 2.5e-06,
+    "cache_read_input_token_cost": 1.0000000000000001e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1e-05
+  },
+  "sparrowcodes/bytedance-seed/seed-2.0-mini": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "bytedance-seed/seed-2.0-mini",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.105,
+      "input": 0.105,
+      "output": 0.42,
+      "tiers": [
+        {
+          "cache_read": 0.21,
+          "input": 0.21,
+          "output": 0.84,
+          "tier": {
+            "size": 127999,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_read_input_token_cost": 1.05e-07,
+    "input_cost_per_token": 1.05e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_input_tokens": 229376,
+    "max_output_tokens": 131072,
+    "max_tokens": 262144,
+    "output_cost_per_token": 4.2e-07
+  },
+  "sparrowcodes/bytedance-seed/seed-2.1-turbo": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "bytedance-seed/seed-2.1-turbo",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.525,
+      "input": 0.525,
+      "output": 2.625
+    },
+    "cache_read_input_token_cost": 5.250000000000001e-07,
+    "input_cost_per_token": 5.250000000000001e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 235929,
+    "max_tokens": 262144,
+    "output_cost_per_token": 2.625e-06
+  },
+  "sparrowcodes/cohere/command-a-plus": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "cohere/command-a-plus",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1575,
+      "input": 0.315,
+      "output": 1.575
+    },
+    "cache_read_input_token_cost": 1.575e-07,
+    "input_cost_per_token": 3.15e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 64000,
+    "max_tokens": 128000,
+    "output_cost_per_token": 1.575e-06
+  },
+  "sparrowcodes/deepseek/deepseek-r1": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "deepseek/deepseek-r1",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.525,
+      "input": 0.525,
+      "output": 2.289
+    },
+    "cache_read_input_token_cost": 5.250000000000001e-07,
+    "input_cost_per_token": 5.250000000000001e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 32768,
+    "max_tokens": 163840,
+    "output_cost_per_token": 2.289e-06
+  },
+  "sparrowcodes/deepseek/deepseek-v3.2": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "deepseek/deepseek-v3.2",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.147,
+      "input": 0.272,
+      "output": 0.84
+    },
+    "cache_read_input_token_cost": 1.4699999999999998e-07,
+    "input_cost_per_token": 2.72e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 64000,
+    "max_tokens": 128000,
+    "output_cost_per_token": 8.4e-07
+  },
+  "sparrowcodes/deepseek/deepseek-v4-flash": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "deepseek/deepseek-v4-flash",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0147,
+      "input": 0.0735,
+      "output": 0.147
+    },
+    "cache_read_input_token_cost": 1.47e-08,
+    "input_cost_per_token": 7.349999999999999e-08,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.4699999999999998e-07
+  },
+  "sparrowcodes/deepseek/deepseek-v4-flash-vision": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "deepseek/deepseek-v4-flash-vision",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0147,
+      "input": 0.462,
+      "output": 1.386
+    },
+    "cache_read_input_token_cost": 1.47e-08,
+    "input_cost_per_token": 4.6200000000000003e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 262144,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.386e-06
+  },
+  "sparrowcodes/deepseek/deepseek-v4-pro": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "deepseek/deepseek-v4-pro",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.084,
+      "input": 0.945,
+      "output": 1.785
+    },
+    "cache_read_input_token_cost": 8.400000000000001e-08,
+    "input_cost_per_token": 9.45e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 384000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.7849999999999999e-06
   },
   "sparrowcodes/deepseek/deepseek-v4.1-flash": {
     "_price_provenance": {
@@ -381428,6 +381067,37 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 1.5e-06
   },
+  "sparrowcodes/google/gemini-3.1-pro": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "google/gemini-3.1-pro",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2,
+      "input": 2,
+      "output": 12,
+      "tiers": [
+        {
+          "cache_read": 0.4,
+          "input": 4,
+          "output": 18,
+          "tier": {
+            "size": 199999,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_read_input_token_cost": 2.0000000000000002e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 1.2e-05
+  },
   "sparrowcodes/google/gemini-3.5-flash-lite": {
     "_price_provenance": {
       "provider_id": "sparrowcodes",
@@ -381457,16 +381127,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.075,
-      "input": 0.75,
-      "output": 3.75
+      "cache_read": 0.15,
+      "input": 1.5,
+      "output": 7.5
     },
-    "cache_read_input_token_cost": 7.5e-08,
-    "input_cost_per_token": 7.5e-07,
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-06,
     "litellm_provider": "sparrowcodes",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.75e-06
+    "output_cost_per_token": 7.5e-06
   },
   "sparrowcodes/google/gemini-4-argon": {
     "_price_provenance": {
@@ -381477,16 +381147,456 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.1,
-      "input": 2,
-      "output": 10
+      "cache_read": 0.2,
+      "input": 4,
+      "output": 20
     },
-    "cache_read_input_token_cost": 1.0000000000000001e-07,
-    "input_cost_per_token": 2e-06,
+    "cache_read_input_token_cost": 2.0000000000000002e-07,
+    "input_cost_per_token": 4e-06,
     "litellm_provider": "sparrowcodes",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1e-05
+    "output_cost_per_token": 2e-05
+  },
+  "sparrowcodes/google/gemini-4-carbon": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "google/gemini-4-carbon",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2,
+      "input": 4,
+      "output": 20
+    },
+    "cache_read_input_token_cost": 2.0000000000000002e-07,
+    "input_cost_per_token": 4e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2e-05
+  },
+  "sparrowcodes/google/gemma-4-26b-a4b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "google/gemma-4-26b-a4b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0945,
+      "input": 0.0945,
+      "output": 0.357
+    },
+    "cache_read_input_token_cost": 9.45e-08,
+    "input_cost_per_token": 9.45e-08,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 16384,
+    "max_tokens": 262142,
+    "output_cost_per_token": 3.57e-07
+  },
+  "sparrowcodes/google/gemma-4-31b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "google/gemma-4-31b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.105,
+      "input": 0.105,
+      "output": 0.357
+    },
+    "cache_read_input_token_cost": 1.05e-07,
+    "input_cost_per_token": 1.05e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 32768,
+    "max_tokens": 262144,
+    "output_cost_per_token": 3.57e-07
+  },
+  "sparrowcodes/meta-llama/llama-3.3-70b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "meta-llama/llama-3.3-70b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.105,
+      "input": 0.105,
+      "output": 0.336
+    },
+    "cache_read_input_token_cost": 1.05e-07,
+    "input_cost_per_token": 1.05e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 16384,
+    "max_tokens": 128000,
+    "output_cost_per_token": 3.3600000000000004e-07
+  },
+  "sparrowcodes/meta-llama/llama-4-maverick": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "meta-llama/llama-4-maverick",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1785,
+      "input": 0.3675,
+      "output": 1.05
+    },
+    "cache_read_input_token_cost": 1.785e-07,
+    "input_cost_per_token": 3.675e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 16384,
+    "max_tokens": 524288,
+    "output_cost_per_token": 1.0500000000000001e-06
+  },
+  "sparrowcodes/meta/muse-ember": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "meta/muse-ember",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0042,
+      "input": 0.105,
+      "output": 0.525
+    },
+    "cache_read_input_token_cost": 4.1999999999999996e-09,
+    "input_cost_per_token": 1.05e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 524288,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 5.250000000000001e-07
+  },
+  "sparrowcodes/meta/muse-spark-1.3": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "meta/muse-spark-1.3",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1575,
+      "input": 1.3125,
+      "output": 4.4625
+    },
+    "cache_read_input_token_cost": 1.575e-07,
+    "input_cost_per_token": 1.3125e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 4.4625e-06
+  },
+  "sparrowcodes/meta/muse-wonder": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "meta/muse-wonder",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.21,
+      "input": 4.2,
+      "output": 21
+    },
+    "cache_read_input_token_cost": 2.1e-07,
+    "input_cost_per_token": 4.2000000000000004e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.1e-05
+  },
+  "sparrowcodes/minimax/minimax-m3": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "minimax/minimax-m3",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.063,
+      "input": 0.315,
+      "output": 1.26
+    },
+    "cache_read_input_token_cost": 6.3e-08,
+    "input_cost_per_token": 3.15e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 524288,
+    "output_cost_per_token": 1.26e-06
+  },
+  "sparrowcodes/minimax/minimax-m3.1-flash": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "minimax/minimax-m3.1-flash",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0103,
+      "input": 0.1024,
+      "output": 0.4095
+    },
+    "cache_read_input_token_cost": 1.03e-08,
+    "input_cost_per_token": 1.024e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 524288,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4.0949999999999995e-07
+  },
+  "sparrowcodes/minimax/minimax-m4": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "minimax/minimax-m4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0525,
+      "input": 0.84,
+      "output": 3.255
+    },
+    "cache_read_input_token_cost": 5.25e-08,
+    "input_cost_per_token": 8.4e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 262144,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 3.2549999999999998e-06
+  },
+  "sparrowcodes/mistral/codestral": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "mistral/codestral",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0315,
+      "input": 0.315,
+      "output": 0.945
+    },
+    "cache_read_input_token_cost": 3.15e-08,
+    "input_cost_per_token": 3.15e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 8192,
+    "max_tokens": 128000,
+    "output_cost_per_token": 9.45e-07
+  },
+  "sparrowcodes/mistral/ministral-14b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "mistral/ministral-14b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.021,
+      "input": 0.21,
+      "output": 0.21
+    },
+    "cache_read_input_token_cost": 2.1000000000000003e-08,
+    "input_cost_per_token": 2.1e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 209715,
+    "max_tokens": 262144,
+    "output_cost_per_token": 2.1e-07
+  },
+  "sparrowcodes/mistral/mistral-large-4": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "mistral/mistral-large-4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0735,
+      "input": 0.735,
+      "output": 2.205
+    },
+    "cache_read_input_token_cost": 7.349999999999999e-08,
+    "input_cost_per_token": 7.35e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 32768,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.205e-06
+  },
+  "sparrowcodes/mistral/mistral-medium-3.5": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "mistral/mistral-medium-3.5",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 1.575,
+      "input": 1.575,
+      "output": 7.875
+    },
+    "cache_read_input_token_cost": 1.575e-06,
+    "input_cost_per_token": 1.575e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 209715,
+    "max_tokens": 262144,
+    "output_cost_per_token": 7.875e-06
+  },
+  "sparrowcodes/mistral/mistral-small-4": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "mistral/mistral-small-4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0158,
+      "input": 0.1575,
+      "output": 0.63
+    },
+    "cache_read_input_token_cost": 1.5800000000000003e-08,
+    "input_cost_per_token": 1.575e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 32768,
+    "max_tokens": 256000,
+    "output_cost_per_token": 6.3e-07
+  },
+  "sparrowcodes/moonshotai/kimi-k2.7-code": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "moonshotai/kimi-k2.7-code",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1995,
+      "input": 0.9975,
+      "output": 4.2
+    },
+    "cache_read_input_token_cost": 1.995e-07,
+    "input_cost_per_token": 9.975e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 16384,
+    "max_tokens": 262144,
+    "output_cost_per_token": 4.2000000000000004e-06
+  },
+  "sparrowcodes/moonshotai/kimi-k3": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "moonshotai/kimi-k3",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.315,
+      "input": 3.15,
+      "output": 15.75
+    },
+    "cache_read_input_token_cost": 3.15e-07,
+    "input_cost_per_token": 3.15e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 16384,
+    "max_tokens": 262144,
+    "output_cost_per_token": 1.575e-05
+  },
+  "sparrowcodes/moonshotai/kimi-k3.1-pro": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "moonshotai/kimi-k3.1-pro",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.21,
+      "input": 2.1,
+      "output": 9.975
+    },
+    "cache_read_input_token_cost": 2.1e-07,
+    "input_cost_per_token": 2.1000000000000002e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 943718,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 9.975e-06
+  },
+  "sparrowcodes/nvidia/nemotron-3-ultra": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "nvidia/nemotron-3-ultra",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.105,
+      "input": 0.2625,
+      "output": 2.1
+    },
+    "cache_read_input_token_cost": 1.05e-07,
+    "input_cost_per_token": 2.6250000000000003e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 128000,
+    "max_tokens": 262144,
+    "output_cost_per_token": 2.1000000000000002e-06
+  },
+  "sparrowcodes/nvidia/nemotron-3.5-lightning": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "nvidia/nemotron-3.5-lightning",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.042,
+      "input": 0.0735,
+      "output": 0.21
+    },
+    "cache_read_input_token_cost": 4.2000000000000006e-08,
+    "input_cost_per_token": 7.349999999999999e-08,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 32768,
+    "max_tokens": 262144,
+    "output_cost_per_token": 2.1e-07
+  },
+  "sparrowcodes/nvidia/nemotron-3.5-super-vl": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "nvidia/nemotron-3.5-super-vl",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.084,
+      "input": 0.105,
+      "output": 0.42
+    },
+    "cache_read_input_token_cost": 8.400000000000001e-08,
+    "input_cost_per_token": 1.05e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 8192,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 4.2e-07
   },
   "sparrowcodes/openai/gpt-6-astra": {
     "_price_provenance": {
@@ -381499,6 +381609,7 @@
     "_source_cost": {
       "cache_read": 1,
       "context_over_200k": {
+        "cache_read": 2,
         "input": 20,
         "output": 75
       },
@@ -381506,6 +381617,7 @@
       "output": 50,
       "tiers": [
         {
+          "cache_read": 2,
           "input": 20,
           "output": 75,
           "tier": {
@@ -381534,6 +381646,7 @@
     "_source_cost": {
       "cache_read": 0.01,
       "context_over_200k": {
+        "cache_read": 0.02,
         "input": 0.2,
         "output": 0.75
       },
@@ -381541,6 +381654,7 @@
       "output": 0.5,
       "tiers": [
         {
+          "cache_read": 0.02,
           "input": 0.2,
           "output": 0.75,
           "tier": {
@@ -381569,6 +381683,7 @@
     "_source_cost": {
       "cache_read": 0.1,
       "context_over_200k": {
+        "cache_read": 0.2,
         "input": 4,
         "output": 15
       },
@@ -381576,6 +381691,7 @@
       "output": 10,
       "tiers": [
         {
+          "cache_read": 0.2,
           "input": 4,
           "output": 15,
           "tier": {
@@ -381604,6 +381720,7 @@
     "_source_cost": {
       "cache_read": 0.05,
       "context_over_200k": {
+        "cache_read": 0.1,
         "input": 2,
         "output": 7.5
       },
@@ -381611,6 +381728,7 @@
       "output": 5,
       "tiers": [
         {
+          "cache_read": 0.1,
           "input": 2,
           "output": 7.5,
           "tier": {
@@ -381628,6 +381746,200 @@
     "max_tokens": 1050000,
     "output_cost_per_token": 5e-06
   },
+  "sparrowcodes/openai/gpt-6.2-sol": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "openai/gpt-6.2-sol",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1,
+      "context_over_200k": {
+        "cache_read": 0.2,
+        "input": 4,
+        "output": 15
+      },
+      "input": 2,
+      "output": 10,
+      "tiers": [
+        {
+          "cache_read": 0.2,
+          "input": 4,
+          "output": 15,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_read_input_token_cost": 1.0000000000000001e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "max_tokens": 1050000,
+    "output_cost_per_token": 1e-05
+  },
+  "sparrowcodes/openai/gpt-6.3-astra": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "openai/gpt-6.3-astra",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.4,
+      "context_over_200k": {
+        "cache_read": 0.8,
+        "input": 16,
+        "output": 60
+      },
+      "input": 8,
+      "output": 40,
+      "tiers": [
+        {
+          "cache_read": 0.8,
+          "input": 16,
+          "output": 60,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_read_input_token_cost": 4.0000000000000003e-07,
+    "input_cost_per_token": 8e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "max_tokens": 1050000,
+    "output_cost_per_token": 4e-05
+  },
+  "sparrowcodes/openai/gpt-oss-120b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "openai/gpt-oss-120b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0195,
+      "input": 0.0389,
+      "output": 0.1785
+    },
+    "cache_read_input_token_cost": 1.95e-08,
+    "input_cost_per_token": 3.89e-08,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 32768,
+    "max_tokens": 131072,
+    "output_cost_per_token": 1.785e-07
+  },
+  "sparrowcodes/openai/gpt-oss-20b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "openai/gpt-oss-20b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0158,
+      "input": 0.0315,
+      "output": 0.147
+    },
+    "cache_read_input_token_cost": 1.5800000000000003e-08,
+    "input_cost_per_token": 3.15e-08,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 32768,
+    "max_tokens": 131072,
+    "output_cost_per_token": 1.4699999999999998e-07
+  },
+  "sparrowcodes/qwen/qwen3-coder-30b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3-coder-30b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.15,
+      "input": 0.15,
+      "output": 0.6
+    },
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 65536,
+    "max_tokens": 262144,
+    "output_cost_per_token": 6e-07
+  },
+  "sparrowcodes/qwen/qwen3-coder-next": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3-coder-next",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0735,
+      "input": 0.126,
+      "output": 0.84
+    },
+    "cache_read_input_token_cost": 7.349999999999999e-08,
+    "input_cost_per_token": 1.26e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 65536,
+    "max_tokens": 262144,
+    "output_cost_per_token": 8.4e-07
+  },
+  "sparrowcodes/qwen/qwen3-vl-235b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3-vl-235b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.1155,
+      "input": 0.21,
+      "output": 0.924
+    },
+    "cache_read_input_token_cost": 1.1550000000000001e-07,
+    "input_cost_per_token": 2.1e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 16384,
+    "max_tokens": 131072,
+    "output_cost_per_token": 9.240000000000001e-07
+  },
+  "sparrowcodes/qwen/qwen3.5-397b-a17b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3.5-397b-a17b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.4725,
+      "input": 0.4725,
+      "output": 3.15
+    },
+    "cache_read_input_token_cost": 4.725e-07,
+    "input_cost_per_token": 4.725e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 65536,
+    "max_tokens": 262144,
+    "output_cost_per_token": 3.15e-06
+  },
   "sparrowcodes/qwen/qwen3.7-flash": {
     "_price_provenance": {
       "provider_id": "sparrowcodes",
@@ -381639,7 +381951,27 @@
     "_source_cost": {
       "cache_read": 0.007,
       "input": 0.035,
-      "output": 0.15
+      "output": 0.15,
+      "tiers": [
+        {
+          "cache_read": 0.021,
+          "input": 0.105,
+          "output": 0.42,
+          "tier": {
+            "size": 31999,
+            "type": "context"
+          }
+        },
+        {
+          "cache_read": 0.042,
+          "input": 0.21,
+          "output": 0.84,
+          "tier": {
+            "size": 255999,
+            "type": "context"
+          }
+        }
+      ]
     },
     "cache_read_input_token_cost": 7e-09,
     "input_cost_per_token": 3.5e-08,
@@ -381648,6 +381980,26 @@
     "max_output_tokens": 65536,
     "max_tokens": 1000000,
     "output_cost_per_token": 1.5e-07
+  },
+  "sparrowcodes/qwen/qwen3.7-max": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3.7-max",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.3098,
+      "input": 1.5488,
+      "output": 4.6463
+    },
+    "cache_read_input_token_cost": 3.0980000000000003e-07,
+    "input_cost_per_token": 1.5487999999999999e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4.6463e-06
   },
   "sparrowcodes/qwen/qwen3.7-plus": {
     "_price_provenance": {
@@ -381658,16 +382010,192 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.064,
-      "input": 0.32,
-      "output": 1.28
+      "cache_read": 0.084,
+      "context_over_200k": {
+        "cache_read": 0.252,
+        "input": 1.26,
+        "output": 5.04
+      },
+      "input": 0.42,
+      "output": 1.68,
+      "tiers": [
+        {
+          "cache_read": 0.252,
+          "input": 1.26,
+          "output": 5.04,
+          "tier": {
+            "size": 255999,
+            "type": "context"
+          }
+        }
+      ]
     },
-    "cache_read_input_token_cost": 6.4e-08,
-    "input_cost_per_token": 3.2e-07,
+    "cache_read_input_token_cost": 8.400000000000001e-08,
+    "input_cost_per_token": 4.2e-07,
     "litellm_provider": "sparrowcodes",
     "max_output_tokens": 65536,
     "max_tokens": 1000000,
-    "output_cost_per_token": 1.28e-06
+    "output_cost_per_token": 1.68e-06
+  },
+  "sparrowcodes/qwen/qwen3.8-2.4t-a95b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3.8-2.4t-a95b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2625,
+      "input": 2.1,
+      "output": 6.3
+    },
+    "cache_read_input_token_cost": 2.6250000000000003e-07,
+    "input_cost_per_token": 2.1000000000000002e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 65536,
+    "max_tokens": 262144,
+    "output_cost_per_token": 6.3e-06
+  },
+  "sparrowcodes/qwen/qwen3.8-27b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3.8-27b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0189,
+      "input": 0.042,
+      "output": 1.4175
+    },
+    "cache_read_input_token_cost": 1.89e-08,
+    "input_cost_per_token": 4.2000000000000006e-08,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 65536,
+    "max_tokens": 262144,
+    "output_cost_per_token": 1.4175e-06
+  },
+  "sparrowcodes/qwen/qwen3.8-flash": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3.8-flash",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0168,
+      "input": 0.1575,
+      "output": 0.4935
+    },
+    "cache_read_input_token_cost": 1.6799999999999998e-08,
+    "input_cost_per_token": 1.575e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4.935e-07
+  },
+  "sparrowcodes/qwen/qwen3.8-max": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3.8-max",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2625,
+      "input": 2.1,
+      "output": 6.3
+    },
+    "cache_read_input_token_cost": 2.6250000000000003e-07,
+    "input_cost_per_token": 2.1000000000000002e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 6.3e-06
+  },
+  "sparrowcodes/qwen/qwen3.8-max-prime": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3.8-max-prime",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.525,
+      "input": 4.2,
+      "output": 12.6
+    },
+    "cache_read_input_token_cost": 5.250000000000001e-07,
+    "input_cost_per_token": 4.2000000000000004e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.26e-05
+  },
+  "sparrowcodes/qwen/qwen3.8-omni-flash": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen3.8-omni-flash",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0168,
+      "input": 0.1575,
+      "output": 0.4935
+    },
+    "cache_read_input_token_cost": 1.6799999999999998e-08,
+    "input_cost_per_token": 1.575e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4.935e-07
+  },
+  "sparrowcodes/qwen/qwen4-35b-a3b": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen4-35b-a3b",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.042,
+      "input": 0.042,
+      "output": 0.315
+    },
+    "cache_read_input_token_cost": 4.2000000000000006e-08,
+    "input_cost_per_token": 4.2000000000000006e-08,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 65536,
+    "max_tokens": 500000,
+    "output_cost_per_token": 3.15e-07
+  },
+  "sparrowcodes/qwen/qwen4-max": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "qwen/qwen4-max",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0788,
+      "input": 1.575,
+      "output": 4.725
+    },
+    "cache_read_input_token_cost": 7.879999999999999e-08,
+    "input_cost_per_token": 1.575e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 131072,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 4.725e-06
   },
   "sparrowcodes/sparrow/auto": {
     "_price_provenance": {
@@ -381681,6 +382209,131 @@
     "litellm_provider": "sparrowcodes",
     "max_output_tokens": 65536,
     "max_tokens": 262144
+  },
+  "sparrowcodes/stepfun/step-5": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "stepfun/step-5",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.105,
+      "input": 1.05,
+      "output": 2.835
+    },
+    "cache_read_input_token_cost": 1.05e-07,
+    "input_cost_per_token": 1.0500000000000001e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 64000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 2.835e-06
+  },
+  "sparrowcodes/tencent/hy4": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "tencent/hy4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0441,
+      "input": 0.8757,
+      "output": 2.6261
+    },
+    "cache_read_input_token_cost": 4.41e-08,
+    "input_cost_per_token": 8.757e-07,
+    "litellm_provider": "sparrowcodes",
+    "max_input_tokens": 983040,
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.6261e-06
+  },
+  "sparrowcodes/tencent/hy4-flash": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "tencent/hy4-flash",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0032,
+      "input": 0.0525,
+      "output": 0.21
+    },
+    "cache_read_input_token_cost": 3.2e-09,
+    "input_cost_per_token": 5.25e-08,
+    "litellm_provider": "sparrowcodes",
+    "max_input_tokens": 983040,
+    "max_output_tokens": 65536,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.1e-07
+  },
+  "sparrowcodes/x-ai/grok-4.3": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "x-ai/grok-4.3",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.21,
+      "input": 1.3125,
+      "output": 2.625,
+      "tiers": [
+        {
+          "cache_read": 0.42,
+          "input": 2.625,
+          "output": 5.25,
+          "tier": {
+            "size": 199999,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_read_input_token_cost": 2.1e-07,
+    "input_cost_per_token": 1.3125e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 30000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 2.625e-06
+  },
+  "sparrowcodes/x-ai/grok-4.7": {
+    "_price_provenance": {
+      "provider_id": "sparrowcodes",
+      "source": "models.dev",
+      "source_key": "x-ai/grok-4.7",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.525,
+      "input": 2.1,
+      "output": 6.3,
+      "tiers": [
+        {
+          "cache_read": 1.05,
+          "input": 4.2,
+          "output": 12.6,
+          "tier": {
+            "size": 199999,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_read_input_token_cost": 5.250000000000001e-07,
+    "input_cost_per_token": 2.1000000000000002e-06,
+    "litellm_provider": "sparrowcodes",
+    "max_output_tokens": 128000,
+    "max_tokens": 500000,
+    "output_cost_per_token": 6.3e-06
   },
   "sparrowcodes/xiaomi/mimo-v2.6-flash": {
     "_price_provenance": {
@@ -381702,45 +382355,25 @@
     "max_tokens": 1048576,
     "output_cost_per_token": 2.8e-07
   },
-  "sparrowcodes/z-ai/glm-4.7-flash": {
+  "sparrowcodes/xiaomi/mimo-v2.6-pro": {
     "_price_provenance": {
       "provider_id": "sparrowcodes",
       "source": "models.dev",
-      "source_key": "z-ai/glm-4.7-flash",
+      "source_key": "xiaomi/mimo-v2.6-pro",
       "source_unit": "USD per million tokens"
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.07,
-      "input": 0.07,
-      "output": 0.4
+      "cache_read": 0.0038,
+      "input": 0.4568,
+      "output": 0.9135
     },
-    "cache_read_input_token_cost": 7e-08,
-    "input_cost_per_token": 7e-08,
-    "litellm_provider": "sparrowcodes",
-    "max_output_tokens": 65536,
-    "max_tokens": 202752,
-    "output_cost_per_token": 4.0000000000000003e-07
-  },
-  "sparrowcodes/z-ai/glm-5.3-flash": {
-    "_price_provenance": {
-      "provider_id": "sparrowcodes",
-      "source": "models.dev",
-      "source_key": "z-ai/glm-5.3-flash",
-      "source_unit": "USD per million tokens"
-    },
-    "_price_status": "computable",
-    "_source_cost": {
-      "cache_read": 0.03,
-      "input": 0.0399,
-      "output": 0.0784
-    },
-    "cache_read_input_token_cost": 3e-08,
-    "input_cost_per_token": 3.99e-08,
+    "cache_read_input_token_cost": 3.8e-09,
+    "input_cost_per_token": 4.5679999999999996e-07,
     "litellm_provider": "sparrowcodes",
     "max_output_tokens": 131072,
-    "max_tokens": 1000000,
-    "output_cost_per_token": 7.84e-08
+    "max_tokens": 1048576,
+    "output_cost_per_token": 9.135e-07
   },
   "stability.sd3-5-large-v1:0": {
     "_price_provenance": {
@@ -386419,6 +387052,46 @@
     "max_tokens": 1000000,
     "output_cost_per_token": 5.1429e-06
   },
+  "teapot-router/claude-fable-5": {
+    "_price_provenance": {
+      "provider_id": "teapot-router",
+      "source": "models.dev",
+      "source_key": "claude-fable-5",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.34,
+      "input": 3.4,
+      "output": 17
+    },
+    "cache_read_input_token_cost": 3.4000000000000003e-07,
+    "input_cost_per_token": 3.4e-06,
+    "litellm_provider": "teapot-router",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.7e-05
+  },
+  "teapot-router/claude-fable-5-2": {
+    "_price_provenance": {
+      "provider_id": "teapot-router",
+      "source": "models.dev",
+      "source_key": "claude-fable-5-2",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.068,
+      "input": 2.72,
+      "output": 13.6
+    },
+    "cache_read_input_token_cost": 6.8e-08,
+    "input_cost_per_token": 2.7200000000000002e-06,
+    "litellm_provider": "teapot-router",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.36e-05
+  },
   "teapot-router/claude-haiku-4-5": {
     "_price_provenance": {
       "provider_id": "teapot-router",
@@ -386428,14 +387101,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.35,
-      "output": 1.75
+      "cache_read": 0.034,
+      "input": 0.34,
+      "output": 1.7
     },
-    "input_cost_per_token": 3.5e-07,
+    "cache_read_input_token_cost": 3.4e-08,
+    "input_cost_per_token": 3.4000000000000003e-07,
     "litellm_provider": "teapot-router",
     "max_output_tokens": 64000,
     "max_tokens": 200000,
-    "output_cost_per_token": 1.75e-06
+    "output_cost_per_token": 1.7e-06
   },
   "teapot-router/claude-opus-5": {
     "_price_provenance": {
@@ -386446,14 +387121,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 1.75,
-      "output": 8.75
+      "cache_read": 0.17,
+      "input": 1.7,
+      "output": 8.5
     },
-    "input_cost_per_token": 1.75e-06,
+    "cache_read_input_token_cost": 1.7000000000000001e-07,
+    "input_cost_per_token": 1.7e-06,
     "litellm_provider": "teapot-router",
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 8.75e-06
+    "output_cost_per_token": 8.5e-06
   },
   "teapot-router/claude-opus-5-5": {
     "_price_provenance": {
@@ -386464,14 +387141,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 1.4,
-      "output": 7
+      "cache_read": 0.068,
+      "input": 1.36,
+      "output": 6.8
     },
-    "input_cost_per_token": 1.4e-06,
+    "cache_read_input_token_cost": 6.8e-08,
+    "input_cost_per_token": 1.3600000000000001e-06,
     "litellm_provider": "teapot-router",
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 7e-06
+    "output_cost_per_token": 6.8e-06
   },
   "teapot-router/claude-sonnet-5": {
     "_price_provenance": {
@@ -386482,14 +387161,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.7,
-      "output": 3.5
+      "cache_read": 0.068,
+      "input": 0.68,
+      "output": 3.4
     },
-    "input_cost_per_token": 7e-07,
+    "cache_read_input_token_cost": 6.8e-08,
+    "input_cost_per_token": 6.800000000000001e-07,
     "litellm_provider": "teapot-router",
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 3.5e-06
+    "output_cost_per_token": 3.4e-06
   },
   "teapot-router/claude-sonnet-5-5": {
     "_price_provenance": {
@@ -386500,14 +387181,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.7,
-      "output": 3.5
+      "cache_read": 0.034,
+      "input": 0.68,
+      "output": 3.4
     },
-    "input_cost_per_token": 7e-07,
+    "cache_read_input_token_cost": 3.4e-08,
+    "input_cost_per_token": 6.800000000000001e-07,
     "litellm_provider": "teapot-router",
     "max_output_tokens": 128000,
     "max_tokens": 1000000,
-    "output_cost_per_token": 3.5e-06
+    "output_cost_per_token": 3.4e-06
   },
   "teapot-router/gpt-6-astra": {
     "_price_provenance": {
@@ -386518,15 +387201,37 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 3.5,
-      "output": 17.5
+      "cache_read": 0.065,
+      "cache_write": 0.8125,
+      "context_over_200k": {
+        "cache_read": 0.13,
+        "cache_write": 1.625,
+        "input": 1.3,
+        "output": 4.875
+      },
+      "input": 0.65,
+      "output": 3.25,
+      "tiers": [
+        {
+          "cache_read": 0.13,
+          "cache_write": 1.625,
+          "input": 1.3,
+          "output": 4.875,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
     },
-    "input_cost_per_token": 3.5e-06,
+    "cache_creation_input_token_cost": 8.125e-07,
+    "cache_read_input_token_cost": 6.5e-08,
+    "input_cost_per_token": 6.5e-07,
     "litellm_provider": "teapot-router",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "max_tokens": 1050000,
-    "output_cost_per_token": 1.75e-05
+    "output_cost_per_token": 3.25e-06
   },
   "teapot-router/gpt-6.1-sol": {
     "_price_provenance": {
@@ -386537,15 +387242,201 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "input": 0.7,
-      "output": 3.5
+      "cache_read": 0.0065,
+      "cache_write": 0.1625,
+      "context_over_200k": {
+        "cache_read": 0.013,
+        "cache_write": 0.325,
+        "input": 0.26,
+        "output": 0.975
+      },
+      "input": 0.13,
+      "output": 0.65,
+      "tiers": [
+        {
+          "cache_read": 0.013,
+          "cache_write": 0.325,
+          "input": 0.26,
+          "output": 0.975,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
     },
-    "input_cost_per_token": 7e-07,
+    "cache_creation_input_token_cost": 1.625e-07,
+    "cache_read_input_token_cost": 6.4999999999999995e-09,
+    "input_cost_per_token": 1.3e-07,
     "litellm_provider": "teapot-router",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "max_tokens": 1050000,
-    "output_cost_per_token": 3.5e-06
+    "output_cost_per_token": 6.5e-07
+  },
+  "teapot-router/gpt-6.1-terra": {
+    "_price_provenance": {
+      "provider_id": "teapot-router",
+      "source": "models.dev",
+      "source_key": "gpt-6.1-terra",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.00325,
+      "cache_write": 0.08125,
+      "context_over_200k": {
+        "cache_read": 0.0065,
+        "cache_write": 0.1625,
+        "input": 0.13,
+        "output": 0.4875
+      },
+      "input": 0.065,
+      "output": 0.325,
+      "tiers": [
+        {
+          "cache_read": 0.0065,
+          "cache_write": 0.1625,
+          "input": 0.13,
+          "output": 0.4875,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_creation_input_token_cost": 8.125e-08,
+    "cache_read_input_token_cost": 3.2499999999999997e-09,
+    "input_cost_per_token": 6.5e-08,
+    "litellm_provider": "teapot-router",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "max_tokens": 1050000,
+    "output_cost_per_token": 3.25e-07
+  },
+  "teapot-router/gpt-6.2-astra": {
+    "_price_provenance": {
+      "provider_id": "teapot-router",
+      "source": "models.dev",
+      "source_key": "gpt-6.2-astra",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.026,
+      "cache_write": 0.65,
+      "context_over_200k": {
+        "cache_read": 0.052,
+        "cache_write": 1.3,
+        "input": 1.04,
+        "output": 3.9
+      },
+      "input": 0.52,
+      "output": 2.6,
+      "tiers": [
+        {
+          "cache_read": 0.052,
+          "cache_write": 1.3,
+          "input": 1.04,
+          "output": 3.9,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_creation_input_token_cost": 6.5e-07,
+    "cache_read_input_token_cost": 2.5999999999999998e-08,
+    "input_cost_per_token": 5.2e-07,
+    "litellm_provider": "teapot-router",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "max_tokens": 1050000,
+    "output_cost_per_token": 2.6e-06
+  },
+  "teapot-router/gpt-6.2-sol": {
+    "_price_provenance": {
+      "provider_id": "teapot-router",
+      "source": "models.dev",
+      "source_key": "gpt-6.2-sol",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.0065,
+      "cache_write": 0.1625,
+      "context_over_200k": {
+        "cache_read": 0.013,
+        "cache_write": 0.325,
+        "input": 0.26,
+        "output": 0.975
+      },
+      "input": 0.13,
+      "output": 0.65,
+      "tiers": [
+        {
+          "cache_read": 0.013,
+          "cache_write": 0.325,
+          "input": 0.26,
+          "output": 0.975,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_creation_input_token_cost": 1.625e-07,
+    "cache_read_input_token_cost": 6.4999999999999995e-09,
+    "input_cost_per_token": 1.3e-07,
+    "litellm_provider": "teapot-router",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "max_tokens": 1050000,
+    "output_cost_per_token": 6.5e-07
+  },
+  "teapot-router/gpt-6.3-astra": {
+    "_price_provenance": {
+      "provider_id": "teapot-router",
+      "source": "models.dev",
+      "source_key": "gpt-6.3-astra",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.026,
+      "cache_write": 0.65,
+      "context_over_200k": {
+        "cache_read": 0.052,
+        "cache_write": 1.3,
+        "input": 1.04,
+        "output": 3.9
+      },
+      "input": 0.52,
+      "output": 2.6,
+      "tiers": [
+        {
+          "cache_read": 0.052,
+          "cache_write": 1.3,
+          "input": 1.04,
+          "output": 3.9,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_creation_input_token_cost": 6.5e-07,
+    "cache_read_input_token_cost": 2.5999999999999998e-08,
+    "input_cost_per_token": 5.2e-07,
+    "litellm_provider": "teapot-router",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "max_tokens": 1050000,
+    "output_cost_per_token": 2.6e-06
   },
   "tencent-coding-plan/tc-code-latest": {
     "_price_provenance": {
@@ -390622,6 +391513,60 @@
     "max_tokens": 200000,
     "output_cost_per_token": 5.75e-06
   },
+  "therouter/anthropic/claude-opus-4.6": {
+    "_price_provenance": {
+      "provider_id": "therouter",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-opus-4.6",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 5.75,
+      "output": 28.75
+    },
+    "input_cost_per_token": 5.75e-06,
+    "litellm_provider": "therouter",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 2.875e-05
+  },
+  "therouter/anthropic/claude-opus-4.7": {
+    "_price_provenance": {
+      "provider_id": "therouter",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-opus-4.7",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 5.75,
+      "output": 28.75
+    },
+    "input_cost_per_token": 5.75e-06,
+    "litellm_provider": "therouter",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 2.875e-05
+  },
+  "therouter/anthropic/claude-sonnet-4.6": {
+    "_price_provenance": {
+      "provider_id": "therouter",
+      "source": "models.dev",
+      "source_key": "anthropic/claude-sonnet-4.6",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "input": 3.45,
+      "output": 17.25
+    },
+    "input_cost_per_token": 3.45e-06,
+    "litellm_provider": "therouter",
+    "max_output_tokens": 64000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.725e-05
+  },
   "therouter/openai/gpt-4o-mini": {
     "_price_provenance": {
       "provider_id": "therouter",
@@ -390639,6 +391584,78 @@
     "max_output_tokens": 16384,
     "max_tokens": 128000,
     "output_cost_per_token": 6.9e-07
+  },
+  "therouter/openai/gpt-5.4": {
+    "_price_provenance": {
+      "provider_id": "therouter",
+      "source": "models.dev",
+      "source_key": "openai/gpt-5.4",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.2875,
+      "context_over_200k": {
+        "cache_read": 0.575,
+        "input": 5.75,
+        "output": 25.875
+      },
+      "input": 2.875,
+      "output": 17.25,
+      "tiers": [
+        {
+          "cache_read": 0.575,
+          "input": 5.75,
+          "output": 25.875,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_read_input_token_cost": 2.875e-07,
+    "input_cost_per_token": 2.875e-06,
+    "litellm_provider": "therouter",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 1.725e-05
+  },
+  "therouter/openai/gpt-5.5": {
+    "_price_provenance": {
+      "provider_id": "therouter",
+      "source": "models.dev",
+      "source_key": "openai/gpt-5.5",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.575,
+      "context_over_200k": {
+        "cache_read": 1.15,
+        "input": 11.5,
+        "output": 51.75
+      },
+      "input": 5.75,
+      "output": 34.5,
+      "tiers": [
+        {
+          "cache_read": 1.15,
+          "input": 11.5,
+          "output": 51.75,
+          "tier": {
+            "size": 272000,
+            "type": "context"
+          }
+        }
+      ]
+    },
+    "cache_read_input_token_cost": 5.75e-07,
+    "input_cost_per_token": 5.75e-06,
+    "litellm_provider": "therouter",
+    "max_output_tokens": 128000,
+    "max_tokens": 1000000,
+    "output_cost_per_token": 3.45e-05
   },
   "thinkingmachines/Qwen/Qwen3.5-397B-A17B": {
     "_price_provenance": {
@@ -398011,16 +399028,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.04642,
-      "input": 0.2954,
-      "output": 1.266
+      "cache_read": 0.01,
+      "input": 0.15825,
+      "output": 0.633
     },
-    "cache_read_input_token_cost": 4.642e-08,
-    "input_cost_per_token": 2.954e-07,
+    "cache_read_input_token_cost": 1e-08,
+    "input_cost_per_token": 1.5825e-07,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.266e-06
+    "output_cost_per_token": 6.33e-07
   },
   "trustedrouter/deepseek/deepseek-v4-pro-0423": {
     "_price_provenance": {
@@ -398093,14 +399110,14 @@
     "_source_cost": {
       "cache_read": 0.01,
       "input": 0.05275,
-      "output": 0.11183
+      "output": 0.2532
     },
     "cache_read_input_token_cost": 1e-08,
     "input_cost_per_token": 5.275e-08,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 384000,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.1183e-07
+    "output_cost_per_token": 2.5319999999999996e-07
   },
   "trustedrouter/deepseek/deepseek-v4.1-flash-1017-fast": {
     "_price_provenance": {
@@ -398131,14 +399148,14 @@
     "_source_cost": {
       "cache_read": 0.01,
       "input": 0.05275,
-      "output": 0.0844
+      "output": 0.201505
     },
     "cache_read_input_token_cost": 1e-08,
     "input_cost_per_token": 5.275e-08,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 393216,
     "max_tokens": 1048576,
-    "output_cost_per_token": 8.44e-08
+    "output_cost_per_token": 2.0150499999999998e-07
   },
   "trustedrouter/deepseek/deepseek-v4.1-flash-1214-fast": {
     "_price_provenance": {
@@ -398389,16 +399406,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.079125,
-      "input": 0.79125,
-      "output": 3.95625
+      "cache_read": 0.15825,
+      "input": 1.5825,
+      "output": 7.9125
     },
-    "cache_read_input_token_cost": 7.9125e-08,
-    "input_cost_per_token": 7.9125e-07,
+    "cache_read_input_token_cost": 1.5825e-07,
+    "input_cost_per_token": 1.5825e-06,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.95625e-06
+    "output_cost_per_token": 7.9125e-06
   },
   "trustedrouter/google/gemini-3.7-flash": {
     "_price_provenance": {
@@ -398409,16 +399426,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.079125,
-      "input": 0.79125,
-      "output": 3.95625
+      "cache_read": 0.15825,
+      "input": 1.5825,
+      "output": 7.9125
     },
-    "cache_read_input_token_cost": 7.9125e-08,
-    "input_cost_per_token": 7.9125e-07,
+    "cache_read_input_token_cost": 1.5825e-07,
+    "input_cost_per_token": 1.5825e-06,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.95625e-06
+    "output_cost_per_token": 7.9125e-06
   },
   "trustedrouter/google/gemini-3.8-flash": {
     "_price_provenance": {
@@ -398429,16 +399446,16 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.079125,
-      "input": 0.79125,
-      "output": 3.95625
+      "cache_read": 0.15825,
+      "input": 1.5825,
+      "output": 7.9125
     },
-    "cache_read_input_token_cost": 7.9125e-08,
-    "input_cost_per_token": 7.9125e-07,
+    "cache_read_input_token_cost": 1.5825e-07,
+    "input_cost_per_token": 1.5825e-06,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 3.95625e-06
+    "output_cost_per_token": 7.9125e-06
   },
   "trustedrouter/google/gemini-4-argon": {
     "_price_provenance": {
@@ -399281,14 +400298,14 @@
     "_source_cost": {
       "cache_read": 0.1477,
       "input": 0.60135,
-      "output": 3.587
+      "output": 3.52792
     },
     "cache_read_input_token_cost": 1.477e-07,
     "input_cost_per_token": 6.013500000000001e-07,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 262144,
     "max_tokens": 262144,
-    "output_cost_per_token": 3.587e-06
+    "output_cost_per_token": 3.52792e-06
   },
   "trustedrouter/moonshotai/kimi-k2.7-code": {
     "_price_provenance": {
@@ -399327,7 +400344,7 @@
     "input_cost_per_token": 2.0045e-06,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 262144,
-    "max_tokens": 1024000,
+    "max_tokens": 262144,
     "output_cost_per_token": 8.439999999999999e-06
   },
   "trustedrouter/moonshotai/kimi-k2.8-preview": {
@@ -401108,14 +402125,14 @@
     "_source_cost": {
       "cache_read": 0.0422,
       "input": 0.2743,
-      "output": 0.914334
+      "output": 1.00225
     },
     "cache_read_input_token_cost": 4.22e-08,
     "input_cost_per_token": 2.743e-07,
     "litellm_provider": "trustedrouter",
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
-    "output_cost_per_token": 9.14334e-07
+    "output_cost_per_token": 1.00225e-06
   },
   "trustedrouter/relace/relace-search": {
     "_price_provenance": {
@@ -401302,17 +402319,17 @@
     },
     "_price_status": "computable",
     "_source_cost": {
-      "cache_read": 0.022155,
-      "input": 0.439935,
-      "output": 1.319278
+      "cache_read": 0.04431,
+      "input": 0.87987,
+      "output": 2.638555
     },
-    "cache_read_input_token_cost": 2.2155000000000002e-08,
-    "input_cost_per_token": 4.3993500000000003e-07,
+    "cache_read_input_token_cost": 4.4310000000000004e-08,
+    "input_cost_per_token": 8.798700000000001e-07,
     "litellm_provider": "trustedrouter",
     "max_input_tokens": 983040,
     "max_output_tokens": 65536,
     "max_tokens": 1048576,
-    "output_cost_per_token": 1.319278e-06
+    "output_cost_per_token": 2.6385550000000003e-06
   },
   "trustedrouter/tencent/hy4-flash": {
     "_price_provenance": {
@@ -401776,7 +402793,7 @@
     "cache_read_input_token_cost": 6.33e-07,
     "input_cost_per_token": 1.25545e-06,
     "litellm_provider": "trustedrouter",
-    "max_output_tokens": 65535,
+    "max_output_tokens": 131072,
     "max_tokens": 204800,
     "output_cost_per_token": 3.9457e-06
   },
@@ -419331,6 +420348,26 @@
     "max_output_tokens": 131072,
     "max_tokens": 1048576,
     "output_cost_per_token": 0.0
+  },
+  "vercel/river/river-1-base": {
+    "_price_provenance": {
+      "provider_id": "vercel",
+      "source": "models.dev",
+      "source_key": "river/river-1-base",
+      "source_unit": "USD per million tokens"
+    },
+    "_price_status": "computable",
+    "_source_cost": {
+      "cache_read": 0.05,
+      "input": 0.5,
+      "output": 2.5
+    },
+    "cache_read_input_token_cost": 5.0000000000000004e-08,
+    "input_cost_per_token": 5e-07,
+    "litellm_provider": "vercel",
+    "max_output_tokens": 131072,
+    "max_tokens": 1048576,
+    "output_cost_per_token": 2.5e-06
   },
   "vercel/sakana/fugu-max": {
     "_price_provenance": {
